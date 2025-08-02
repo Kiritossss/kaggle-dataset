@@ -1,0 +1,2241 @@
+,id,name,origin_country,original_language,original_name,popularity,first_air_date,vote_average,vote_count,adult
+0,1396,Breaking Bad,['US'],en,Breaking Bad,179.5577,2008-01-20,8.926,15864,False
+1,94605,Arcane,['US'],en,Arcane,52.8927,2021-11-06,8.765,5263,False
+2,209867,Frieren: Beyond Journey's End,['JP'],ja,葬送のフリーレン,68.9904,2023-09-29,8.8,479,False
+3,219246,When Life Gives You Tangerines,['KR'],ko,폭싹 속았수다,55.8711,2025-03-07,8.756,362,False
+4,246,Avatar: The Last Airbender,['US'],en,Avatar: The Last Airbender,39.9492,2005-02-21,8.754,4423,False
+5,37854,One Piece,['JP'],ja,ワンピース,71.377,1999-10-20,8.724,4950,False
+6,94954,Hazbin Hotel,['US'],en,Hazbin Hotel,45.8583,2024-01-18,8.697,1308,False
+7,60059,Better Call Saul,['US'],en,Better Call Saul,100.0526,2015-02-08,8.7,5769,False
+8,31911,Fullmetal Alchemist: Brotherhood,['JP'],ja,鋼の錬金術師 FULLMETAL ALCHEMIST,26.0876,2009-04-05,8.7,2222,False
+9,131378,Adventure Time: Fionna & Cake,['US'],en,Adventure Time: Fionna & Cake,36.9437,2023-08-31,8.7,247,False
+10,87108,Chernobyl,['US'],en,Chernobyl,50.8634,2019-05-06,8.688,7017,False
+11,60625,Rick and Morty,['US'],en,Rick and Morty,187.6162,2013-12-02,8.689,10313,False
+12,220542,The Apothecary Diaries,['JP'],ja,薬屋のひとりごと,103.528,2023-10-22,8.7,399,False
+13,1429,Attack on Titan,['JP'],ja,進撃の巨人,42.9566,2013-04-07,8.669,6881,False
+14,46298,Hunter x Hunter,['JP'],ja,HUNTER×HUNTER,71.2666,2011-10-02,8.669,1908,False
+15,92685,The Owl House,['US'],en,The Owl House,38.1337,2020-01-10,8.7,1692,False
+16,70785,Anne with an E,['CA'],en,Anne with an E,43.98,2017-03-19,8.66,4782,False
+17,1398,The Sopranos,['US'],en,The Sopranos,114.7513,1999-01-10,8.658,3055,False
+18,85077,The Chosen,['US'],en,The Chosen,76.828,2019-04-21,8.658,588,False
+19,240411,Dan Da Dan,['JP'],ja,ダンダダン,122.195,2024-10-04,8.643,582,False
+20,85937,Demon Slayer: Kimetsu no Yaiba,['JP'],ja,鬼滅の刃,26.7271,2019-04-06,8.648,6777,False
+21,240411,Dan Da Dan,['JP'],ja,ダンダダン,122.195,2024-10-04,8.643,582,False
+22,42573,Slam Dunk,['JP'],ja,スラムダンク,16.9753,1993-10-16,8.6,926,False
+23,72637,Once,['AR'],es,O11CE,51.8187,2017-06-19,8.638,1481,False
+24,62741,Kamisama Kiss,['JP'],ja,神様はじめました,26.871,2012-10-02,8.636,965,False
+25,95557,INVINCIBLE,['US'],en,INVINCIBLE,74.0919,2021-03-25,8.635,5045,False
+26,13916,Death Note,['JP'],ja,DEATH NOTE,45.3076,2006-10-04,8.63,4453,False
+27,65930,My Hero Academia,['JP'],ja,僕のヒーローアカデミア,24.807,2016-04-03,8.629,5049,False
+28,31132,Regular Show,['US'],en,Regular Show,91.3493,2010-09-06,8.6,2122,False
+29,95269,Toilet-Bound Hanako-kun,['JP'],ja,地縛少年花子くん,30.6759,2020-01-10,8.624,744,False
+30,89456,Primal,['US'],en,Primal,24.6814,2019-10-08,8.624,1455,False
+31,127532,Solo Leveling,['JP'],ja,俺だけレベルアップな件,85.3589,2024-01-07,8.614,1291,False
+32,77696,Run BTS!,['KR'],ko,달려라 방탄!,18.6419,2015-08-01,8.616,367,False
+33,57706,Ranma ½,['JP'],ja,らんま1/2,123.0595,1989-04-15,8.615,1453,False
+34,80040,Desafío Champions Sendokai,['ES'],es,Desafío Champions Sendokai,10.4749,2013-04-09,8.614,228,False
+35,60863,Haikyu!!,['JP'],ja,ハイキュー!!,54.6124,2014-04-06,8.613,1419,False
+36,100,I Am Not an Animal,['GB'],en,I Am Not an Animal,10.5513,2004-05-10,8.612,783,False
+37,1430,Cosmos: A Personal Voyage,['US'],en,Cosmos: A Personal Voyage,13.4656,1980-09-28,8.6,393,False
+38,259666,No One Will Miss Us,['MX'],es,Nadie nos va a extrañar,11.1353,2024-08-09,8.605,257,False
+39,62914,Merlí,['ES'],ca,Merlí,16.364,2015-09-14,8.603,1131,False
+40,82728,Bluey,['AU'],en,Bluey,44.0289,2018-10-01,8.603,627,False
+41,1438,The Wire,['US'],en,The Wire,73.9892,2002-06-02,8.599,2409,False
+42,79141,Scissor Seven,['CN'],zh,刺客伍六七,20.384,2018-04-25,8.6,730,False
+43,66732,Stranger Things,['US'],en,Stranger Things,135.9057,2016-07-15,8.596,18561,False
+44,68595,Planet Earth II,['GB'],en,Planet Earth II,26.3968,2016-11-06,8.595,838,False
+45,3854,The Spectacular Spider-Man,['US'],en,The Spectacular Spider-Man,21.9646,2008-03-08,8.594,850,False
+46,97186,"Love, Victor",['US'],en,"Love, Victor",30.8296,2020-06-17,8.593,1601,False
+47,46896,The Originals,['US'],en,The Originals,56.9712,2013-10-03,8.592,3447,False
+48,40075,Gravity Falls,['US'],en,Gravity Falls,53.4667,2012-06-15,8.6,3205,False
+49,37419,Zoids: Chaotic Century,['JP'],ja,ゾイド,5.0031,1999-09-04,8.6,351,False
+50,1408,House,['US'],en,House,146.7753,2004-11-16,8.59,7022,False
+51,80564,Banana Fish,['JP'],ja,BANANA FISH,9.5428,2018-07-06,8.6,883,False
+52,67915,Goblin,['KR'],ko,쓸쓸하고 찬란하神-도깨비,31.9257,2016-12-02,8.589,2941,False
+53,35790,Cardcaptor Sakura,['JP'],ja,カードキャプターさくら,12.8884,1998-04-07,8.588,758,False
+54,124834,Heartstopper,['GB'],en,Heartstopper,38.0085,2022-04-22,8.587,1578,False
+55,36189,Boris,['IT'],it,Boris,24.1137,2007-04-16,8.583,217,False
+56,35610,InuYasha,['JP'],ja,犬夜叉,61.6152,2000-10-16,8.6,2025,False
+57,230923,Lovely Runner,['KR'],ko,선재 업고 튀어,34.8219,2024-04-08,8.6,201,False
+58,2316,The Office,['US'],en,The Office,78.3516,2005-03-24,8.58,4614,False
+59,1044,Planet Earth,['GB'],en,Planet Earth,26.6934,2006-03-05,8.579,1146,False
+60,95479,JUJUTSU KAISEN,['JP'],ja,呪術廻戦,117.3248,2020-10-03,8.578,3906,False
+61,31356,Big Time Rush,['US'],en,Big Time Rush,8.2814,2009-11-28,8.577,1654,False
+62,890,Neon Genesis Evangelion,['JP'],ja,新世紀エヴァンゲリオン,42.0839,1995-10-04,8.6,1874,False
+63,65844,KONOSUBA - God's blessing on this wonderful world!,['JP'],ja,この素晴らしい世界に祝福を！,44.027,2016-01-14,8.571,1356,False
+64,61663,Your Lie in April,['JP'],ja,四月は君の嘘,28.366,2014-10-10,8.6,1056,False
+65,61617,Over the Garden Wall,['US'],en,Over the Garden Wall,24.173,2014-11-03,8.569,1573,False
+66,4613,Band of Brothers,['US'],en,Band of Brothers,37.9996,2001-09-09,8.569,3817,False
+67,98214,Villainous,['MX'],es,Villanos,5.0984,2017-05-15,8.6,301,False
+68,45790,JoJo's Bizarre Adventure,['JP'],ja,ジョジョの奇妙な冒険,62.3148,2012-10-06,8.568,1469,False
+69,88040,given,['JP'],ja,ギヴン,20.2738,2019-07-12,8.6,763,False
+70,86031,Dr. STONE,['JP'],ja,Dr.STONE,15.1043,2019-07-05,8.6,1539,False
+71,9302,Digimon Tamers,['JP'],ja,デジモンテイマーズ,28.5421,2001-04-01,8.561,355,False
+72,21650,I'm in the Band,['US'],en,I'm in the Band,12.053,2009-11-27,8.56,265,False
+73,207468,Kaiju No. 8,['JP'],ja,怪獣８号,94.7975,2024-04-13,8.559,577,False
+74,83121,Kaguya-sama: Love Is War,['JP'],ja,かぐや様は告らせたい～天才たちの恋愛頭脳戦～,35.6216,2019-01-12,8.559,768,False
+75,68129,Yuri!!! on Ice,['JP'],ja,ユーリ!!! on ICE,15.1884,2016-10-06,8.558,624,False
+76,94664,Mushoku Tensei: Jobless Reincarnation,['JP'],ja,無職転生 ～異世界行ったら本気だす～,72.3628,2021-01-11,8.557,1317,False
+77,74313,Blue Planet II,['GB'],en,Blue Planet II,21.4082,2017-10-29,8.557,297,False
+78,82739,Rascal Does Not Dream of Bunny Girl Senpai,['JP'],ja,青春ブタ野郎はバニーガール先輩の夢を見ない,46.6898,2018-10-04,8.6,1251,False
+79,85349,Amphibia,['US'],en,Amphibia,41.4598,2019-06-17,8.6,307,False
+80,138502,X-Men '97,['US'],en,X-Men '97,32.0045,2024-03-20,8.554,560,False
+81,108261,Mr. Queen,['KR'],ko,철인왕후,19.1349,2020-12-12,8.6,444,False
+82,77721,Real Girl,['JP'],ja,３Ｄ彼女　リアルガール,19.5155,2018-04-04,8.6,449,False
+83,12313,Shadow Hunter,['CA'],en,Shadow Hunter,1.7736,2005-12-08,8.549,922,False
+84,120089,SPY x FAMILY,['JP'],ja,SPY×FAMILY,60.8726,2022-04-09,8.5,2053,False
+85,43,31 Minutos,['CL'],es,31 Minutos,8.9404,2003-03-15,8.548,356,False
+86,2098,Batman: The Animated Series,['US'],en,Batman: The Animated Series,47.1494,1992-09-05,8.5,1690,False
+87,40143,Shaman King,['JP'],ja,シャーマンキング,37.088,2001-07-04,8.546,420,False
+88,76121,DARLING in the FRANXX,['JP'],ja,ダーリン・イン・ザ・フランキス,28.3482,2018-01-13,8.5,1825,False
+89,61222,BoJack Horseman,['US'],en,BoJack Horseman,53.4672,2014-08-22,8.545,2591,False
+90,90447,Hotel Del Luna,['KR'],ko,호텔 델루나,6.4422,2019-07-12,8.5,578,False
+91,93019,ORESUKI Are you the only one who loves me?,['JP'],ja,俺を好きなのはお前だけかよ,16.2754,2019-10-03,8.542,275,False
+92,83100,Dororo,['JP'],ja,どろろ,34.8352,2019-01-07,8.542,1239,False
+93,45950,High School D×D,['JP'],ja,ハイスクールD×D,53.0386,2012-01-06,8.541,1944,False
+94,67389,Golden Time,['JP'],ja,ゴールデンタイム,18.6208,2013-10-03,8.539,556,False
+95,204154,Scavengers Reign,['US'],en,Scavengers Reign,22.184,2023-10-19,8.538,300,False
+96,79744,The Rookie,['US'],en,The Rookie,303.7086,2018-10-16,8.537,2589,False
+97,114410,Chainsaw Man,['JP'],ja,チェンソーマン,35.6338,2022-10-12,8.5,1845,False
+98,110070,Horimiya,['JP'],ja,ホリミヤ,27.9193,2021-01-10,8.5,1039,False
+99,31910,Naruto Shippūden,['JP'],ja,ナルト 疾風伝,39.0978,2007-02-15,8.535,8385,False
+100,125910,Young Royals,['SE'],sv,Young Royals,28.8841,2021-07-01,8.534,1148,False
+101,135157,Alchemy of Souls,['KR'],ko,환혼,37.7883,2022-06-18,8.532,700,False
+102,89901,Dickinson,['US'],en,Dickinson,30.6502,2019-11-01,8.529,951,False
+103,60574,Peaky Blinders,['GB'],en,Peaky Blinders,87.1215,2013-09-12,8.529,10475,False
+104,37606,The Amazing World of Gumball,"['GB', 'IE', 'US']",en,The Amazing World of Gumball,117.475,2011-05-03,8.528,1591,False
+105,28136,Rurouni Kenshin,['JP'],ja,るろうに剣心 明治剣客浪漫譚,36.7424,1996-01-10,8.528,767,False
+106,83095,The Rising of the Shield Hero,['JP'],ja,盾の勇者の成り上がり,30.8786,2019-01-09,8.5,1430,False
+107,30991,Cowboy Bebop,['JP'],ja,カウボーイビバップ,42.8005,1998-04-03,8.524,1762,False
+108,96462,It's Okay to Not Be Okay,['KR'],ko,사이코지만 괜찮아,28.3116,2020-06-20,8.523,1400,False
+109,30981,Monster,['JP'],ja,MONSTER,23.2165,2004-04-07,8.5,666,False
+110,117376,Vincenzo,['KR'],ko,빈센조,42.1477,2021-02-20,8.522,1009,False
+111,106600,BTS In the SOOP,['KR'],ko,In the SOOP BTS편,8.1553,2020-08-19,8.522,402,False
+112,200709,Weak Hero,['KR'],ko,약한영웅,59.0645,2022-11-18,8.519,269,False
+113,68349,Weightlifting Fairy Kim Bok-joo,['KR'],ko,역도요정 김복주,15.4419,2016-11-16,8.519,905,False
+114,75006,The Umbrella Academy,['US'],en,The Umbrella Academy,37.0207,2019-02-15,8.518,9696,False
+115,73488,Les Contes de la rue Broca,['FR'],fr,Les Contes de la rue Broca,9.5136,1996-12-23,8.518,278,False
+116,32118,Generator Rex,['US'],en,Generator Rex,29.0949,2010-04-23,8.5,389,False
+117,207784,Delicious in Dungeon,['JP'],ja,ダンジョン飯,33.3656,2024-01-04,8.516,244,False
+118,94796,Crash Landing on You,['KR'],ko,사랑의 불시착,33.2593,2019-12-14,8.514,824,False
+119,333,Jewel in the Palace,['KR'],ko,대장금,27.6012,2003-09-15,8.513,261,False
+120,19885,Sherlock,['GB'],en,Sherlock,48.9584,2010-07-25,8.512,5838,False
+121,9160,Candy Candy,['JP'],ja,キャンディ・キャンディ,11.9235,1976-10-15,8.5,662,False
+122,110309,SK8 the Infinity,['JP'],ja,SK∞ エスケーエイト,21.5407,2021-01-10,8.5,296,False
+123,86034,Arifureta: From Commonplace to World's Strongest,['JP'],ja,ありふれた職業で世界最強,9.1021,2019-07-08,8.5,599,False
+124,154521,The Kardashians,['US'],en,The Kardashians,29.9494,2022-04-14,8.506,2105,False
+125,66433,Scarlet Heart: Ryeo,['KR'],ko,달의 연인 - 보보경심 려,19.9413,2016-08-29,8.505,544,False
+126,15260,Adventure Time,['US'],en,Adventure Time,108.181,2010-04-05,8.501,2917,False
+127,100088,The Last of Us,['US'],en,The Last of Us,75.7488,2023-01-15,8.5,6343,False
+128,65648,Maid Sama!,['JP'],ja,会長はメイド様！,24.757,2010-04-02,8.499,593,False
+129,35935,Berserk,['JP'],ja,剣風伝奇ベルセルク,29.5139,1997-10-08,8.5,684,False
+130,83880,Our Planet,['GB'],en,Our Planet,15.1067,2019-04-05,8.496,405,False
+131,73223,Black Clover,['JP'],ja,ブラッククローバー,15.1934,2017-10-03,8.496,1976,False
+132,108291,Snowdrop,['KR'],ko,설강화,18.5327,2021-12-18,8.495,290,False
+133,67075,Mob Psycho 100,['JP'],ja,モブサイコ100,52.2868,2016-07-12,8.495,1183,False
+134,87461,The Helpful Fox Senko-san,['JP'],ja,世話やきキツネの仙狐さん,26.2443,2019-04-10,8.5,220,False
+135,83639,Girl from Nowhere,['TH'],th,เด็กใหม่,22.8608,2018-10-27,8.493,890,False
+136,30669,Yu Yu Hakusho,['JP'],ja,幽☆遊☆白書,13.4714,1992-10-10,8.5,458,False
+137,2192,Robotech,['US'],en,Robotech,2.6104,1985-03-04,8.491,338,False
+138,87432,We Never Learn,['JP'],ja,ぼくたちは勉強ができない,15.9578,2019-04-07,8.49,246,False
+139,117648,Clarkson's Farm,['GB'],en,Clarkson's Farm,37.0808,2021-06-11,8.488,335,False
+140,100049,TONIKAWA: Over the Moon for You,['JP'],ja,トニカクカワイイ,31.2816,2020-10-03,8.488,1518,False
+141,88803,Vinland Saga,['JP'],ja,ヴィンランド・サガ,15.4139,2019-07-08,8.488,806,False
+142,123249,My Dress-Up Darling,['JP'],ja,その着せ替え人形は恋をする,44.685,2022-01-09,8.5,771,False
+143,75214,Violet Evergarden,['JP'],ja,ヴァイオレット・エヴァーガーデン,28.4987,2018-01-11,8.5,859,False
+144,64196,Overlord,['JP'],ja,オーバーロード,45.8067,2015-07-07,8.486,1017,False
+145,225180,BLUE EYE SAMURAI,['US'],en,BLUE EYE SAMURAI,22.9176,2023-11-03,8.5,583,False
+146,65249,ERASED,['JP'],ja,僕だけがいない街,25.965,2016-01-08,8.483,1150,False
+147,197067,Extraordinary Attorney Woo,['KR'],ko,이상한 변호사 우영우,22.7064,2022-06-29,8.5,849,False
+148,3793,Invader ZIM,['US'],en,Invader ZIM,21.5808,2001-03-30,8.479,424,False
+149,1600,Ned's Declassified School Survival Guide,['US'],en,Ned's Declassified School Survival Guide,6.1782,2004-09-12,8.5,972,False
+150,105248,Cyberpunk: Edgerunners,['JP'],ja,サイバーパンク: エッジランナーズ,31.1608,2022-09-13,8.479,1540,False
+151,79732,She-Ra and the Princesses of Power,['US'],en,She-Ra and the Princesses of Power,26.5993,2018-11-13,8.479,771,False
+152,37585,Kenichi: The Mightiest Disciple,['JP'],ja,史上最強の弟子ケンイチ,39.0525,2006-10-07,8.478,447,False
+153,97617,The Misfit of Demon King Academy,['JP'],ja,魔王学院の不適合者 ～史上最強の魔王の始祖、転生して子孫たちの学校へ通う～,12.1619,2020-07-04,8.476,820,False
+154,96150,Seton Academy: Join the Pack!,['JP'],ja,群れなせ！シートン学園,15.636,2020-01-07,8.5,231,False
+155,218539,My Demon,['KR'],ko,마이데몬,33.4519,2023-11-24,8.475,563,False
+156,126485,Moving,['KR'],ko,무빙,32.722,2023-08-09,8.473,225,False
+157,79818,Meteor Garden,['CN'],zh,流星花园,28.644,2018-07-09,8.5,589,False
+158,71712,The Good Doctor,['US'],en,The Good Doctor,94.3013,2017-09-25,8.475,12603,False
+159,62602,Blue Spring Ride,['JP'],ja,アオハライド,13.159,2014-07-08,8.474,321,False
+160,96160,My Holo Love,['KR'],ko,나 홀로 그대,13.998,2020-02-07,8.5,864,False
+161,2004,Malcolm in the Middle,['US'],en,Malcolm in the Middle,57.4627,2000-01-09,8.473,4574,False
+162,58474,Cosmos,['US'],en,Cosmos,32.3165,2014-03-09,8.472,1587,False
+163,99779,Noblesse,['JP'],ja,NOBLESSE -ノブレス-,12.8986,2020-10-08,8.471,409,False
+164,126308,Shōgun,['US'],en,Shōgun,33.3333,2024-02-27,8.469,1414,False
+165,42444,Saint Seiya,['JP'],ja,聖闘士星矢,27.4996,1986-10-11,8.5,1327,False
+166,3498,Wizards of Waverly Place,['US'],en,Wizards of Waverly Place,41.2067,2007-10-12,8.469,1002,False
+167,4194,Star Wars: The Clone Wars,['US'],en,Star Wars: The Clone Wars,79.4323,2008-10-03,8.468,2175,False
+168,136369,Tomorrow,['KR'],ko,내일,18.0798,2022-04-01,8.466,250,False
+169,62565,My Love Story!!,['JP'],ja,俺物語!!,19.4419,2015-04-09,8.5,352,False
+170,34524,Teen Wolf,['US'],en,Teen Wolf,83.5361,2011-06-05,8.463,4480,False
+171,66330,W: Two Worlds,['KR'],ko,W(더블유),11.5773,2016-07-20,8.5,935,False
+172,136283,The Glory,['KR'],ko,더 글로리,36.6043,2022-12-30,8.5,800,False
+173,87739,The Queen's Gambit,['US'],en,The Queen's Gambit,23.5285,2020-10-23,8.461,4999,False
+174,154825,Business Proposal,['KR'],ko,사내맞선,26.2869,2022-02-28,8.46,631,False
+175,84669,The Quintessential Quintuplets,['JP'],ja,五等分の花嫁,27.145,2019-01-11,8.46,716,False
+176,72517,Classroom of the Elite,['JP'],ja,ようこそ実力至上主義の教室へ,38.2754,2017-07-12,8.459,707,False
+177,66078,Twin Star Exorcists,['JP'],ja,双星の陰陽師,31.3564,2016-04-06,8.5,356,False
+178,114868,Record of Ragnarok,['JP'],ja,終末のワルキューレ,21.8153,2021-06-17,8.458,1721,False
+179,1399,Game of Thrones,['US'],en,Game of Thrones,206.2234,2011-04-17,8.457,25314,False
+180,111819,TSUKIMICHI -Moonlit Fantasy-,['JP'],ja,月が導く異世界道中,34.3068,2021-07-07,8.456,379,False
+181,92621,Brassic,['GB'],en,Brassic,31.7931,2019-08-22,8.5,215,False
+182,35753,The Familiar of Zero,['JP'],ja,ゼロの使い魔,9.1644,2006-07-03,8.5,570,False
+183,247718,MobLand,"['GB', 'US']",en,MobLand,73.5747,2025-03-30,8.453,331,False
+184,76479,The Boys,['US'],en,The Boys,98.9419,2019-07-25,8.453,11135,False
+185,35894,Zatch Bell!,['JP'],ja,金色のガッシュベル!!,59.6035,2003-04-06,8.5,247,False
+186,107113,Only Murders in the Building,['US'],en,Only Murders in the Building,46.7173,2021-08-31,8.5,1831,False
+187,62273,Food Wars! Shokugeki no Soma,['JP'],ja,食戟のソーマ,22.447,2015-04-04,8.452,754,False
+188,6357,The Twilight Zone,['US'],en,The Twilight Zone,44.167,1959-10-02,8.5,949,False
+189,2723,Samurai Jack,['US'],en,Samurai Jack,47.4083,2001-08-10,8.5,826,False
+190,129888,Twenty Five Twenty One,['KR'],ko,스물다섯 스물하나,25.5986,2022-02-12,8.5,268,False
+191,92468,La Familia del Barrio,['MX'],es,La Familia del Barrio,4.0193,2004-08-20,8.451,488,False
+192,86836,"Why the Hell Are You Here, Teacher!?",['JP'],ja,なんでここに先生が!?,17.4481,2019-04-08,8.451,677,False
+193,82684,That Time I Got Reincarnated as a Slime,['JP'],ja,転生したらスライムだった件,18.8425,2018-10-02,8.4,793,False
+194,68267,Trollhunters: Tales of Arcadia,['US'],en,Trollhunters: Tales of Arcadia,28.796,2016-12-23,8.446,1104,False
+195,63174,Lucifer,['US'],en,Lucifer,116.1255,2016-01-25,8.4,15060,False
+196,90937,BEASTARS,['JP'],ja,BEASTARS,33.7317,2019-10-10,8.445,1210,False
+197,253905,When the Phone Rings,['KR'],ko,지금 거신 전화는,17.4487,2024-11-22,8.442,243,False
+198,45783,Kuroko's Basketball,['JP'],ja,黒子のバスケ,12.9993,2012-04-08,8.4,563,False
+199,79460,Legacies,['US'],en,Legacies,42.899,2018-10-25,8.44,2957,False
+200,42509,Steins;Gate,['JP'],ja,Steins;Gate,42.1371,2011-04-06,8.44,847,False
+201,117378,Mouse,['KR'],ko,마우스,21.1426,2021-03-03,8.4,285,False
+202,107124,Animaniacs,['US'],en,Animaniacs,40.8276,2020-11-20,8.439,577,False
+203,105009,Tokyo Revengers,['JP'],ja,東京リベンジャーズ,34.0015,2021-04-11,8.434,1243,False
+204,236873,Rigo,['CO'],es,Rigo,10.1972,2023-10-08,8.4,310,False
+205,1668,Friends,['US'],en,Friends,125.2691,1994-09-22,8.43,8477,False
+206,43017,Great Teacher Onizuka,['JP'],ja,グレート・ティーチャー・オニヅカ,9.4285,1999-06-30,8.429,224,False
+207,100281,Moriarty the Patriot,['JP'],ja,憂国のモリアーティ,28.9914,2020-10-11,8.426,217,False
+208,69050,Riverdale,['US'],en,Riverdale,82.4529,2017-01-26,8.426,13584,False
+209,1409,Sons of Anarchy,['US'],en,Sons of Anarchy,87.2985,2008-09-03,8.424,3047,False
+210,106292,Julie and the Phantoms,['US'],en,Julie and the Phantoms,11.2186,2020-09-10,8.425,602,False
+211,62104,The Seven Deadly Sins,['JP'],ja,七つの大罪,7.9906,2014-10-05,8.425,5032,False
+212,56568,NANA,['JP'],ja,NANA,34.3944,2006-04-05,8.4,213,False
+213,82856,The Mandalorian,['US'],en,The Mandalorian,65.3684,2019-11-12,8.421,10437,False
+214,70637,Akashic Records of Bastard Magic Instructor,['JP'],ja,ロクでなし魔術講師と禁忌教典,19.2834,2017-04-04,8.4,575,False
+215,63314,Club de Cuervos,['MX'],es,Club de Cuervos,15.0341,2015-08-07,8.421,304,False
+216,221851,Marry My Husband,['KR'],ko,내 남편과 결혼해줘,37.0004,2024-01-01,8.42,583,False
+217,107329,Go Ahead,['CN'],zh,以家人之名,16.5566,2020-08-10,8.42,201,False
+218,91425,Infinity Train,['US'],en,Infinity Train,20.0571,2019-08-05,8.4,279,False
+219,70523,Dark,['DE'],de,Dark,43.182,2017-12-01,8.419,7039,False
+220,73833,The Ancient Magus' Bride,['JP'],ja,魔法使いの嫁,21.95,2017-10-08,8.4,400,False
+221,61752,Hellsing Ultimate,['JP'],ja,ヘルシング アルティメット,22.2428,2006-02-10,8.4,651,False
+222,119051,Wednesday,['US'],en,Wednesday,72.9918,2022-11-23,8.415,9194,False
+223,81318,Love By Chance,['TH'],th,บังเอิญรัก,8.8485,2018-08-03,8.4,206,False
+224,61175,Steven Universe,['US'],en,Steven Universe,53.8231,2013-11-04,8.4,1247,False
+225,194764,The Penguin,['US'],en,The Penguin,40.1095,2024-09-19,8.413,1024,False
+226,96162,Itaewon Class,['KR'],ko,이태원 클라쓰,15.1219,2020-01-31,8.4,362,False
+227,100834,Veneno,['ES'],es,Veneno,9.0314,2020-03-29,8.411,1405,False
+228,62110,Assassination Classroom,['JP'],ja,暗殺教室,40.3115,2015-01-10,8.411,1116,False
+229,61461,Yona of the Dawn,['JP'],ja,暁のヨナ,30.1998,2014-10-07,8.4,268,False
+230,58841,Chicago P.D.,['US'],en,Chicago P.D.,97.2699,2014-01-08,8.4,2478,False
+231,12637,Rebelde,['MX'],es,Rebelde,19.9905,2004-10-04,8.41,5166,False
+232,218230,Death's Game,['KR'],ko,"이재, 곧 죽습니다",36.6581,2023-12-15,8.409,523,False
+233,44006,Chicago Fire,['US'],en,Chicago Fire,110.6064,2012-10-10,8.4,2283,False
+234,74016,The Resident,['US'],en,The Resident,49.8428,2018-01-21,8.405,1259,False
+235,128876,The Beatles: Get Back,"['NZ', 'GB']",en,The Beatles: Get Back,7.7048,2021-11-25,8.398,377,False
+236,95396,Severance,['US'],en,Severance,64.9698,2022-02-17,8.401,2093,False
+237,63926,One-Punch Man,['JP'],ja,ワンパンマン,36.1206,2015-10-05,8.4,3770,False
+238,210942,Lookism,['KR'],ko,외모지상주의,10.4292,2022-12-08,8.399,268,False
+239,68188,"Kiss Him, Not Me",['JP'],ja,私がモテてどうすんだ,13.425,2016-10-07,8.399,307,False
+240,112160,The Way of the Househusband,['JP'],ja,極主夫道,25.6284,2021-04-08,8.4,459,False
+241,99489,The Penthouse,['KR'],ko,펜트하우스,28.1117,2020-10-26,8.398,236,False
+242,68854,From Me to You: Kimi ni Todoke,['JP'],ja,君に届け,31.327,2009-10-07,8.398,319,False
+243,135918,Tear Along the Dotted Line,['IT'],it,Strappare lungo i bordi,5.3629,2021-11-17,8.4,440,False
+244,96316,Rent-a-Girlfriend,['JP'],ja,彼女、お借りします,62.5104,2020-07-11,8.4,906,False
+245,33217,Young Justice,['US'],en,Young Justice,64.6936,2010-11-26,8.393,1151,False
+246,74387,Final Space,"['US', 'CA']",en,Final Space,25.6521,2018-02-26,8.391,896,False
+247,97546,Ted Lasso,['US'],en,Ted Lasso,59.2346,2020-08-14,8.39,2008,False
+248,72636,Made in Abyss,['JP'],ja,メイドインアビス,34.9229,2017-07-07,8.388,556,False
+249,229480,No Gain No Love,['KR'],ko,손해 보기 싫어서,18.5217,2024-08-26,8.387,231,False
+250,250670,Maxton Hall - The World Between Us,['DE'],de,Maxton Hall - Die Welt Zwischen Uns,29.9727,2024-05-09,8.385,523,False
+251,126506,Smiling Friends,['US'],en,Smiling Friends,21.7909,2020-04-01,8.4,262,False
+252,72296,My First Girlfriend Is a Gal,['JP'],ja,はじめてのギャル,17.8079,2017-07-12,8.4,394,False
+253,3570,Sailor Moon,['JP'],ja,美少女戦士セーラームーン,63.1573,1992-03-07,8.379,982,False
+254,4087,The X-Files,['US'],en,The X-Files,96.9779,1993-09-10,8.378,3288,False
+255,30984,Bleach,['JP'],ja,BLEACH,111.9577,2004-10-05,8.372,1968,False
+256,99777,Onyx Equinox,['US'],en,Onyx Equinox,3.49,2020-11-21,8.371,248,False
+257,615,Futurama,['US'],en,Futurama,69.9758,1999-03-28,8.371,3468,False
+258,655,Star Trek: The Next Generation,['US'],en,Star Trek: The Next Generation,94.9766,1987-09-28,8.368,1603,False
+259,604,Teen Titans,['US'],en,Teen Titans,17.9848,2003-07-19,8.367,1252,False
+260,65931,Bungo Stray Dogs,['JP'],ja,文豪ストレイドッグス,63.4467,2016-04-07,8.366,392,False
+261,123876,Komi Can't Communicate,['JP'],ja,古見さんは、コミュ症です。,29.3785,2021-10-07,8.366,518,False
+262,88046,Fire Force,['JP'],ja,炎炎ノ消防隊,13.3332,2019-07-05,8.365,565,False
+263,46260,Naruto,['JP'],ja,ナルト,92.4634,2002-10-03,8.4,5741,False
+264,213402,Campfire Cooking in Another World with My Absurd Skill,['JP'],ja,とんでもスキルで異世界放浪メシ,34.5364,2023-01-11,8.362,224,False
+265,46004,Date A Live,['JP'],ja,デート・ア・ライブ,42.532,2013-04-06,8.4,461,False
+266,5920,The Mentalist,['US'],en,The Mentalist,114.0046,2008-09-23,8.362,3960,False
+267,98123,The Daily Life of the Immortal King,['CN'],zh,仙王的日常生活,33.2664,2020-01-18,8.4,675,False
+268,90660,KENGAN ASHURA,['JP'],ja,ケンガンアシュラ,35.3935,2019-07-31,8.361,986,False
+269,78173,Dragons: Race to the Edge,['US'],en,Dragons: Race to the Edge,46.7137,2015-06-26,8.4,428,False
+270,71694,Snowfall,['US'],en,Snowfall,61.032,2017-07-05,8.36,629,False
+271,108284,Tale of the Nine Tailed,['KR'],ko,구미호뎐,19.614,2020-10-07,8.353,467,False
+272,2190,South Park,['US'],en,South Park,146.0586,1997-08-13,8.4,4609,False
+273,203737,Oshi No Ko,['JP'],ja,【推しの子】,50.3122,2023-04-12,8.357,269,False
+274,46994,Slugterra,['CA'],en,Slugterra,20.0646,2012-10-15,8.357,866,False
+275,42589,Another,['JP'],ja,Another,22.9703,2012-01-10,8.357,999,False
+276,16946,Life,['GB'],en,Life,9.6076,2009-10-11,8.355,370,False
+277,80350,New Amsterdam,['US'],en,New Amsterdam,45.9612,2018-09-25,8.353,1032,False
+278,65143,Descendants of the Sun,['KR'],ko,태양의 후예,23.1615,2016-02-24,8.353,758,False
+279,13579,The Blue Planet,['GB'],en,The Blue Planet,12.8177,2001-09-12,8.353,361,False
+280,61923,Star vs. the Forces of Evil,['US'],en,Star vs. the Forces of Evil,54.3693,2015-01-18,8.4,1434,False
+281,61459,Parasyte -the maxim-,['JP'],ja,寄生獣 セイの格率,27.0394,2014-10-09,8.352,1276,False
+282,226241,VGLY,['MX'],es,VGLY,7.5681,2023-05-25,8.351,208,False
+283,2038,Drake & Josh,['US'],en,Drake & Josh,14.8958,2004-01-11,8.351,1882,False
+284,12971,Dragon Ball Z,['JP'],ja,ドラゴンボールゼット,91.4189,1989-04-26,8.3,4630,False
+285,100757,Outer Banks,['US'],en,Outer Banks,61.8747,2020-04-15,8.349,1073,False
+286,8724,Frozen Planet,['GB'],en,Frozen Planet,12.2202,2011-10-26,8.346,286,False
+287,1920,Twin Peaks,['US'],en,Twin Peaks,72.3832,1990-04-08,8.346,2289,False
+288,215720,Queen of Tears,['KR'],ko,눈물의 여왕,27.4963,2024-03-09,8.345,398,False
+289,16286,"Yo soy Betty, la fea",['CO'],es,"Yo soy Betty, la fea",50.7247,1999-10-25,8.345,3458,False
+290,83097,The Promised Neverland,['JP'],ja,約束のネバーランド,27.5089,2019-01-11,8.343,1178,False
+291,69291,Miss Kobayashi's Dragon Maid,['JP'],ja,小林さんちのメイドラゴン,32.5623,2017-01-12,8.3,835,False
+292,204832,MASHLE: MAGIC AND MUSCLES,['JP'],ja,マッシュル-MASHLE-,53.6329,2023-04-08,8.34,551,False
+293,121964,The Case Study of Vanitas,['JP'],ja,ヴァニタスの手記,30.34,2021-07-03,8.3,222,False
+294,1437,Firefly,['US'],en,Firefly,35.3698,2002-09-20,8.34,2202,False
+295,74440,Harley Quinn,['US'],en,Harley Quinn,44.9159,2019-11-29,8.339,1091,False
+296,88043,Magical Sempai,['JP'],ja,手品先輩,13.9569,2019-07-02,8.337,323,False
+297,31724,Code Geass: Lelouch of the Rebellion,['JP'],ja,コードギアス 反逆のルルーシュ,44.0256,2006-10-05,8.337,801,False
+298,79434,What's Wrong with Secretary Kim,['KR'],ko,김비서가 왜 그럴까,26.6379,2018-06-06,8.3,650,False
+299,153312,Tulsa King,['US'],en,Tulsa King,70.8645,2022-11-13,8.335,2191,False
+300,99071,Redo of Healer,['JP'],ja,回復術士のやり直し,27.7283,2021-01-13,8.335,977,False
+301,51817,Teenage Mutant Ninja Turtles,['US'],en,Teenage Mutant Ninja Turtles,44.319,2012-09-28,8.332,748,False
+302,24835,Clannad,['JP'],ja,CLANNAD,22.0802,2007-10-05,8.329,450,False
+303,2309,Danny Phantom,['US'],en,Danny Phantom,8.315,2004-04-03,8.3,1119,False
+304,94997,House of the Dragon,['US'],en,House of the Dragon,70.1952,2022-08-21,8.33,5417,False
+305,62450,Plastic Memories,['JP'],ja,プラスティック･メモリーズ,16.539,2015-04-05,8.3,221,False
+306,4500,The Wonder Years,['US'],en,The Wonder Years,48.7443,1988-01-31,8.328,1037,False
+307,42671,Elfen Lied,['JP'],ja,エルフェンリート,20.4757,2004-07-25,8.3,1346,False
+308,127529,Bloodhounds,['KR'],ko,사냥개들,33.9815,2023-06-09,8.325,440,False
+309,76747,On My Block,['US'],en,On My Block,16.0618,2018-03-16,8.325,664,False
+310,94404,Dorohedoro,['JP'],ja,ドロヘドロ,41.5617,2020-01-13,8.3,362,False
+311,46041,My Little Monster,['JP'],ja,となりの怪物くん,15.4171,2012-10-02,8.323,341,False
+312,6040,Ben 10: Alien Force,['US'],en,Ben 10: Alien Force,24.9572,2008-04-18,8.321,1123,False
+313,91801,Welcome to Demon School! Iruma-kun,['JP'],ja,魔入りました！入間くん,14.273,2019-10-05,8.3,264,False
+314,67676,The Disastrous Life of Saiki K.,['JP'],ja,斉木楠雄のΨ難,34.0273,2016-07-11,8.325,334,False
+315,18165,The Vampire Diaries,['US'],en,The Vampire Diaries,125.0466,2009-09-10,8.3,9262,False
+316,114395,A Love So Beautiful,['KR'],ko,아름다웠던 우리에게,9.4587,2020-12-28,8.314,586,False
+317,98986,Uzaki-chan Wants to Hang Out!,['JP'],ja,宇崎ちゃんは遊びたい！,20.6909,2020-07-10,8.3,960,False
+318,46028,Girl Meets World,['US'],en,Girl Meets World,34.2708,2014-06-27,8.313,703,False
+319,113268,The Uncanny Counter,['KR'],ko,경이로운 소문,45.611,2020-11-28,8.3,375,False
+320,74081,Blend · S,['JP'],ja,ブレンド・S,2.999,2017-10-08,8.3,249,False
+321,63145,Charlotte,['JP'],ja,シャーロット,19.546,2015-07-05,8.311,607,False
+322,113808,Seirei Gensouki: Spirit Chronicles,['JP'],ja,精霊幻想記,24.6721,2021-07-06,8.309,228,False
+323,17149,Vampire Knight,['JP'],ja,ヴァンパイア騎士,15.0382,2008-04-08,8.309,319,False
+324,158793,Harina,['MX'],es,Harina,8.8897,2022-03-10,8.308,208,False
+325,202284,Ninja Kamui,['US'],en,Ninja Kamui,22.7287,2024-02-11,8.306,309,False
+326,61670,Healer,['KR'],ko,힐러,17.5046,2014-12-08,8.3,295,False
+327,95171,Prehistoric Planet,['GB'],en,Prehistoric Planet,28.1509,2022-05-23,8.3,446,False
+328,74682,I Am Not a Robot,['KR'],ko,로봇이 아니야,5.1083,2017-12-06,8.304,794,False
+329,62568,Yamada-kun and the Seven Witches,['JP'],ja,山田くんと7人の魔女,16.6735,2015-04-12,8.303,233,False
+330,85404,Touch Your Heart,['KR'],ko,진심이 닿다,15.8952,2019-02-06,8.302,343,False
+331,38603,Beelzebub,['JP'],ja,べるぜバブ,36.9011,2011-01-09,8.302,253,False
+332,4057,Criminal Minds,['US'],en,Criminal Minds,159.9904,2005-09-22,8.302,3878,False
+333,60957,My Love From Another Star,['KR'],ko,별에서 온 그대,19.5907,2013-12-18,8.3,786,False
+334,1063,Samurai Champloo,['JP'],ja,サムライチャンプルー,25.2263,2004-05-20,8.3,698,False
+335,99654,18 Again,['KR'],ko,18 어게인,7.8486,2020-09-21,8.3,242,False
+336,1622,Supernatural,['US'],en,Supernatural,263.0525,2005-09-13,8.3,7916,False
+337,93149,Plunderer,['JP'],ja,プランダラ,18.6918,2020-01-09,8.298,762,False
+338,61192,Fated to Love You,['KR'],ko,운명처럼 널 사랑해,15.4099,2014-07-02,8.298,257,False
+339,34109,Bakugan Battle Brawlers,"['JP', 'JM', 'CA']",ja,爆丸バトルブローラーズ,8.8432,2007-04-05,8.298,376,False
+340,100087,Hasta que la plata nos separe,['CO'],es,Hasta que la plata nos separe,10.9071,2006-05-22,8.297,397,False
+341,85552,Euphoria,['US'],en,Euphoria,70.1451,2019-06-16,8.296,10095,False
+342,67126,Himouto! Umaru-chan,['JP'],ja,干物妹! うまるちゃん,21.3538,2015-07-09,8.3,672,False
+343,62650,Chicago Med,['US'],en,Chicago Med,83.7751,2015-11-17,8.3,1196,False
+344,79084,POSE,['US'],en,POSE,20.6364,2018-06-03,8.293,565,False
+345,888,Spider-Man,['US'],en,Spider-Man,40.7837,1994-11-19,8.292,1060,False
+346,93846,The King: Eternal Monarch,['KR'],ko,더 킹 : 영원의 군주,25.7734,2020-04-17,8.291,869,False
+347,21631,Physics or Chemistry,['ES'],es,Física o química,17.1456,2008-02-04,8.3,294,False
+348,60622,Fargo,['US'],en,Fargo,76.8172,2014-04-15,8.29,2937,False
+349,219937,Dexter: Original Sin,['US'],en,Dexter: Original Sin,31.4057,2024-12-15,8.3,243,False
+350,4629,Stargate SG-1,"['CA', 'US']",en,Stargate SG-1,105.4409,1997-07-27,8.288,1672,False
+351,42009,Black Mirror,['GB'],en,Black Mirror,95.1016,2011-12-04,8.287,5610,False
+352,92983,Vagabond,['KR'],ko,배가본드,24.5286,2019-09-20,8.286,477,False
+353,61374,Tokyo Ghoul,['JP'],ja,東京喰種トーキョーグール,52.6769,2014-07-04,8.3,2397,False
+354,61223,Akame ga Kill!,['JP'],ja,アカメが斬る！,38.1495,2014-07-07,8.286,1120,False
+355,99966,All of Us Are Dead,['KR'],ko,지금 우리 학교는,57.323,2022-01-28,8.285,4115,False
+356,97890,Power Book II: Ghost,['US'],en,Power Book II: Ghost,22.0011,2020-09-06,8.3,333,False
+357,85702,PEN15,['US'],en,PEN15,23.2852,2019-02-08,8.3,282,False
+358,65676,My Teen Romantic Comedy SNAFU,['JP'],ja,やはり俺の青春ラブコメはまちがっている。,30.3174,2013-04-05,8.283,535,False
+359,208336,Revenge of Others,['KR'],ko,3인칭 복수,19.8792,2022-11-09,8.281,274,False
+360,87784,Defending Jacob,['US'],en,Defending Jacob,21.4394,2020-04-24,8.28,1483,False
+361,67070,Fleabag,['GB'],en,Fleabag,21.5514,2016-07-21,8.28,1611,False
+362,61602,Cumbia Ninja,['CO'],es,Cumbia Ninja,7.6503,2013-09-05,8.28,305,False
+363,46648,True Detective,['US'],en,True Detective,80.8265,2014-01-12,8.28,3715,False
+364,14929,Heartland,['CA'],en,Heartland,66.3668,2007-10-14,8.279,565,False
+365,208336,Revenge of Others,['KR'],ko,3인칭 복수,19.8792,2022-11-09,8.281,274,False
+366,67667,Beyblade Burst,['JP'],ja,ベイブレードバースト,51.4818,2016-04-04,8.278,326,False
+367,61852,Henry Danger,['US'],en,Henry Danger,55.1149,2014-07-26,8.278,1118,False
+368,61389,Saint Seiya: The Lost Canvas,['JP'],ja,聖闘士星矢 THE LOST CANVAS 冥王神話,27.432,2009-06-24,8.278,624,False
+369,2710,It's Always Sunny in Philadelphia,['US'],en,It's Always Sunny in Philadelphia,88.8438,2005-08-04,8.277,1183,False
+370,76331,Succession,['US'],en,Succession,50.1143,2018-06-03,8.3,1369,False
+371,63767,She Was Pretty,['KR'],ko,그녀는 예뻤다,13.0137,2015-09-16,8.276,941,False
+372,118357,1883,['US'],en,1883,31.1104,2021-12-19,8.273,776,False
+373,8880,Space Cobra,['JP'],ja,スペースコブラ,18.8414,1982-10-07,8.3,203,False
+374,46922,Ben 10: Omniverse,['US'],en,Ben 10: Omniverse,24.6512,2012-08-01,8.3,483,False
+375,96648,Sweet Home,['KR'],ko,스위트홈,49.2256,2020-12-18,8.268,1477,False
+376,95601,Merlí. Sapere Aude,['ES'],ca,Merlí. Sapere Aude,12.6513,2019-12-05,8.268,818,False
+377,92592,BNA,['JP'],ja,BNA ビー・エヌ・エー,19.4492,2020-04-09,8.3,406,False
+378,83867,Andor,['US'],en,Andor,61.1849,2022-09-21,8.269,1622,False
+379,39351,Grimm,['US'],en,Grimm,80.1548,2011-10-28,8.267,3357,False
+380,39351,Grimm,['US'],en,Grimm,80.1548,2011-10-28,8.267,3357,False
+381,117303,Lessons in Chemistry,['US'],en,Lessons in Chemistry,27.0413,2023-10-12,8.3,301,False
+382,89641,Love Alarm,['KR'],ko,좋아하면 울리는,17.5896,2019-08-22,8.266,2008,False
+383,112163,High-Rise Invasion,['JP'],ja,天空侵犯,16.3285,2021-02-25,8.264,715,False
+384,105556,"DON'T TOY WITH ME, MISS NAGATORO",['JP'],ja,イジらないで、長瀞さん,25.6285,2021-04-11,8.3,774,False
+385,96713,The Midnight Gospel,['US'],en,The Midnight Gospel,13.5383,2020-04-20,8.264,875,False
+386,112888,True Beauty,['KR'],ko,여신강림,53.2505,2020-12-09,8.263,2437,False
+387,2207,Fawlty Towers,['GB'],en,Fawlty Towers,16.2141,1975-09-19,8.263,737,False
+388,71024,Castlevania,['US'],en,Castlevania,26.1949,2017-07-07,8.3,1420,False
+389,1400,Seinfeld,['US'],en,Seinfeld,120.2417,1989-07-05,8.261,2142,False
+390,39434,AnoHana: The Flower We Saw That Day,['JP'],ja,あの日見た花の名前を僕達はまだ知らない。,20.4427,2011-04-15,8.3,409,False
+391,12609,Dragon Ball,['JP'],ja,ドラゴンボール,2.1445,1986-02-26,8.258,3215,False
+392,688,The West Wing,['US'],en,The West Wing,38.04,1999-09-22,8.257,520,False
+393,84200,Justice League Unlimited,['US'],en,Justice League Unlimited,30.6715,2004-07-31,8.3,810,False
+394,64710,Noragami,['JP'],ja,ノラガミ,34.6679,2014-01-05,8.255,639,False
+395,63333,The Last Kingdom,['GB'],en,The Last Kingdom,50.2769,2015-10-10,8.255,1833,False
+396,849,Monty Python's Flying Circus,['GB'],en,Monty Python's Flying Circus,20.0855,1969-10-05,8.255,655,False
+397,52814,Halo,['US'],en,Halo,48.6098,2022-03-24,8.254,2990,False
+398,84231,Wayne,['US'],en,Wayne,4.5989,2019-01-16,8.3,512,False
+399,73586,Yellowstone,['US'],en,Yellowstone,109.2256,2018-06-20,8.252,2816,False
+400,1988,ThunderCats,['US'],en,ThunderCats,7.8947,1985-01-23,8.3,1050,False
+401,101972,Our Last Crusade or the Rise of a New World,['JP'],ja,キミと僕の最後の戦場、あるいは世界が始まる聖戦,23.5868,2020-10-04,8.3,235,False
+402,93256,Cautious Hero: The Hero Is Overpowered but Overly Cautious,['JP'],ja,慎重勇者～この勇者が俺TUEEEくせに慎重すぎる～,21.731,2019-10-02,8.2,267,False
+403,62560,Mr. Robot,['US'],en,Mr. Robot,57.7573,2015-06-24,8.249,4915,False
+404,34742,To LOVE-Ru,['JP'],ja,To LOVEる -とらぶる-,34.7648,2008-04-04,8.249,393,False
+405,1891,Rome,['US'],en,Rome,31.0528,2005-08-28,8.248,1358,False
+406,95599,Kipo and the Age of Wonderbeasts,['US'],en,Kipo and the Age of Wonderbeasts,16.7971,2020-01-14,8.247,223,False
+407,62640,Nisekoi,['JP'],ja,ニセコイ,20.336,2014-01-11,8.247,326,False
+408,21510,White Collar,['US'],en,White Collar,54.6194,2009-10-23,8.2,1445,False
+409,81046,The Dragon Prince,['US'],en,The Dragon Prince,37.0406,2018-09-14,8.246,651,False
+410,79525,The Last Dance,['US'],en,The Last Dance,21.2122,2020-04-19,8.2,1372,False
+411,110492,Peacemaker,['US'],en,Peacemaker,46.4027,2022-01-13,8.2,2815,False
+412,40008,Hannibal,['US'],en,Hannibal,47.4911,2013-04-04,8.2,2650,False
+413,902,Yu-Gi-Oh! Duel Monsters,['JP'],ja,遊☆戯☆王デュエルモンスターズ,16.36,2000-04-18,8.2,975,False
+414,206164,Dejémonos de Vargas,['CO'],es,Dejémonos de Vargas,13.9745,2022-07-13,8.244,316,False
+415,87527,My First First Love,['KR'],ko,첫사랑은 처음이라서,7.5693,2019-04-18,8.2,544,False
+416,2131,Daria,['US'],en,Daria,24.3059,1997-03-03,8.2,630,False
+417,106379,Fallout,['US'],en,Fallout,48.8005,2024-04-10,8.24,1974,False
+418,66082,Another Miss Oh,['KR'],ko,또 오해영,16.1133,2016-05-02,8.24,240,False
+419,65320,SKAM,['NO'],no,SKAM,16.2437,2015-09-25,8.24,720,False
+420,61456,Free!,['JP'],ja,Free!,28.2356,2013-07-04,8.239,230,False
+421,43982,Line of Duty,['GB'],en,Line of Duty,27.5528,2012-06-26,8.239,437,False
+422,81355,When They See Us,['US'],en,When They See Us,19.5816,2019-05-31,8.237,923,False
+423,71446,Money Heist,['ES'],es,La casa de papel,39.1304,2017-05-02,8.237,19001,False
+424,1777,Boy Meets World,['US'],en,Boy Meets World,34.3054,1993-09-24,8.238,522,False
+425,135934,The Legend of Vox Machina,['US'],en,The Legend of Vox Machina,52.9707,2022-01-27,8.236,512,False
+426,97860,Tower of God,['JP'],ja,神之塔 -Tower of God-,35.9842,2020-04-02,8.236,471,False
+427,2902,Queer As Folk,['US'],en,Queer As Folk,30.3532,2000-12-03,8.236,514,False
+428,86831,"Love, Death & Robots",['US'],en,"Love, Death & Robots",51.9631,2019-03-15,8.235,3634,False
+429,81358,Mr Inbetween,['US'],en,Mr Inbetween,20.0861,2018-09-25,8.235,253,False
+430,110356,My Name,['KR'],ko,마이 네임,22.8669,2021-10-15,8.233,955,False
+431,81356,Sex Education,['GB'],en,Sex Education,87.2485,2019-01-11,8.231,7541,False
+432,208493,"I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too",['JP'],ja,異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～,28.228,2023-04-07,8.2,246,False
+433,67136,This Is Us,['US'],en,This Is Us,70.0717,2016-09-20,8.23,1522,False
+434,61755,"WATAMOTE ~No Matter How I Look at It, It's You Guys Fault I'm Not Popular!~",['JP'],ja,私がモテないのはどう考えてもお前らが悪い！,11.0969,2013-07-09,8.228,312,False
+435,155226,Big Mouth,['KR'],ko,빅마우스,31.9554,2022-07-29,8.2,284,False
+436,131041,BLUE LOCK,['JP'],ja,ブルーロック,54.8233,2022-10-09,8.227,491,False
+437,99048,Start-Up,['KR'],ko,스타트업,17.3092,2020-10-17,8.227,333,False
+438,18123,Scooby-Doo! Mystery Incorporated,['US'],en,Scooby-Doo! Mystery Incorporated,22.1254,2010-07-12,8.227,1053,False
+439,98754,Club 57,"['IT', 'US']",es,Club 57,8.5917,2019-04-16,8.226,628,False
+440,114161,La saga: Negocio de Familia,['CO'],es,La saga: Negocio de Familia,3.2144,2004-09-20,8.225,240,False
+441,97525,To Your Eternity,['JP'],ja,不滅のあなたへ,31.6748,2021-04-12,8.2,276,False
+442,70593,Kingdom,['KR'],ko,킹덤,21.7678,2019-01-25,8.2,1112,False
+443,8974,Hell Girl,['JP'],ja,地獄少女,11.6244,2005-10-04,8.2,233,False
+444,37680,Suits,['US'],en,Suits,112.1258,2011-06-23,8.224,5328,False
+445,61611,Pinocchio,['KR'],ko,피노키오,17.8058,2014-11-12,8.2,634,False
+446,104699,SHAMAN KING,['JP'],ja,SHAMAN KING,45.2857,2021-04-01,8.2,294,False
+447,67872,Nosotros los Guapos,['MX'],es,Nosotros los Guapos,10.0952,2016-08-19,8.221,411,False
+448,58957,Nathan for You,['US'],en,Nathan for You,18.8845,2013-02-28,8.221,272,False
+449,31251,Victorious,['US'],en,Victorious,46.0509,2010-03-27,8.221,1661,False
+450,1416,Grey's Anatomy,['US'],en,Grey's Anatomy,281.3067,2005-03-27,8.221,10581,False
+451,75219,9-1-1,['US'],en,9-1-1,86.2596,2018-01-03,8.219,2645,False
+452,1095,Ghost in the Shell: Stand Alone Complex,['JP'],ja,攻殻機動隊 STAND ALONE COMPLEX,20.9678,2002-10-01,8.2,395,False
+453,90630,The Heart Is Never Wrong,['MX'],es,Juntos El Corazón Nunca Se Equivoca,8.4361,2019-06-23,8.2,372,False
+454,1457,Pride and Prejudice,['GB'],en,Pride and Prejudice,23.1958,1995-09-24,8.218,501,False
+455,1043,Ouran High School Host Club,['JP'],ja,桜蘭高校ホスト部,11.7069,2006-04-05,8.215,226,False
+456,33880,The Legend of Korra,['US'],en,The Legend of Korra,42.7514,2012-04-14,8.2,2168,False
+457,1087,Serial Experiments Lain,['JP'],ja,serial experiments lain,21.9415,1998-07-06,8.2,567,False
+458,104877,Love Is in the Air,['TR'],tr,Sen Çal Kapımı,31.816,2020-07-08,8.216,3080,False
+459,71365,Battlestar Galactica,['CA'],en,Battlestar Galactica,21.0789,2003-12-08,8.216,895,False
+460,48891,Brooklyn Nine-Nine,['US'],en,Brooklyn Nine-Nine,72.6769,2013-09-17,8.216,3640,False
+461,32351,Ugly Americans,['US'],en,Ugly Americans,16.167,2010-03-17,8.216,645,False
+462,236994,Dragon Ball DAIMA,['JP'],ja,ドラゴンボールDAIMA,38.3746,2024-10-11,8.215,507,False
+463,106519,"Higehiro: After Being Rejected, I Shaved and Took in a High School Runaway",['JP'],ja,ひげを剃る。そして女子高生を拾う。,15.8082,2021-04-05,8.2,244,False
+464,37863,Fullmetal Alchemist,['JP'],ja,鋼の錬金術師,39.9925,2003-10-04,8.215,946,False
+465,1911,Bones,['US'],en,Bones,124.1677,2005-09-13,8.2,3297,False
+466,1405,Dexter,['US'],en,Dexter,177.1341,2006-10-01,8.215,4763,False
+467,99778,The God of High School,['JP'],ja,THE GOD OF HIGH SCHOOL ゴッド・オブ・ハイスクール,21.9157,2020-07-06,8.214,714,False
+468,99494,Flower of Evil,['KR'],ko,악의 꽃,14.8177,2020-07-29,8.214,555,False
+469,157744,1923,['US'],en,1923,43.5824,2022-12-18,8.213,610,False
+470,103847,MATARIFE,['CO'],es,MATARIFE: Un genocida innombrable,0.8334,2020-05-22,8.2,324,False
+471,77169,Cobra Kai,['US'],en,Cobra Kai,83.0931,2018-05-02,8.212,6667,False
+472,42916,Toradora!,['JP'],ja,とらドラ！,29.3898,2008-10-02,8.213,607,False
+473,85271,WandaVision,['US'],en,WandaVision,34.0901,2021-01-15,8.212,12307,False
+474,95314,Juliantina,['MX'],es,Juliantina,3.7757,2019-11-08,8.2,282,False
+475,69740,Ozark,['US'],en,Ozark,49.6639,2017-07-21,8.211,2505,False
+476,21409,Dinosaur King,['JP'],ja,古代王者恐竜キング Dキッズ・アドベンチャー,19.6552,2007-02-04,8.2,403,False
+477,60797,Scorpion,['US'],en,Scorpion,54.3067,2014-09-22,8.21,4065,False
+478,1972,Battlestar Galactica,"['CA', 'US', 'GB']",en,Battlestar Galactica,56.0042,2004-10-18,8.21,1641,False
+479,76773,Station 19,['US'],en,Station 19,40.9009,2018-03-22,8.208,1504,False
+480,114547,Secrets of Sulphur Springs,['US'],en,Secrets of Sulphur Springs,18.6018,2021-01-15,8.2,256,False
+481,61695,Beyond the Boundary,['JP'],ja,境界の彼方,19.5393,2013-10-02,8.2,309,False
+482,31109,Ben 10: Ultimate Alien,['US'],en,Ben 10: Ultimate Alien,35.0822,2010-04-23,8.205,848,False
+483,65494,The Crown,"['GB', 'US']",en,The Crown,64.4638,2016-11-04,8.204,2209,False
+484,4604,Smallville,['US'],en,Smallville,76.3552,2001-10-16,8.204,4219,False
+485,118821,The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat,['JP'],ja,世界最高の暗殺者、異世界貴族に転生する,21.4126,2021-10-06,8.203,259,False
+486,67166,El marginal,['AR'],es,El marginal,12.1229,2016-06-02,8.2,405,False
+487,102903,Control Z,['MX'],es,Control Z,15.9307,2020-05-22,8.2,2328,False
+488,129478,The King's Affection,['KR'],ko,연모,22.3261,2021-10-11,8.2,278,False
+489,4336,Drawn Together,['US'],en,Drawn Together,23.3794,2004-10-27,8.2,1300,False
+490,115004,Mare of Easttown,['US'],en,Mare of Easttown,22.1749,2021-04-18,8.199,1469,False
+491,33623,The Avengers: Earth's Mightiest Heroes,['US'],en,The Avengers: Earth's Mightiest Heroes,40.5789,2010-10-20,8.198,736,False
+492,90,Mayday,['CA'],en,Mayday,113.2509,2003-09-03,8.2,265,False
+493,222766,The Day of the Jackal,['GB'],en,The Day of the Jackal,70.4819,2024-11-07,8.197,697,False
+494,105971,Star Wars: The Bad Batch,['US'],en,Star Wars: The Bad Batch,36.595,2021-05-04,8.2,1068,False
+495,79242,Chilling Adventures of Sabrina,['US'],en,Chilling Adventures of Sabrina,39.5046,2018-10-26,8.197,3625,False
+496,75865,Teasing Master Takagi-san,['JP'],ja,からかい上手の高木さん,29.6845,2018-01-08,8.197,373,False
+497,83103,Domestic Girlfriend,['JP'],ja,ドメスティックな彼女,18.3591,2019-01-12,8.192,439,False
+498,56570,Outlander,['US'],en,Outlander,69.479,2014-08-09,8.191,2693,False
+499,1395,Gossip Girl,['US'],en,Gossip Girl,32.159,2007-09-19,8.2,2194,False
+500,1395,Gossip Girl,['US'],en,Gossip Girl,32.159,2007-09-19,8.2,2194,False
+501,124364,FROM,['US'],en,FROM,99.4775,2022-02-20,8.189,2038,False
+502,132719,Money Heist: From Tokyo to Berlin,['ES'],es,La Casa de Papel: de Tokio a Berlín,13.0253,2021-09-03,8.185,208,False
+503,6782,Pucca,"['CA', 'US']",en,Pucca,20.7388,2006-09-18,8.185,585,False
+504,62715,Dragon Ball Super,['JP'],ja,ドラゴンボール超（スーパー）,48.3599,2015-07-05,8.182,5084,False
+505,115577,Sonic Prime,['US'],en,Sonic Prime,24.7829,2022-12-15,8.185,501,False
+506,45782,Sword Art Online,['JP'],ja,ソードアート・オンライン,35.9348,2012-07-08,8.179,1964,False
+507,9907,Chowder,['US'],en,Chowder,9.1926,2007-11-02,8.18,419,False
+508,113558,Pandillas guerra y paz,['CO'],es,Pandillas guerra y paz,3.695,1999-09-05,8.179,223,False
+509,60728,Kill la Kill,['JP'],ja,キルラキル,26.3622,2013-10-04,8.2,489,False
+510,2660,Codename: Kids Next Door,['US'],en,Codename: Kids Next Door,1.682,2002-12-06,8.2,744,False
+511,198004,King the Land,['KR'],ko,킹더랜드,33.6085,2023-06-17,8.178,533,False
+512,2085,Courage the Cowardly Dog,['US'],en,Courage the Cowardly Dog,41.8518,1999-11-12,8.2,1558,False
+513,4574,X-Men,['US'],en,X-Men,39.0316,1992-10-31,8.177,1259,False
+514,1981,Charmed,['US'],en,Charmed,46.2227,1998-10-07,8.2,2404,False
+515,121078,Mieruko-chan,['JP'],ja,見える子ちゃん,19.3815,2021-10-03,8.174,333,False
+516,84958,Loki,['US'],en,Loki,46.6448,2021-06-09,8.174,11951,False
+517,105797,Wizards: Tales of Arcadia,['US'],en,Wizards: Tales of Arcadia,18.7714,2020-08-07,8.2,378,False
+518,87083,Formula 1: Drive to Survive,['GB'],en,Formula 1: Drive to Survive,29.1633,2019-03-08,8.172,550,False
+519,77240,Captain Tsubasa,['JP'],ja,キャプテン翼,40.9812,2018-04-03,8.2,700,False
+520,77240,Captain Tsubasa,['JP'],ja,キャプテン翼,40.9812,2018-04-03,8.2,700,False
+521,46434,The Vietnam War,['US'],en,The Vietnam War,17.2614,2017-09-17,8.17,200,False
+522,94280,Steven Universe Future,['US'],en,Steven Universe Future,21.1949,2019-12-07,8.2,738,False
+523,90870,Wu-Tang: An American Saga,['US'],en,Wu-Tang: An American Saga,22.6515,2019-09-04,8.2,267,False
+524,72305,Kakegurui,['JP'],ja,賭ケグルイ,26.2133,2017-07-01,8.169,1508,False
+525,78074,Sintonia,['BR'],pt,Sintonia,6.8955,2019-08-09,8.168,217,False
+526,33765,My Little Pony: Friendship Is Magic,"['CA', 'US']",en,My Little Pony: Friendship Is Magic,56.5472,2010-10-10,8.2,681,False
+527,82428,All American,['US'],en,All American,42.6953,2018-10-10,8.167,469,False
+528,69478,The Handmaid's Tale,['US'],en,The Handmaid's Tale,97.2447,2017-04-26,8.167,2993,False
+529,4686,Ben 10,['US'],en,Ben 10,43.5922,2005-12-27,8.166,1710,False
+530,111110,ONE PIECE,['US'],en,ONE PIECE,33.8373,2023-08-31,8.165,1351,False
+531,61889,Marvel's Daredevil,['US'],en,Marvel's Daredevil,58.8795,2015-04-10,8.2,4813,False
+532,34105,Golden Boy,['JP'],ja,GOLDEN BOY さすらいのお勉強野郎,14.7398,1995-10-27,8.165,469,False
+533,1813,Father Ted,"['IE', 'GB']",en,Father Ted,3.3321,1995-04-21,8.165,319,False
+534,61593,Mr. Pickles,['US'],en,Mr. Pickles,18.2823,2014-09-21,8.163,817,False
+535,34307,Shameless,['US'],en,Shameless,138.4029,2011-01-09,8.163,2969,False
+536,790,Agatha Christie's Poirot,['GB'],en,Agatha Christie's Poirot,83.7247,1989-01-08,8.163,510,False
+537,112162,Pacific Rim: The Black,['US'],en,Pacific Rim: The Black,15.4112,2021-03-04,8.162,435,False
+538,4743,The Boarding School,['ES'],es,El internado,32.9818,2007-05-24,8.2,604,False
+539,136315,The Bear,['US'],en,The Bear,64.3336,2022-06-23,8.16,1417,False
+540,110316,Alice in Borderland,['JP'],ja,今際の国のアリス,56.5334,2020-12-10,8.16,2288,False
+541,5303,The Storyteller,['GB'],en,The Storyteller,17.8617,1988-05-15,8.2,225,False
+542,240,Jackie Chan Adventures,['US'],en,Jackie Chan Adventures,15.1311,2000-09-09,8.2,835,False
+543,79061,Craig of the Creek,['US'],en,Craig of the Creek,69.7249,2018-03-30,8.159,251,False
+544,33841,R. L. Stine's The Haunting Hour,"['CA', 'US']",en,R. L. Stine's The Haunting Hour,26.487,2010-10-29,8.159,211,False
+545,2490,The IT Crowd,['GB'],en,The IT Crowd,26.9409,2006-02-03,8.159,1457,False
+546,76874,Alexa & Katie,['US'],en,Alexa & Katie,15.411,2018-03-23,8.157,204,False
+547,211039,Senna,['BR'],pt,Senna,19.8552,2024-11-29,8.156,209,False
+548,56998,High School of the Dead,['JP'],ja,学園黙示録 HIGHSCHOOL OF THE DEAD,19.7218,2010-07-05,8.154,869,False
+549,288,¡Mucha Lucha!,"['US', 'MX']",en,¡Mucha Lucha!,28.5344,2002-08-17,8.154,389,False
+550,35338,La que se avecina,['ES'],es,La que se avecina,32.5275,2007-04-22,8.2,262,False
+551,66329,Doctors,['KR'],ko,닥터스,3.0153,2016-06-20,8.2,316,False
+552,194766,The Summer I Turned Pretty,['US'],en,The Summer I Turned Pretty,206.376,2022-06-16,8.2,853,False
+553,96203,Gleipnir,['JP'],ja,グレイプニル,17.2692,2020-04-05,8.151,686,False
+554,80671,Cells at Work!,['JP'],ja,はたらく細胞,30.4868,2018-07-08,8.151,284,False
+555,2382,Freaks and Geeks,['US'],en,Freaks and Geeks,28.5672,1999-09-25,8.151,804,False
+556,90814,Extracurricular,['KR'],ko,인간수업,16.307,2020-04-29,8.15,662,False
+557,21729,Gurren Lagann,['JP'],ja,天元突破グレンラガン,32.1941,2007-04-01,8.1,536,False
+558,125988,Silo,['US'],en,Silo,65.4602,2023-05-04,8.147,1647,False
+559,12504,SilverHawks,['US'],en,SilverHawks,23.9979,1986-09-08,8.146,321,False
+560,2604,The Boondocks,['US'],en,The Boondocks,35.4923,2005-11-06,8.1,383,False
+561,37527,Chobits,['JP'],ja,ちょびっツ,28.5041,2002-04-02,8.1,221,False
+562,2913,Are You Afraid of the Dark?,"['CA', 'US']",en,Are You Afraid of the Dark?,31.703,1992-08-15,8.1,587,False
+563,900,Skins,['GB'],en,Skins,37.6545,2007-01-25,8.145,1301,False
+564,71731,Run Coyote Run,"['MX', 'US']",es,Run Coyote Run,12.1282,2017-05-08,8.144,313,False
+565,45501,"Love, Chunibyo & Other Delusions!",['JP'],ja,中二病でも恋がしたい!,26.8013,2012-10-04,8.144,396,False
+566,18011,Vecinos,['MX'],es,Vecinos,21.6616,2005-07-10,8.144,1082,False
+567,1414,The Shield,['US'],en,The Shield,62.8823,2002-03-12,8.1,786,False
+568,128883,Hometown Cha-Cha-Cha,['KR'],ko,갯마을 차차차,27.4377,2021-08-28,8.143,582,False
+569,61720,Violetta,['AR'],es,Violetta,8.1154,2012-05-14,8.143,304,False
+570,61339,Sailor Moon Crystal,['JP'],ja,美少女戦士セーラームーンクリスタル,26.2732,2014-07-05,8.1,647,False
+571,3215,Coffee Prince,['KR'],ko,커피프린스 1호점,15.2034,2007-07-02,8.1,260,False
+572,1100,How I Met Your Mother,['US'],en,How I Met Your Mother,121.3862,2005-09-19,8.14,5294,False
+573,72548,Are You Human?,['KR'],ko,너도 인간이니,16.4747,2018-06-04,8.1,330,False
+574,5178,Stairway to Heaven,['KR'],ko,천국의 계단,6.9041,2003-12-03,8.139,1149,False
+575,34791,Claymore,['JP'],ja,クレイモア,3.8588,2007-04-03,8.136,328,False
+576,19849,Blood+,['JP'],ja,Blood+,15.299,2005-10-08,8.136,269,False
+577,1705,Fringe,['US'],en,Fringe,68.3922,2008-09-09,8.1,2589,False
+578,97727,Inside Job,['US'],en,Inside Job,6.8643,2021-10-22,8.135,890,False
+579,94810,Adventure Time: Distant Lands,['US'],en,Adventure Time: Distant Lands,17.8002,2020-06-25,8.135,511,False
+580,117465,Hell's Paradise,['JP'],ja,地獄楽,32.1114,2023-04-01,8.134,318,False
+581,87539,Katy Keene,['US'],en,Katy Keene,6.7722,2020-02-06,8.1,272,False
+582,34899,Magnificent Century,['TR'],tr,Muhteşem Yüzyıl,42.0078,2011-01-06,8.1,793,False
+583,513,Batman Beyond,['US'],en,Batman Beyond,30.1254,1999-01-10,8.134,569,False
+584,79649,Project Blue Book,['US'],en,Project Blue Book,23.1921,2019-01-08,8.1,1089,False
+585,89905,Normal People,['GB'],en,Normal People,17.3663,2020-04-26,8.129,1219,False
+586,67178,Marvel's The Punisher,['US'],en,Marvel's The Punisher,42.5324,2017-11-17,8.127,2811,False
+587,1406,Deadwood,['US'],en,Deadwood,29.6255,2004-03-21,8.127,860,False
+588,74094,Our Love Has Always Been 10 Centimeters Apart.,['JP'],ja,いつだって僕らの恋は10センチだった。,2.789,2017-11-25,8.1,249,False
+589,60573,Silicon Valley,['US'],en,Silicon Valley,37.981,2014-04-06,8.12,1752,False
+590,39518,My Babysitter's a Vampire,"['CA', 'US']",en,My Babysitter's a Vampire,4.2948,2011-06-27,8.1,351,False
+591,65329,Hyouka,['JP'],ja,氷菓,24.4756,2012-04-23,8.119,338,False
+592,1104,Mad Men,['US'],en,Mad Men,65.604,2007-07-19,8.1,1337,False
+593,76148,Derry Girls,['GB'],en,Derry Girls,15.6006,2018-01-04,8.1,326,False
+594,799,Sherlock Holmes,['GB'],en,Sherlock Holmes,37.4866,1984-04-24,8.117,230,False
+595,46195,Monogatari,['JP'],ja,化物語,71.4852,2009-07-03,8.1,486,False
+596,95,Buffy the Vampire Slayer,['US'],en,Buffy the Vampire Slayer,83.3199,1997-03-10,8.116,1852,False
+597,155537,Black Bird,['US'],en,Black Bird,36.6411,2022-07-07,8.115,785,False
+598,1778,Zoey 101,['US'],en,Zoey 101,27.3087,2005-01-09,8.1,1045,False
+599,72844,The Haunting of Hill House,['US'],en,The Haunting of Hill House,33.9172,2018-10-12,8.114,2469,False
+600,33907,Downton Abbey,['GB'],en,Downton Abbey,60.9288,2010-09-26,8.1,1088,False
+601,45815,Brazil Avenue,['BR'],pt,Avenida Brasil,8.9484,2012-03-26,8.113,1274,False
+602,12406,Powerpuff Girls Z,['JP'],ja,出ましたっ！パワパフガールズZ,26.1268,2006-07-01,8.112,228,False
+603,214603,This World Can't Tear Me Down,['IT'],it,Questo mondo non mi renderà cattivo,6.9936,2023-06-09,8.111,248,False
+604,80623,BAKI,['JP'],ja,バキ,29.8533,2018-06-26,8.111,1326,False
+605,17572,Kick Buttowski: Suburban Daredevil,['US'],en,Kick Buttowski: Suburban Daredevil,8.3642,2010-02-13,8.111,636,False
+606,88974,Angel's Last Mission: Love,['KR'],ko,"단, 하나의 사랑",10.8789,2019-05-22,8.11,240,False
+607,91875,Prodigal Son,['US'],en,Prodigal Son,29.7286,2019-09-23,8.109,436,False
+608,60956,Doctor Stranger,['KR'],ko,닥터 이방인,14.3896,2014-05-05,8.109,290,False
+609,57041,Gintama,['JP'],ja,銀魂,9.7477,2006-04-04,8.1,212,False
+610,1413,American Horror Story,['US'],en,American Horror Story,91.3267,2011-10-05,8.1,5801,False
+611,60808,No Game No Life,['JP'],ja,ノーゲーム･ノーライフ,20.1654,2014-04-09,8.107,683,False
+612,93812,The Great,['US'],en,The Great,24.9521,2020-05-15,8.103,1064,False
+613,80752,See,['US'],en,See,65.1921,2019-11-01,8.101,2664,False
+614,958,Beast Wars: Transformers,['CA'],en,Beast Wars: Transformers,21.2978,1996-04-22,8.101,303,False
+615,108978,Reacher,['US'],en,Reacher,77.7495,2022-02-03,8.1,2396,False
+616,129600,Baki Hanma,['JP'],ja,範馬刃牙,26.9318,2021-09-30,8.099,518,False
+617,1835,Kenan & Kel,['US'],en,Kenan & Kel,19.359,1996-08-17,8.099,388,False
+618,713,Chappelle's Show,['US'],en,Chappelle's Show,33.8882,2003-01-22,8.099,397,False
+619,72002,Dynasty,['US'],en,Dynasty,12.2289,2017-10-11,8.1,881,False
+620,873,Columbo,['US'],en,Columbo,86.5808,1971-09-15,8.097,751,False
+621,196614,Hasta que la plata nos separe,['CO'],es,Hasta que la plata nos separe,21.2396,2022-05-10,8.096,250,False
+622,91239,Bridgerton,['US'],en,Bridgerton,52.1202,2020-12-25,8.096,2995,False
+623,35016,House of Anubis,"['BE', 'GB', 'US']",en,House of Anubis,37.9858,2011-01-01,8.096,270,False
+624,44217,Vikings,['CA'],en,Vikings,115.6639,2013-03-03,8.1,7250,False
+625,1274,Six Feet Under,['US'],en,Six Feet Under,40.7388,2001-06-03,8.1,1013,False
+626,1402,The Walking Dead,['US'],en,The Walking Dead,120.4972,2010-10-31,8.094,17093,False
+627,15621,The Newsroom,['US'],en,The Newsroom,32.9155,2012-06-24,8.092,655,False
+628,44264,Endeavour,['GB'],en,Endeavour,39.1532,2013-04-14,8.1,257,False
+629,11721,La fea más bella,['MX'],es,La fea más bella,7.092,2006-01-23,8.09,605,False
+630,100883,Never Have I Ever,['US'],en,Never Have I Ever,30.3624,2020-04-27,8.089,1798,False
+631,91363,What If...?,['US'],en,What If...?,48.2221,2021-08-11,8.089,4406,False
+632,67744,MINDHUNTER,['US'],en,MINDHUNTER,29.5276,2017-10-13,8.089,2667,False
+633,26453,TRIGUN,['JP'],ja,TRIGUN,23.1966,1998-04-02,8.1,467,False
+634,86430,Your Honor,['US'],en,Your Honor,24.8266,2020-12-06,8.1,1603,False
+635,82591,Goblin Slayer,['JP'],ja,ゴブリンスレイヤー,26.2932,2018-10-07,8.1,543,False
+636,112613,Ranking of Kings,['JP'],ja,王様ランキング,39.0672,2021-10-15,8.1,268,False
+637,64320,Oh My Venus,['KR'],ko,오 마이 비너스,13.5969,2015-11-16,8.086,368,False
+638,111499,De brutas nada,['MX'],es,"De brutas, nada",6.6178,2020-06-11,8.1,557,False
+639,45016,The Bridge,['SE'],sv,Bron/Broen,37.1814,2011-09-21,8.085,634,False
+640,99047,Record of Youth,['KR'],ko,청춘기록,19.9677,2020-09-07,8.1,225,False
+641,64706,Prison School,['JP'],ja,監獄学園,21.5747,2015-07-11,8.084,688,False
+642,215001,Destined with You,['KR'],ko,이 연애는 불가항력,26.0674,2023-08-23,8.083,200,False
+643,97219,"Hi Bye, Mama!",['KR'],ko,"하이바이, 마마!",13.9094,2020-02-22,8.1,447,False
+644,71578,Atypical,['US'],en,Atypical,25.5332,2017-08-11,8.083,1150,False
+645,195670,"XO, Kitty",['US'],en,"XO, Kitty",32.292,2023-05-18,8.082,529,False
+646,103516,Star Trek: Strange New Worlds,['US'],en,Star Trek: Strange New Worlds,65.0074,2022-05-05,8.082,632,False
+647,79086,Godfather of Harlem,['US'],en,Godfather of Harlem,38.386,2019-09-29,8.1,666,False
+648,70796,The Marvelous Mrs. Maisel,['US'],en,The Marvelous Mrs. Maisel,43.0579,2017-03-16,8.081,855,False
+649,32605,The Looney Tunes Show,"['DK', 'US']",en,The Looney Tunes Show,29.8572,2011-05-03,8.081,518,False
+650,78154,My Brilliant Friend,['IT'],it,L'amica geniale,25.2926,2018-11-27,8.08,205,False
+651,2288,Prison Break,['US'],en,Prison Break,152.988,2005-08-29,8.079,5506,False
+652,85844,Wise Man's Grandchild,['JP'],ja,賢者の孫,16.0081,2019-04-10,8.078,319,False
+653,1719,Gargoyles,['US'],en,Gargoyles,36.8979,1994-10-24,8.1,451,False
+654,1606,Ghost Whisperer,['US'],en,Ghost Whisperer,65.2303,2005-09-23,8.1,1787,False
+655,73946,INUYASHIKI LAST HERO,['JP'],ja,いぬやしき,4.9846,2017-10-12,8.074,284,False
+656,2352,The Nanny,['US'],en,The Nanny,65.7143,1993-11-03,8.074,1215,False
+657,1411,Person of Interest,['US'],en,Person of Interest,70.2073,2011-09-22,8.1,1864,False
+658,59375,Liv and Maddie,['US'],en,Liv and Maddie,30.1344,2013-07-19,8.07,393,False
+659,18350,Atrévete a soñar,['MX'],es,Atrévete a soñar,25.6366,2009-03-08,8.07,898,False
+660,68814,Strong Woman Do Bong-Soon,['KR'],ko,힘쎈여자 도봉순,23.7546,2017-02-24,8.1,283,False
+661,903,Black Books,['GB'],en,Black Books,20.3416,2000-09-29,8.067,540,False
+662,235930,Devil May Cry,['US'],en,Devil May Cry,26.1743,2025-04-03,8.066,220,False
+663,211684,The Walking Dead: Daryl Dixon,['US'],en,The Walking Dead: Daryl Dixon,37.2267,2023-09-10,8.1,720,False
+664,128306,The Boss,['AR'],es,El encargado,14.4385,2022-10-26,8.065,247,False
+665,63639,The Expanse,['US'],en,The Expanse,67.0489,2015-12-14,8.065,2588,False
+666,44856,Wentworth,['AU'],en,Wentworth,58.0604,2013-05-01,8.064,275,False
+667,31654,Digimon: Digital Monsters,['JP'],ja,デジモンアドベンチャー,45.0661,1999-03-07,8.1,865,False
+668,71790,S.W.A.T.,['US'],en,S.W.A.T.,105.6362,2017-11-02,8.062,1494,False
+669,107171,La CQ,"['MX', 'VE']",es,La CQ,6.8752,2012-08-06,8.06,250,False
+670,117581,Ginny & Georgia,['US'],en,Ginny & Georgia,51.7123,2021-02-24,8.1,1695,False
+671,70540,Andi Mack,['US'],en,Andi Mack,18.6967,2017-04-07,8.059,261,False
+672,46883,Porque el Amor Manda,['MX'],es,Porque el Amor Manda,45.9136,2012-10-08,8.059,427,False
+673,46786,Bates Motel,['US'],en,Bates Motel,36.0259,2013-03-18,8.059,1657,False
+674,39218,Puella Magi Madoka Magica,['JP'],ja,魔法少女まどか☆マギカ,18.6931,2011-01-07,8.059,337,False
+675,92967,A Miracle,['TR'],tr,Mucize Doktor,19.8781,2019-09-12,8.057,1023,False
+676,95057,Superman & Lois,['US'],en,Superman & Lois,57.276,2021-02-23,8.1,2566,False
+677,74577,The End of the F***ing World,['GB'],en,The End of the F***ing World,21.1568,2017-10-24,8.053,3342,False
+678,32910,Transformers: Prime,['US'],en,Transformers: Prime,24.6187,2010-11-26,8.053,451,False
+679,1848,Winx Club,"['US', 'IT']",it,Winx Club,20.6252,2004-01-28,8.053,508,False
+680,63351,Narcos,['US'],en,Narcos,51.7747,2015-08-28,8.1,3002,False
+681,17438,BOYS OVER FLOWERS,['JP'],ja,花より男子,4.4253,2005-10-21,8.1,288,False
+682,897,The Grim Adventures of Billy and Mandy,['US'],en,The Grim Adventures of Billy and Mandy,18.8922,2001-08-24,8.052,982,False
+683,326,Red Dwarf,['GB'],en,Red Dwarf,43.7493,1988-02-15,8.052,405,False
+684,135340,Happiness,['KR'],ko,해피니스,9.9268,2021-11-05,8.051,524,False
+685,78722,Una familia de diez,['MX'],es,Una familia de diez,11.0943,2007-03-22,8.051,797,False
+686,7217,Casados con Hijos,['AR'],es,Casados con Hijos,23.9034,2005-04-12,8.1,253,False
+687,6673,The Marvelous Misadventures of Flapjack,['US'],en,The Marvelous Misadventures of Flapjack,16.7555,2008-06-05,8.1,360,False
+688,204284,The Rehearsal,['US'],en,The Rehearsal,11.789,2022-07-15,8.049,205,False
+689,48865,Reign,['US'],en,Reign,32.9713,2013-10-17,8.049,849,False
+690,679,Xiaolin Showdown,['US'],en,Xiaolin Showdown,9.4741,2003-11-01,8.0,203,False
+691,65334,Miraculous: Tales of Ladybug & Cat Noir,['FR'],fr,"Miraculous, les aventures de Ladybug et Chat Noir",116.8202,2015-10-19,8.048,4499,False
+692,135238,Gyeongseong Creature,['KR'],ko,경성크리처,26.9587,2023-12-22,8.0,275,False
+693,252,Everybody Hates Chris,['US'],en,Everybody Hates Chris,19.7536,2005-09-22,8.047,1034,False
+694,155292,Scott Pilgrim Takes Off,"['JP', 'GB', 'US']",en,Scott Pilgrim Takes Off,24.5808,2023-11-17,8.045,335,False
+695,71728,Young Sheldon,['US'],en,Young Sheldon,96.8855,2017-09-25,8.045,2757,False
+696,1487,Static Shock,['US'],en,Static Shock,22.2226,2000-09-23,8.045,213,False
+697,3137,Babylon 5,['US'],en,Babylon 5,71.9405,1994-01-26,8.044,552,False
+698,71740,40 y 20,['MX'],es,40 y 20,23.8612,2016-04-01,8.043,1495,False
+699,66958,Orange,['JP'],ja,orange,19.682,2016-07-04,8.043,454,False
+700,101591,BMF,['US'],en,BMF,27.0493,2021-09-26,8.041,281,False
+701,89393,9-1-1: Lone Star,['US'],en,9-1-1: Lone Star,47.0254,2020-01-19,8.041,1161,False
+702,71789,SEAL Team,['US'],en,SEAL Team,59.8795,2017-09-27,8.038,1570,False
+703,4459,The Muppet Show,['GB'],en,The Muppet Show,5.139,1976-09-05,8.04,326,False
+704,72509,Tsuredure Children,['JP'],ja,徒然チルドレン,15.0699,2017-07-04,8.0,216,False
+705,815,Peep Show,['GB'],en,Peep Show,25.8337,2003-09-19,8.039,396,False
+706,79699,La hija del Mariachi,['CO'],es,La hija del Mariachi,29.2518,2006-09-04,8.037,1570,False
+707,78102,Steins;Gate 0,['JP'],ja,シュタインズ・ゲート ゼロ,26.3038,2018-04-12,8.0,251,False
+708,226637,High Potential,['US'],en,High Potential,41.7735,2024-09-17,8.035,273,False
+709,110534,D.P.,['KR'],ko,D.P.,20.2706,2021-08-27,8.035,243,False
+710,63247,Westworld,['US'],en,Westworld,55.6303,2016-10-02,8.034,5785,False
+711,78191,You,['US'],en,You,81.9895,2018-09-09,8.033,3602,False
+712,75775,Junji Ito Collection,['JP'],ja,伊藤潤二「コレクション」,12.3434,2018-01-05,8.0,253,False
+713,4625,The New Batman Adventures,['US'],en,The New Batman Adventures,24.4325,1997-09-13,8.0,364,False
+714,12598,Black Lagoon,['JP'],ja,BLACK LAGOON,34.0126,2006-04-09,8.0,478,False
+715,203085,Star Wars: Tales of the Jedi,['US'],en,Star Wars: Tales of the Jedi,22.1801,2022-10-26,8.029,421,False
+716,58981,The Thundermans,['US'],en,The Thundermans,44.4781,2013-10-14,8.034,575,False
+717,36581,Shiki,['JP'],ja,屍鬼,18.5949,2010-07-09,8.0,204,False
+718,13023,El Chapulín Colorado,['MX'],es,El Chapulín Colorado,18.4195,1973-02-28,8.029,733,False
+719,2290,Stargate Atlantis,"['CA', 'US']",en,Stargate Atlantis,70.9203,2004-07-15,8.0,1085,False
+720,2290,Stargate Atlantis,"['CA', 'US']",en,Stargate Atlantis,70.9203,2004-07-15,8.0,1085,False
+721,14853,The Clone,['BR'],pt,O Clone,70.2391,2001-10-01,8.027,347,False
+722,61068,Gomorrah,['IT'],it,Gomorra - La serie,36.8967,2014-05-06,8.0,517,False
+723,46296,Spartacus,['US'],en,Spartacus,66.7746,2010-01-22,8.026,2666,False
+724,4018,Quantum Leap,['US'],en,Quantum Leap,51.9364,1989-03-26,8.025,726,False
+725,90260,I Am Not Okay with This,['US'],en,I Am Not Okay with This,14.3175,2020-02-26,8.024,1865,False
+726,76669,Elite,['ES'],es,Élite,62.8606,2018-10-05,8.024,9255,False
+727,75123,A Korean Odyssey,['KR'],ko,화유기,16.2929,2017-12-23,8.024,295,False
+728,46849,Generation War,['DE'],de,"Unsere Mütter, unsere Väter",10.9372,2013-03-17,8.024,436,False
+729,71915,Good Omens,['GB'],en,Good Omens,31.2247,2019-05-31,8.023,2132,False
+730,110562,A Woman Scorned,['TR'],tr,Sadakatsiz,29.3007,2020-10-07,8.0,268,False
+731,8592,Parks and Recreation,['US'],en,Parks and Recreation,51.8138,2009-04-09,8.021,1620,False
+732,110695,Dopesick,['US'],en,Dopesick,18.0913,2021-10-13,8.0,452,False
+733,71912,The Witcher,['US'],en,The Witcher,54.6385,2019-12-20,8.021,6199,False
+734,279060,Chespirito: Not Really on Purpose,['MX'],es,Chespirito: Sin querer queriendo,209.0793,2025-06-05,8.02,391,False
+735,45845,Fate/Zero,['JP'],ja,Fate/Zero,28.0828,2011-10-02,8.0,338,False
+736,196454,Queen Charlotte: A Bridgerton Story,['US'],en,Queen Charlotte: A Bridgerton Story,22.7013,2023-05-04,8.0,593,False
+737,64757,Vecinos,"['CO', 'MX']",es,Vecinos,10.8739,2009-11-24,8.018,379,False
+738,3322,Oz,['US'],en,Oz,40.2446,1997-07-12,8.021,776,False
+739,38974,Jessie,['US'],en,Jessie,15.8337,2011-09-30,8.0,660,False
+740,4278,Friday Night Lights,['US'],en,Friday Night Lights,27.8118,2006-10-03,8.017,292,False
+741,93741,Jurassic World Camp Cretaceous,['US'],en,Jurassic World Camp Cretaceous,27.776,2020-09-18,8.015,1867,False
+742,42445,Borgen,['DK'],da,Borgen,19.6083,2010-09-26,8.0,230,False
+743,4546,Curb Your Enthusiasm,['US'],en,Curb Your Enthusiasm,76.0407,2000-10-15,8.015,824,False
+744,202555,Daredevil: Born Again,['US'],en,Daredevil: Born Again,50.2824,2025-03-04,8.014,515,False
+745,253,Star Trek,['US'],en,Star Trek,78.5337,1966-09-08,8.014,1360,False
+746,42912,Inazuma Eleven,['JP'],ja,イナズマイレブン,21.2975,2008-10-05,8.0,280,False
+747,456,The Simpsons,['US'],en,The Simpsons,202.4096,1989-12-17,8.013,10295,False
+748,61901,Death Parade,['JP'],ja,デス・パレード,19.1219,2015-01-10,8.012,540,False
+749,62455,Locked Up,['ES'],es,Vis a vis,28.2898,2015-04-20,8.011,2469,False
+750,4556,Scrubs,['US'],en,Scrubs,32.9752,2001-10-02,8.011,1968,False
+751,103157,The Hidden Dungeon Only I Can Enter,['JP'],ja,俺だけ入れる隠しダンジョン ～こっそり鍛えて世界最強～,16.315,2021-01-08,8.01,515,False
+752,47,El Chavo del Ocho,['MX'],es,El Chavo del Ocho,70.8805,1973-02-26,8.0,1956,False
+753,76231,Mayans M.C.,['US'],en,Mayans M.C.,34.8121,2018-09-04,8.009,793,False
+754,194583,The Walking Dead: Dead City,['US'],en,The Walking Dead: Dead City,42.7272,2023-06-18,8.0,632,False
+755,94028,RIPLEY,['US'],en,RIPLEY,22.6292,2024-04-04,8.008,316,False
+756,65495,Atlanta,['US'],en,Atlanta,30.3462,2016-09-06,8.0,771,False
+757,1425,House of Cards,['US'],en,House of Cards,52.977,2013-02-01,8.008,2918,False
+758,82,Animaniacs,['US'],en,Animaniacs,60.9448,1993-09-13,8.0,734,False
+759,537,Hey Arnold!,['US'],en,Hey Arnold!,54.6881,1996-10-07,8.006,934,False
+760,97175,Fate: The Winx Saga,['GB'],en,Fate: The Winx Saga,20.2524,2021-01-22,8.004,1490,False
+761,61746,Inside No. 9,['GB'],en,Inside No. 9,39.6494,2014-02-05,8.004,241,False
+762,30983,Case Closed,['JP'],ja,名探偵コナン,198.2992,1996-01-08,8.0,704,False
+763,211747,Island,['KR'],ko,아일랜드,17.8392,2022-12-30,8.0,215,False
+764,33428,MAD,['US'],en,MAD,26.16,2010-09-06,8.0,254,False
+765,153657,Bosch: Legacy,['US'],en,Bosch: Legacy,42.5212,2022-05-05,8.0,200,False
+766,88367,Scooby-Doo and Guess Who?,['US'],en,Scooby-Doo and Guess Who?,23.9912,2019-06-27,8.0,238,False
+767,80477,Angels of Death,['JP'],ja,殺戮の天使,18.7793,2018-07-06,7.998,297,False
+768,62428,Saint Seiya: Soul of Gold,['JP'],ja,聖闘士星矢 黄金魂 -soul of gold-,16.6502,2015-04-11,7.997,737,False
+769,18347,Community,['US'],en,Community,54.0475,2009-09-17,7.997,1866,False
+770,14009,The Addams Family,['US'],en,The Addams Family,35.3017,1964-09-18,7.996,407,False
+771,72,Only Fools and Horses,['GB'],en,Only Fools and Horses,23.39,1981-09-08,8.0,283,False
+772,1621,Boardwalk Empire,['US'],en,Boardwalk Empire,38.3412,2010-09-19,8.0,1149,False
+773,61415,Fate/stay night [Unlimited Blade Works],['JP'],ja,Fate/stay night [Unlimited Blade Works],23.8468,2014-10-12,8.0,330,False
+774,26867,Mushi-Shi,['JP'],ja,蟲師,40.8774,2005-10-23,8.0,215,False
+775,67557,The Grand Tour,['GB'],en,The Grand Tour,52.1511,2016-11-17,8.0,784,False
+776,7246,Blackadder,['GB'],en,Blackadder,25.8512,1983-06-15,7.989,487,False
+777,113988,DAHMER - Monster: The Jeffrey Dahmer Story,['US'],en,DAHMER - Monster: The Jeffrey Dahmer Story,33.9778,2022-09-21,7.988,2690,False
+778,88805,Are You Lost?,['JP'],ja,ソウナンですか？,13.0742,2019-07-02,8.0,209,False
+779,80240,The Queen of Flow,['CO'],es,La Reina del Flow,17.7167,2018-06-12,7.988,1490,False
+780,2022,The Batman,['US'],en,The Batman,35.2442,2004-09-11,8.0,477,False
+781,83631,What We Do in the Shadows,['US'],en,What We Do in the Shadows,49.3493,2019-03-27,7.987,863,False
+782,79008,Luis Miguel: The Series,['MX'],es,Luis Miguel: La Serie,11.4756,2018-04-22,7.987,595,False
+783,63407,Mi corazón es tuyo,['MX'],es,Mi corazón es tuyo,4.0769,2014-06-30,7.987,1185,False
+784,1419,Castle,['US'],en,Castle,64.3734,2009-03-09,7.987,1965,False
+785,44807,Fatmagul,['TR'],tr,Fatmagül'ün Suçu Ne?,25.3189,2010-09-16,7.986,415,False
+786,32368,The Killing,['DK'],da,Forbrydelsen,21.4199,2007-01-07,7.986,252,False
+787,65292,Ajin,['JP'],ja,亜人,26.412,2016-01-16,8.0,325,False
+788,31917,Pretty Little Liars,['US'],en,Pretty Little Liars,76.4582,2010-06-08,7.984,2686,False
+789,5371,iCarly,['US'],en,iCarly,32.3566,2007-09-08,7.984,1482,False
+790,120911,The Terminal List,['US'],en,The Terminal List,38.4033,2022-06-30,7.983,953,False
+791,90677,Fate/Grand Order Absolute Demonic Front: Babylonia,['JP'],ja,Fate/Grand Order -絶対魔獣戦線バビロニア-,5.6887,2019-10-05,8.0,206,False
+792,61929,The Jinx: The Life and Deaths of Robert Durst,['US'],en,The Jinx: The Life and Deaths of Robert Durst,13.3987,2015-02-08,7.983,476,False
+793,114068,The Offer,['US'],en,The Offer,19.5739,2022-04-28,7.982,228,False
+794,95480,Slow Horses,['GB'],en,Slow Horses,54.5373,2022-04-01,7.982,600,False
+795,46511,Utopia,['GB'],en,Utopia,20.6639,2013-01-15,7.981,603,False
+796,668,X-Men: Evolution,['US'],en,X-Men: Evolution,5.6327,2000-11-04,8.0,506,False
+797,111141,Maid,['US'],en,Maid,19.1804,2021-09-30,7.975,793,False
+798,66276,The Night Of,['US'],en,The Night Of,20.9834,2016-07-10,8.0,1167,False
+799,41727,Banshee,['US'],en,Banshee,55.9077,2013-01-11,8.0,1261,False
+800,80828,The Nevers,['US'],en,The Nevers,19.8045,2021-04-11,7.973,675,False
+801,99080,Peter Grill and the Philosopher's Time,['JP'],ja,ピーター・グリルと賢者の時間,14.4762,2020-07-11,7.97,231,False
+802,1436,Justified,['US'],en,Justified,40.4012,2010-03-16,7.97,771,False
+803,131927,Dexter: New Blood,['US'],en,Dexter: New Blood,39.01,2021-11-07,7.97,1329,False
+804,87689,Warrior Nun,['US'],en,Warrior Nun,17.0043,2020-07-02,7.969,1250,False
+805,95603,Kuruluş Osman,['TR'],tr,Kuruluş Osman,52.1371,2019-11-20,7.968,278,False
+806,58956,Wolfblood,['GB'],en,Wolfblood,17.8656,2012-09-10,7.968,232,False
+807,73544,Warrior,['US'],en,Warrior,28.1451,2019-04-05,8.0,607,False
+808,9027,Rebelde Way,['AR'],es,Rebelde Way,49.5586,2002-05-27,7.967,360,False
+809,96716,Big Shot,['US'],en,Big Shot,19.9559,2021-04-16,7.966,336,False
+810,66203,Soy Luna,['AR'],es,Soy Luna,27.5426,2016-03-14,8.0,1073,False
+811,5895,FLCL,"['JP', 'US']",ja,フリクリ,25.2318,2000-04-26,7.965,387,False
+812,85801,High School Musical: The Musical: The Series,['US'],en,High School Musical: The Musical: The Series,23.1987,2019-11-12,7.964,785,False
+813,84503,Close Enough,['US'],en,Close Enough,24.6053,2020-07-09,7.964,363,False
+814,9343,Paranoia Agent,['JP'],ja,妄想代理人,17.6598,2004-02-03,7.961,298,False
+815,95215,Reservation Dogs,['US'],en,Reservation Dogs,20.3109,2021-08-09,7.96,301,False
+816,94795,Cagaster of an Insect Cage,['JP'],ja,虫籠のカガステル,13.7939,2020-02-06,7.96,201,False
+817,66573,The Good Place,['US'],en,The Good Place,32.8243,2016-09-19,7.959,1772,False
+818,1570,The Adventures of Tintin,"['CA', 'FR']",fr,The Adventures of Tintin,21.3131,1991-10-02,8.0,341,False
+819,10283,Archer,['US'],en,Archer,76.9184,2009-09-17,7.958,1326,False
+820,88236,How to Sell Drugs Online (Fast),['DE'],de,How to Sell Drugs Online (Fast),5.6172,2019-05-31,7.957,864,False
+821,50035,Clarence,['US'],en,Clarence,46.1792,2014-04-14,8.0,309,False
+822,2391,Tales from the Crypt,['US'],en,Tales from the Crypt,26.7053,1989-06-10,7.953,919,False
+823,72750,Killing Eve,['US'],en,Killing Eve,35.0674,2018-04-08,7.952,1362,False
+824,4327,Mr. Bean,['GB'],en,Mr. Bean,33.378,1990-01-01,8.0,1425,False
+825,1695,Monk,['US'],en,Monk,80.9064,2002-07-12,8.0,1157,False
+826,157741,Landman,['US'],en,Landman,32.7432,2024-11-17,7.951,243,False
+827,19253,Mazinger Z,['JP'],ja,マジンガーZ,35.7183,1972-12-03,7.95,393,False
+828,10331,Spawn,['US'],en,Spawn,3.414,1997-05-16,8.0,279,False
+829,77939,MEGALOBOX,['JP'],ja,メガロボクス,18.1828,2018-04-06,7.9,234,False
+830,103786,The Cuphead Show!,['US'],en,The Cuphead Show!,23.7111,2022-02-18,7.948,344,False
+831,100412,The Baby-Sitters Club,['US'],en,The Baby-Sitters Club,17.3456,2020-07-03,7.948,483,False
+832,43270,BLOOD-C,['JP'],ja,BLOOD-C,18.2096,2011-07-01,7.947,246,False
+833,38165,ThunderCats,['US'],en,ThunderCats,19.5314,2011-07-29,7.9,245,False
+834,52,That '70s Show,['US'],en,That '70s Show,70.9202,1998-08-23,7.946,1484,False
+835,4455,Get Smart,['US'],en,Get Smart,26.565,1965-09-18,7.945,412,False
+836,99073,I've Been Killing Slimes for 300 Years and Maxed Out My Level,['JP'],ja,スライム倒して300年、知らないうちにレベルMAXになってました,23.4938,2021-04-10,7.9,222,False
+837,1554,QI,['GB'],en,QI,48.6327,2003-09-11,7.9,259,False
+838,91275,Unbelievable,['US'],en,Unbelievable,23.7337,2019-09-13,7.941,702,False
+839,88324,Virgin River,['US'],en,Virgin River,33.8757,2019-12-06,7.941,554,False
+840,44317,Saint Seiya Omega,['JP'],ja,聖闘士星矢Ω,54.3706,2012-04-01,7.9,227,False
+841,4607,Lost,['US'],en,Lost,120.1208,2004-09-22,7.9,4612,False
+842,80968,Narcos: Mexico,['US'],en,Narcos: Mexico,31.0775,2018-11-16,7.938,1403,False
+843,40403,Miss XV,['MX'],es,Miss XV,10.8921,2012-04-16,7.9,211,False
+844,1781,Little House on the Prairie,['US'],en,Little House on the Prairie,64.1276,1974-09-11,7.938,921,False
+845,208891,Tengoku Daimakyo,['JP'],ja,天国大魔境,23.1856,2023-04-01,7.937,221,False
+846,91977,Motherland: Fort Salem,['US'],en,Motherland: Fort Salem,19.4014,2020-03-18,7.937,510,False
+847,2719,Coupling,"['US', 'GB']",en,Coupling,16.5428,2000-05-12,7.938,304,False
+848,61244,Happy Valley,['GB'],en,Happy Valley,13.8662,2014-04-29,7.935,338,False
+849,156933,Presumed Innocent,['US'],en,Presumed Innocent,32.1827,2024-06-11,7.933,471,False
+850,62227,Triage X,['JP'],ja,トリアージX,16.8088,2015-04-09,7.933,253,False
+851,2734,Law & Order: Special Victims Unit,['US'],en,Law & Order: Special Victims Unit,161.5342,1999-09-20,7.933,3982,False
+852,1427,Broadchurch,['GB'],en,Broadchurch,23.9417,2013-03-04,7.9,892,False
+853,201834,ted,['US'],en,ted,23.4961,2024-01-11,7.932,509,False
+854,38693,Ninjago: Masters of Spinjitzu,['US'],en,Ninjago: Masters of Spinjitzu,74.1659,2012-01-11,7.9,745,False
+855,116174,It's a Sin,"['US', 'GB']",en,It's a Sin,15.9601,2021-01-22,7.93,206,False
+856,1712,The Munsters,['US'],en,The Munsters,35.0171,1964-09-24,7.93,434,False
+857,2742,Flight of the Conchords,['US'],en,Flight of the Conchords,19.634,2007-06-17,7.929,365,False
+858,64163,The Testament of Sister New Devil,['JP'],ja,新妹魔王の契約者,30.7825,2015-01-07,7.927,330,False
+859,4589,Arrested Development,['US'],en,Arrested Development,48.8057,2003-11-02,7.927,1503,False
+860,206586,The Walking Dead: The Ones Who Live,['US'],en,The Walking Dead: The Ones Who Live,29.3209,2024-02-25,7.926,560,False
+861,12536,Yu-Gi-Oh! GX,['JP'],ja,遊戯王デュエルモンスターズＧＸ,80.1346,2004-10-06,7.926,284,False
+862,17174,Ghosts,['GB'],en,Ghosts,42.5348,2019-04-15,7.925,213,False
+863,918,M*A*S*H,['US'],en,M*A*S*H,57.6245,1972-09-17,7.925,694,False
+864,96444,Interspecies Reviewers,['JP'],ja,異種族レビュアーズ,21.5136,2020-01-11,7.923,600,False
+865,60572,Pokémon,['JP'],ja,ポケットモンスター,149.6258,1997-04-01,7.923,2000,False
+866,21641,Good Luck Charlie,['US'],en,Good Luck Charlie,34.6271,2010-04-04,7.923,420,False
+867,96571,Move to Heaven,['KR'],ko,무브 투 헤븐: 나는 유품정리사입니다,16.6728,2021-05-14,7.922,339,False
+868,44953,El Señor de los Cielos,['US'],es,El señor de los cielos,23.5554,2013-04-15,7.922,3326,False
+869,60585,Bosch,['US'],en,Bosch,106.6072,2015-01-14,7.921,635,False
+870,59659,Halt and Catch Fire,['US'],en,Halt and Catch Fire,27.1908,2014-06-01,7.9,511,False
+871,42942,Angel Beats!,['JP'],ja,Angel Beats!,18.296,2010-04-03,7.9,428,False
+872,1892,The Fresh Prince of Bel-Air,['US'],en,The Fresh Prince of Bel-Air,35.0092,1990-09-10,7.9,2332,False
+873,116386,Doom at Your Service,['KR'],ko,어느 날 우리 집 현관으로 멸망이 들어왔다,18.868,2021-05-10,7.92,490,False
+874,66496,Hwarang: The Poet Warrior Youth,['KR'],ko,화랑,23.0664,2016-12-19,7.92,269,False
+875,46261,Fairy Tail,['JP'],ja,FAIRY TAIL,10.3485,2009-10-12,7.919,981,False
+876,126531,Elite Short Stories: Guzmán Caye Rebe,['ES'],es,Elite Histórias Breves: Guzmán Caye Rebe,4.2576,2021-06-14,7.918,310,False
+877,4598,Boston Legal,['US'],en,Boston Legal,51.396,2004-10-03,7.918,341,False
+878,693,Desperate Housewives,['US'],en,Desperate Housewives,95.634,2004-10-03,7.918,1948,False
+879,512,Third Watch,['US'],en,Third Watch,18.1544,1999-09-23,7.918,219,False
+880,17463,Kid vs. Kat,"['CA', 'US']",en,Kid vs. Kat,43.9876,2008-10-25,7.917,308,False
+881,61418,Jane the Virgin,['US'],en,Jane the Virgin,32.9474,2014-10-13,7.915,871,False
+882,87428,Why Women Kill,['US'],en,Why Women Kill,27.3399,2019-08-15,7.914,330,False
+883,32871,Supernatural: The Anime Series,['JP'],ja,SUPERNATURAL：THE ANIMATION,18.862,2011-01-12,7.9,255,False
+884,185,Carnivàle,['US'],en,Carnivàle,20.0335,2003-09-14,7.914,430,False
+885,1418,The Big Bang Theory,['US'],en,The Big Bang Theory,49.0368,2007-09-24,7.913,11867,False
+886,90802,The Sandman,['US'],en,The Sandman,116.0442,2022-08-05,7.9,2301,False
+887,82700,Baby,['IT'],it,Baby,20.4624,2018-11-30,7.9,873,False
+888,80563,How Not to Summon a Demon Lord,['JP'],ja,異世界魔王と召喚少女の奴隷魔術,17.4901,2018-07-05,7.9,319,False
+889,745,Spaced,['GB'],en,Spaced,2.5607,1999-09-24,7.912,464,False
+890,80748,FBI,['US'],en,FBI,73.3951,2018-09-25,7.9,848,False
+891,18685,Hasta que el dinero nos separe,['MX'],es,Hasta que el dinero nos separe,26.24,2009-06-29,7.909,682,False
+892,80825,Jesus,['BR'],pt,Jesus,7.0592,2018-07-24,7.9,292,False
+893,73944,Black,['KR'],ko,블랙,14.7773,2017-10-14,7.9,395,False
+894,75450,Titans,['US'],en,Titans,48.066,2018-10-12,7.903,2740,False
+895,17035,Generation Kill,['US'],en,Generation Kill,15.8953,2008-07-13,7.903,459,False
+896,5835,Goosebumps,['CA'],en,Goosebumps,41.4967,1995-10-27,7.902,600,False
+897,65708,Taboo,['GB'],en,Taboo,27.8192,2017-01-07,7.9,1330,False
+898,56425,Baki the Grappler,['JP'],ja,グラップラー刃牙,23.8535,2001-01-08,7.901,327,False
+899,72462,Free Rein,['GB'],en,Free Rein,14.6773,2017-06-22,7.9,204,False
+900,12614,Clase 406,['MX'],es,Clase 406,41.1952,2002-07-01,7.898,254,False
+901,8358,Lie to Me,['US'],en,Lie to Me,36.6014,2009-01-21,7.897,1566,False
+902,553,Dungeons & Dragons,['US'],en,Dungeons & Dragons,15.3654,1983-09-17,7.9,252,False
+903,62255,Seraph of the End,['JP'],ja,終わりのセラフ,11.8556,2015-04-04,7.9,415,False
+904,38464,Blue Exorcist,['JP'],ja,青の祓魔師,44.7027,2011-04-17,7.9,480,False
+905,32895,Rizzoli & Isles,"['US', 'FR']",en,Rizzoli & Isles,50.8497,2010-07-12,7.896,445,False
+906,16830,Hellsing,['JP'],ja,ヘルシング,18.2563,2001-10-11,7.895,543,False
+907,73107,Barry,['US'],en,Barry,31.5724,2018-03-25,7.894,1007,False
+908,88640,Looking for Alaska,['US'],en,Looking for Alaska,12.0121,2019-10-19,7.9,591,False
+909,67272,Shopaholic Louis,['KR'],ko,쇼핑왕 루이,10.3292,2016-09-21,7.893,219,False
+910,1447,Psych,['US'],en,Psych,74.1449,2006-07-07,7.893,880,False
+911,59186,Impractical Jokers,['US'],en,Impractical Jokers,67.3397,2011-12-15,7.9,379,False
+912,1877,Phineas and Ferb,['US'],en,Phineas and Ferb,50.9464,2007-08-17,7.9,932,False
+913,48866,The 100,['US'],en,The 100,86.7566,2014-03-19,7.892,8323,False
+914,6024,Police Squad!,['US'],en,Police Squad!,16.137,1982-03-04,7.9,387,False
+915,91997,PLUTO,['JP'],ja,PLUTO,23.3759,2023-10-26,7.89,200,False
+916,66292,Big Little Lies,['US'],en,Big Little Lies,30.1434,2017-02-19,7.89,1565,False
+917,580,Star Trek: Deep Space Nine,['US'],en,Star Trek: Deep Space Nine,81.7811,1993-01-03,7.889,863,False
+918,530,Mobile Cop Jiban,['JP'],ja,機動刑事ジバン,21.9299,1989-01-29,7.9,215,False
+919,65988,Wynonna Earp,"['CA', 'US']",en,Wynonna Earp,26.7659,2016-04-01,7.887,776,False
+920,4586,Gilmore Girls,['US'],en,Gilmore Girls,68.3378,2000-10-05,7.887,1131,False
+921,126027,Ghosts,['US'],en,Ghosts,52.9012,2021-10-07,7.886,295,False
+922,110382,Pachinko,['US'],en,Pachinko,28.2934,2022-03-24,7.886,223,False
+923,106158,Law & Order: Organized Crime,['US'],en,Law & Order: Organized Crime,62.3183,2021-04-01,7.9,272,False
+924,45579,The Moon Embracing the Sun,['KR'],ko,해를 품은 달,6.0644,2012-01-04,7.9,223,False
+925,153411,The Envoys,['AR'],es,Los enviados,12.2283,2021-12-12,7.884,288,False
+926,90296,Tokyo Vice,['US'],en,Tokyo Vice,27.3863,2022-04-07,7.9,317,False
+927,61014,The Knick,['US'],en,The Knick,4.5475,2014-08-08,7.881,463,False
+928,42511,The Melancholy of Haruhi Suzumiya,['JP'],ja,涼宮ハルヒの憂鬱,5.9848,2006-04-03,7.881,277,False
+929,44824,Pasión prohibida,['US'],es,Pasión prohibida,8.1961,2013-01-22,7.88,465,False
+930,12777,Corazón salvaje,['MX'],es,Corazón salvaje,26.6621,1992-12-31,7.88,598,False
+931,1069,The 13 Ghosts of Scooby-Doo,['US'],en,The 13 Ghosts of Scooby-Doo,11.9886,1985-09-07,7.9,220,False
+932,79410,After Life,['GB'],en,After Life,17.0347,2019-03-08,7.877,948,False
+933,63109,Moses and the Ten Commandments,['BR'],pt,Os Dez Mandamentos,6.8066,2015-03-23,7.875,1072,False
+934,2426,Angel,['US'],en,Angel,59.2816,1999-10-05,7.875,943,False
+935,76122,Death March to the Parallel World Rhapsody,['JP'],ja,デスマーチからはじまる異世界狂想曲,17.8685,2018-01-11,7.9,253,False
+936,1421,Modern Family,['US'],en,Modern Family,76.7091,2009-09-23,7.874,3023,False
+937,68507,His Dark Materials,['GB'],en,His Dark Materials,42.1202,2019-11-03,7.873,1767,False
+938,36983,Rosario + Vampire,['JP'],ja,ロザリオとバンパイア,18.8709,2008-01-03,7.873,275,False
+939,236235,The Gentlemen,['GB'],en,The Gentlemen,27.0414,2024-03-07,7.872,606,False
+940,124800,Love & Death,['US'],en,Love & Death,18.6692,2023-04-27,7.9,383,False
+941,46533,The Americans,['US'],en,The Americans,40.5069,2013-01-30,7.871,976,False
+942,110531,Pretty Little Liars: Original Sin,['US'],en,Pretty Little Liars: Original Sin,15.3186,2022-07-28,7.86,235,False
+943,32226,Personal Taste,['KR'],ko,개인의 취향,8.6584,2010-03-31,7.868,517,False
+944,132141,Maya and the Three,['MX'],en,Maya and the Three,17.984,2021-10-22,7.867,319,False
+945,92053,For Life,['US'],en,For Life,16.4889,2020-02-11,7.867,270,False
+946,121,Doctor Who,['GB'],en,Doctor Who,70.9953,1963-11-23,7.867,665,False
+947,2730,I Love Lucy,['US'],en,I Love Lucy,14.8568,1951-10-15,7.866,235,False
+948,652,"What's New, Scooby-Doo?",['US'],en,"What's New, Scooby-Doo?",30.3196,2002-09-14,7.9,659,False
+949,93405,Squid Game,['KR'],ko,오징어 게임,301.2045,2021-09-17,7.865,16488,False
+950,82369,My Little Girl,['TR'],tr,Kızım,8.1477,2018-09-19,7.9,219,False
+951,4271,Farscape,"['AU', 'US']",en,Farscape,46.0392,1999-03-19,7.863,559,False
+952,62046,Scream Queens,['US'],en,Scream Queens,28.6121,2015-09-22,7.862,1751,False
+953,61738,Hi! School - Love On,['KR'],ko,하이스쿨: 러브온,5.7762,2014-07-11,7.862,409,False
+954,79588,Pennyworth,['US'],en,Pennyworth,24.505,2019-07-28,7.9,355,False
+955,4482,Bewitched,['US'],en,Bewitched,23.144,1964-09-17,7.9,701,False
+956,606,"Ed, Edd n Eddy","['CA', 'US']",en,"Ed, Edd n Eddy",22.3506,1999-01-04,7.861,759,False
+957,1426,Luther,['GB'],en,Luther,26.3666,2010-05-04,7.86,1106,False
+958,85021,Gangs of London,['GB'],en,Gangs of London,29.2833,2020-04-23,7.9,610,False
+959,226135,Arnold,['US'],en,Arnold,18.2075,2023-06-07,7.858,219,False
+960,226135,Arnold,['US'],en,Arnold,18.2075,2023-06-07,7.858,219,False
+961,71715,Good Girls,['US'],en,Good Girls,29.5232,2018-02-26,7.856,641,False
+962,2418,The Venture Bros.,['US'],en,The Venture Bros.,44.601,2004-08-07,7.856,215,False
+963,133748,Twisted Metal,['US'],en,Twisted Metal,56.6641,2023-07-27,7.9,400,False
+964,86248,Upload,['US'],en,Upload,36.2346,2020-04-30,7.9,1265,False
+965,73481,Ecomoda,['CO'],es,Ecomoda,3.6114,2001-08-24,7.853,1077,False
+966,70881,Boruto: Naruto Next Generations,['JP'],ja,BORUTO-ボルト- NARUTO NEXT GENERATIONS,5.2695,2017-04-05,7.853,2442,False
+967,128252,The Snitch Cartel: Origins,"['CO', 'US']",es,El cartel de los sapos: El origen,15.9138,2021-07-28,7.852,322,False
+968,123548,Castlevania: Nocturne,['US'],en,Castlevania: Nocturne,22.0497,2023-09-28,7.851,221,False
+969,97951,Mayor of Kingstown,['US'],en,Mayor of Kingstown,44.4088,2021-11-14,7.8,505,False
+970,111625,Dash & Lily,['US'],en,Dash & Lily,15.7491,2020-11-10,7.849,324,False
+971,88713,We Are Who We Are,['US'],en,We Are Who We Are,17.6677,2020-09-14,7.849,357,False
+972,1450,The Closer,['US'],en,The Closer,24.8554,2005-06-13,7.849,314,False
+973,45871,Locked Up: The Oasis,['ES'],es,Vis a Vis: El Oasis,10.127,2020-04-20,7.848,1994,False
+974,25707,Captain Tsubasa,['JP'],ja,キャプテン翼,31.1946,1983-10-13,7.848,797,False
+975,11767,Yu-Gi-Oh! Capsule Monsters,['US'],en,Yu-Gi-Oh! Capsule Monsters,6.8733,2006-09-09,7.848,292,False
+976,115645,Genesis,['BR'],pt,Gênesis,65.3042,2021-01-19,7.847,226,False
+977,68073,The Loud House,"['GB', 'US']",en,The Loud House,58.712,2016-05-02,7.847,544,False
+978,99583,Danger Force,['US'],en,Danger Force,18.3953,2020-03-28,7.845,274,False
+979,83050,Spinning Out,['US'],en,Spinning Out,19.9702,2020-01-01,7.845,297,False
+980,42035,The Boat,['ES'],es,El barco,24.582,2011-01-17,7.844,1655,False
+981,249042,Adolescence,"['GB', 'US']",en,Adolescence,30.0537,2025-03-13,7.844,1069,False
+982,35279,Austin & Ally,['US'],en,Austin & Ally,26.9448,2011-12-02,7.8,207,False
+983,70176,Land of Honor,['US'],es,Tierra de Reyes,25.3716,2014-12-02,7.842,513,False
+984,5639,Pushing Daisies,['US'],en,Pushing Daisies,18.1762,2007-10-03,7.842,419,False
+985,34415,The Killing,['US'],en,The Killing,23.798,2011-04-03,7.841,803,False
+986,72350,DuckTales,['US'],en,DuckTales,48.5072,2017-08-12,7.839,282,False
+987,79251,Hijas de la luna... y la familia cambió,['MX'],es,Hijas de la luna... y la familia cambió,13.0978,2018-02-19,7.8,229,False
+988,61056,How to Get Away with Murder,['US'],en,How to Get Away with Murder,47.7042,2014-09-25,7.838,1671,False
+989,60694,Last Week Tonight with John Oliver,['US'],en,Last Week Tonight with John Oliver,75.9347,2014-04-27,7.838,729,False
+990,31586,La Reina del Sur,['US'],es,La Reina del Sur,11.2737,2011-02-28,7.838,1925,False
+991,32209,Al Fondo Hay Sitio,['PE'],es,Al Fondo Hay Sitio,5.9463,2009-03-30,7.837,224,False
+992,209167,Conversations with a Killer: The Jeffrey Dahmer Tapes,['US'],en,Conversations with a Killer: The Jeffrey Dahmer Tapes,7.4292,2022-10-07,7.8,256,False
+993,204541,Three-Body,['CN'],zh,三体,19.5283,2023-01-15,7.8,232,False
+994,66084,Acapulco Shore,['MX'],es,Acapulco Shore,10.6908,2014-09-27,7.8,998,False
+995,90462,Chucky,['US'],en,Chucky,37.2491,2021-10-12,7.8,4106,False
+996,1660,I Dream of Jeannie,['US'],en,I Dream of Jeannie,43.2313,1965-09-18,7.8,791,False
+997,134865,Wolf Pack,['US'],en,Wolf Pack,14.5522,2023-01-26,7.8,209,False
+998,65942,Re:ZERO -Starting Life in Another World-,['JP'],ja,Re:ゼロから始める異世界生活,83.0466,2016-04-04,7.833,529,False
+999,62742,Sankarea: Undying Love,['JP'],ja,さんかれあ,12.1615,2012-04-06,7.833,239,False
+1000,62917,Hidden Truths,['BR'],pt,Verdades Secretas,20.8288,2015-06-08,7.832,294,False
+1001,926,"Scooby-Doo, Where Are You!",['US'],en,"Scooby-Doo, Where Are You!",23.8202,1969-09-13,7.824,748,False
+1002,4269,The Transformers,['US'],en,The Transformers,40.0954,1984-10-06,7.83,395,False
+1003,103411,Blood & Water,['ZA'],en,Blood & Water,5.1784,2020-05-20,7.829,319,False
+1004,7225,Merlin,['GB'],en,Merlin,27.1337,2008-09-20,7.8,1032,False
+1005,88329,Hawkeye,['US'],en,Hawkeye,33.1388,2021-11-24,7.8,3508,False
+1006,77236,A Discovery of Witches,['GB'],en,A Discovery of Witches,32.3299,2018-09-14,7.825,767,False
+1007,54671,Penny Dreadful,['US'],en,Penny Dreadful,22.4815,2014-05-11,7.8,1411,False
+1008,54583,Los heroes del norte,[],es,Los heroes del norte,6.9027,2010-09-20,7.825,438,False
+1009,111616,First Kill,['US'],en,First Kill,16.5973,2022-06-10,7.824,319,False
+1010,63764,Senora Acero,['MX'],es,Señora Acero,16.6682,2014-09-23,7.824,637,False
+1011,15842,El Clon,"['US', 'BR', 'CO']",es,El Clon,35.4908,2010-02-15,7.824,563,False
+1012,4588,ER,['US'],en,ER,45.3932,1994-09-19,7.824,866,False
+1013,2996,The Office,['GB'],en,The Office,18.4378,2001-07-09,7.824,873,False
+1014,85720,Shadow and Bone,['US'],en,Shadow and Bone,20.9482,2021-04-23,7.823,1465,False
+1015,199001,My Life with the Walter Boys,['US'],en,My Life with the Walter Boys,27.5289,2023-12-07,7.822,256,False
+1016,113036,American Horror Stories,['US'],en,American Horror Stories,32.9413,2021-07-15,7.8,906,False
+1017,32726,Bob's Burgers,['US'],en,Bob's Burgers,92.9643,2011-01-09,7.822,1005,False
+1018,1032,Aída,['ES'],es,Aída,39.0557,2005-01-16,7.8,241,False
+1019,88045,How Heavy Are the Dumbbells You Lift?,['JP'],ja,ダンベル何キロ持てる?,7.9117,2019-07-03,7.819,260,False
+1020,96580,Resident Alien,['US'],en,Resident Alien,47.8551,2021-01-27,7.8,843,False
+1021,97645,Solar Opposites,['US'],en,Solar Opposites,32.3827,2020-05-08,7.817,546,False
+1022,60833,The Irregular at Magic High School,['JP'],ja,魔法科高校の劣等生,36.5542,2014-04-06,7.8,287,False
+1023,64439,Making a Murderer,['US'],en,Making a Murderer,13.775,2015-12-18,7.815,510,False
+1024,1432,Veronica Mars,['US'],en,Veronica Mars,46.1294,2004-09-22,7.816,651,False
+1025,2416,Count Duckula,['GB'],en,Count Duckula,14.3747,1988-09-06,7.814,237,False
+1026,219543,Creature Commandos,['US'],en,Creature Commandos,22.7808,2024-12-05,7.812,215,False
+1027,82452,Avatar the Last Airbender,['US'],en,Avatar the Last Airbender,40.4311,2024-02-22,7.812,957,False
+1028,90823,BIA,"['AR', 'BR']",es,BIA,12.3562,2019-06-24,7.8,339,False
+1029,4345,Saved by the Bell,['US'],en,Saved by the Bell,30.6487,1989-08-20,7.81,670,False
+1030,2260,H2O: Just Add Water,['AU'],en,H2O: Just Add Water,25.1784,2006-07-07,7.81,666,False
+1031,103768,Sweet Tooth,['US'],en,Sweet Tooth,29.891,2021-06-04,7.809,1507,False
+1032,118956,DOTA: Dragon's Blood,['US'],en,DOTA: Dragon's Blood,19.4714,2021-03-25,7.8,430,False
+1033,61018,Whose Line Is It Anyway?,['US'],en,Whose Line Is It Anyway?,28.9894,1998-08-05,7.807,342,False
+1034,1428,MythBusters,['US'],en,MythBusters,51.2142,2003-01-23,7.806,575,False
+1035,64671,The Asterisk War,['JP'],ja,学戦都市アスタリスク,19.4786,2015-10-03,7.8,200,False
+1036,56296,Orphan Black,"['US', 'CA']",en,Orphan Black,41.8799,2013-03-30,7.8,1316,False
+1037,1720,Foster's Home for Imaginary Friends,['US'],en,Foster's Home for Imaginary Friends,23.6969,2004-08-13,7.805,493,False
+1038,196322,Dark Matter,['US'],en,Dark Matter,36.26,2024-05-07,7.804,495,False
+1039,65555,Endless Love,['TR'],tr,Kara Sevda,17.5472,2015-10-14,7.804,673,False
+1040,605,"Sabrina, the Teenage Witch",['US'],en,"Sabrina, the Teenage Witch",47.405,1996-09-27,7.804,1154,False
+1041,70215,The White Princess,['US'],en,The White Princess,19.1497,2017-04-16,7.8,279,False
+1042,2942,The Tudors,['US'],en,The Tudors,25.2469,2007-04-01,7.801,768,False
+1043,91557,Ragnarok,['NO'],no,Ragnarok,19.3354,2020-01-31,7.8,1072,False
+1044,71225,Cable Girls,['ES'],es,Las chicas del cable,16.7566,2017-04-28,7.8,480,False
+1045,86423,Locke & Key,['US'],en,Locke & Key,22.0132,2020-02-07,7.799,1346,False
+1046,75208,Devilman Crybaby,['JP'],ja,DEVILMAN crybaby,32.7618,2018-01-05,7.798,653,False
+1047,60726,Forever,['US'],en,Forever,22.7128,2014-09-22,7.798,587,False
+1048,48462,The Heirs,['KR'],ko,상속자들,19.0766,2013-10-09,7.8,631,False
+1049,2693,Extras,['GB'],en,Extras,21.3746,2005-07-21,7.8,381,False
+1050,83596,Amar a Muerte,['MX'],es,Amar a Muerte,19.4118,2018-10-29,7.797,511,False
+1051,79863,Pretty Little Liars: The Perfectionists,['US'],en,Pretty Little Liars: The Perfectionists,11.7035,2019-03-20,7.797,491,False
+1052,42350,Por ella soy Eva,['MX'],es,Por ella soy Eva,3.008,2012-02-20,7.797,291,False
+1053,1855,Star Trek: Voyager,['US'],en,Star Trek: Voyager,81.3891,1995-01-16,7.796,1004,False
+1054,61421,Terror in Resonance,['JP'],ja,残響のテロル,16.0695,2014-07-11,7.795,410,False
+1055,2211,'Allo 'Allo!,['GB'],en,'Allo 'Allo!,13.5717,1984-09-07,7.795,237,False
+1056,85940,7SEEDS,['JP'],ja,7SEEDS,19.7247,2019-06-28,7.793,220,False
+1057,99799,Alex Rider,['GB'],en,Alex Rider,22.7358,2020-11-12,7.8,340,False
+1058,60866,iZombie,['US'],en,iZombie,53.0261,2015-03-17,7.8,2854,False
+1059,111111,Blood of Zeus,['US'],en,Blood of Zeus,20.5692,2020-10-27,7.79,558,False
+1060,78204,Sword Art Online Alternative: Gun Gale Online,['JP'],ja,ソードアート・オンライン オルタナティブ ガンゲイル・オンライン,25.4468,2018-04-08,7.79,271,False
+1061,33873,Sonny with a Chance,['US'],en,Sonny with a Chance,25.9485,2009-02-08,7.8,336,False
+1062,1126,Happy Tree Friends,['US'],en,Happy Tree Friends,18.1766,1999-12-24,7.79,617,False
+1063,124271,NCIS: Hawaiʻi,['US'],en,NCIS: Hawaiʻi,30.4859,2021-09-20,7.8,298,False
+1064,71809,The Dark Crystal: Age of Resistance,['US'],en,The Dark Crystal: Age of Resistance,22.7234,2019-08-30,7.789,408,False
+1065,32692,Blue Bloods,['US'],en,Blue Bloods,107.0556,2010-09-24,7.8,937,False
+1066,1973,24,['US'],en,24,56.1617,2001-11-06,7.8,1626,False
+1067,3122,Star Wars: Clone Wars,['US'],en,Star Wars: Clone Wars,24.5424,2003-11-07,7.8,445,False
+1068,1830,Tiny Toon Adventures,['US'],en,Tiny Toon Adventures,21.0741,1990-09-14,7.8,497,False
+1069,3763,Dinosaurs,['US'],en,Dinosaurs,41.2296,1991-04-26,7.8,1039,False
+1070,80743,Insatiable,['US'],en,Insatiable,21.0319,2018-08-10,7.8,1656,False
+1071,15079,The Suite Life on Deck,['US'],en,The Suite Life on Deck,46.8147,2008-09-26,7.781,506,False
+1072,2171,Cold Case,['US'],en,Cold Case,51.7165,2003-09-28,7.8,409,False
+1073,82001,"Roswell, New Mexico",['US'],en,"Roswell, New Mexico",26.5706,2019-01-15,7.779,434,False
+1074,79352,Sacred Games,['IN'],hi,Sacred Games,13.509,2018-07-06,7.779,217,False
+1075,16997,The Pacific,['US'],en,The Pacific,28.4176,2010-03-14,7.779,2411,False
+1076,129035,The Walking Dead: Origins,['US'],en,The Walking Dead: Origins,8.8628,2021-07-15,7.778,483,False
+1077,82282,"Like, la Leyenda",['MX'],es,"Like, la Leyenda",3.0172,2018-09-10,7.778,492,False
+1078,205715,Gen V,['US'],en,Gen V,46.4948,2023-09-28,7.777,1067,False
+1079,46518,Masters of the Air,['US'],en,Masters of the Air,42.5919,2024-01-25,7.777,489,False
+1080,66980,Babylon Berlin,['DE'],de,Babylon Berlin,35.3014,2017-10-13,7.776,362,False
+1081,32962,Louie,['US'],en,Louie,24.6869,2010-06-29,7.775,531,False
+1082,269,One Tree Hill,['US'],en,One Tree Hill,74.6509,2003-09-23,7.8,528,False
+1083,102904,Sweet Magnolias,['US'],en,Sweet Magnolias,21.6427,2020-05-19,7.774,248,False
+1084,86848,Evil,['US'],en,Evil,45.5999,2019-09-26,7.774,896,False
+1085,82515,Fall Into Temptation,['MX'],es,Caer en tentación,16.8734,2017-09-24,7.773,251,False
+1086,242876,Raising Voices,['ES'],es,Ni una más,23.1411,2024-05-31,7.8,403,False
+1087,19649,Jesus of Nazareth,"['IT', 'GB']",en,Jesus of Nazareth,21.977,1977-03-27,7.8,529,False
+1088,7311,Nuevo Rico Nuevo Pobre,['CO'],es,Nuevo Rico Nuevo Pobre,31.827,2007-07-16,7.772,368,False
+1089,60735,The Flash,['US'],en,The Flash,91.281,2014-10-07,7.77,11348,False
+1090,122194,CSI: Vegas,['US'],en,CSI: Vegas,24.7777,2021-10-06,7.8,297,False
+1091,60743,Constantine,['US'],en,Constantine,25.6388,2014-10-24,7.768,1555,False
+1092,34793,Girls Bravo,['JP'],ja,GIRLSブラボー,13.1226,2004-07-05,7.8,282,False
+1093,132750,Dead Boy Detectives,['US'],en,Dead Boy Detectives,16.6249,2024-04-25,7.8,266,False
+1094,90282,The Morning Show,['US'],en,The Morning Show,43.3673,2019-11-01,7.8,799,False
+1095,89572,Nancy Drew,['US'],en,Nancy Drew,23.8395,2019-10-09,7.8,287,False
+1096,37305,Soul Eater,['JP'],ja,ソウルイーター,43.9424,2008-04-07,7.767,301,False
+1097,2973,Life on Mars,['GB'],en,Life on Mars,18.1017,2006-01-09,7.767,286,False
+1098,64464,11.22.63,['US'],en,11.22.63,26.4905,2016-02-15,7.8,1582,False
+1099,62084,Poldark,['GB'],en,Poldark,22.9433,2015-03-08,7.765,300,False
+1100,62084,Poldark,['GB'],en,Poldark,22.9433,2015-03-08,7.8,300,False
+1101,71722,Deception,['US'],en,Deception,19.974,2018-03-11,7.764,237,False
+1102,80307,Bodyguard,['GB'],en,Bodyguard,20.014,2018-08-26,7.763,987,False
+1103,136311,Shrinking,['US'],en,Shrinking,43.3089,2023-01-26,7.8,444,False
+1104,66761,Medici: Masters of Florence,['IT'],it,I Medici,18.6475,2016-10-18,7.8,314,False
+1105,58539,Wild at Heart,['MX'],es,Corazón Indomable,44.1227,2013-02-25,7.761,486,False
+1106,4620,Eureka,['US'],en,Eureka,45.9267,2006-07-18,7.761,655,False
+1107,92137,ZeroZeroZero,['IT'],it,ZeroZeroZero,22.2834,2020-02-14,7.76,452,False
+1108,61859,The Night Manager,['GB'],en,The Night Manager,22.1873,2016-02-21,7.759,1090,False
+1109,49471,Danganronpa: The Animation,['JP'],ja,ダンガンロンパ 希望の学園と絶望の高校生 The Animation,10.3501,2013-07-05,7.76,267,False
+1110,80169,The House of Flowers,['MX'],es,La casa de las flores,13.8089,2018-08-10,7.759,900,False
+1111,77601,Wild Wild Country,['US'],en,Wild Wild Country,7.2128,2018-03-16,7.752,250,False
+1112,77567,Mi marido tiene familia,['MX'],es,Mi marido tiene familia,2.6933,2017-06-05,7.759,245,False
+1113,2429,Aaahh!!! Real Monsters,['US'],en,Aaahh!!! Real Monsters,5.8268,1994-10-29,7.759,405,False
+1114,93740,Foundation,['US'],en,Foundation,94.1003,2021-09-23,7.8,1431,False
+1115,58710,Little Angel Face,['MX'],es,Carita de Ángel,4.9474,2000-06-19,7.756,400,False
+1116,18520,Drop Dead Diva,['US'],en,Drop Dead Diva,41.3614,2009-07-12,7.756,268,False
+1117,235759,El señor de los cielos: Sus comienzos,['ES'],es,El señor de los cielos: Sus comienzos,5.5707,2023-09-13,7.754,232,False
+1118,34408,Mischievous Kiss,['KR'],ko,장난스런 키스,11.524,2010-09-01,7.8,418,False
+1119,95403,The Peripheral,['US'],en,The Peripheral,21.8312,2022-10-20,7.753,1195,False
+1120,50712,Black Butler,['JP'],ja,黒執事,43.1901,2008-10-02,7.752,230,False
+1121,44305,DreamWorks Dragons,['US'],en,DreamWorks Dragons,36.4189,2012-08-07,7.751,714,False
+1122,82424,SKAM España,['ES'],es,SKAM España,15.4762,2018-09-16,7.75,492,False
+1123,112836,Money Heist: Korea - Joint Economic Area,['KR'],ko,종이의 집: 공동경제구역,25.513,2022-06-24,7.7,688,False
+1124,99581,Unorthodox,['DE'],de,Unorthodox,6.1585,2020-03-26,7.749,668,False
+1125,61664,Sense8,['US'],en,Sense8,29.2907,2015-06-05,7.749,1716,False
+1126,70828,Surviving Escobar - Alias JJ,['CO'],es,Alias JJ,16.3316,2017-02-08,7.748,1145,False
+1127,13027,Amor Real,['MX'],es,Amor Real,14.9119,2003-06-09,7.748,1117,False
+1128,5273,Alfred Hitchcock Presents,['US'],en,Alfred Hitchcock Presents,15.207,1955-10-02,7.7,238,False
+1129,1918,The Twilight Zone,['US'],en,The Twilight Zone,46.6296,1985-09-27,7.748,232,False
+1130,107365,Bel-Air,['US'],en,Bel-Air,26.3462,2022-02-13,7.747,249,False
+1131,87623,Hercai,['TR'],tr,Hercai,17.7648,2019-03-15,7.747,724,False
+1132,95259,Dare Me,['US'],en,Dare Me,11.4966,2019-12-29,7.746,351,False
+1133,73467,Godless,['US'],en,Godless,17.3771,2017-11-22,7.7,631,False
+1134,5522,Doña Bárbara,"['CO', 'US']",es,Doña Bárbara,28.4582,2008-08-04,7.746,725,False
+1135,2617,Step by Step,['US'],en,Step by Step,33.9178,1991-09-20,7.746,411,False
+1136,202411,Monarch: Legacy of Monsters,['US'],en,Monarch: Legacy of Monsters,30.2941,2023-11-16,7.745,915,False
+1137,154385,BEEF,['US'],en,BEEF,21.5612,2023-04-06,7.745,758,False
+1138,87049,Firefly Lane,['US'],en,Firefly Lane,21.8888,2021-02-03,7.744,275,False
+1139,2673,The O.C.,['US'],en,The O.C.,61.7334,2003-08-05,7.7,867,False
+1140,2673,The O.C.,['US'],en,The O.C.,61.7334,2003-08-05,7.7,867,False
+1141,136322,Dragons: The Nine Realms,['US'],en,Dragons: The Nine Realms,20.771,2021-12-23,7.742,279,False
+1142,63418,Code Black,['US'],en,Code Black,23.4374,2015-09-30,7.7,262,False
+1143,3868,The Lost Room,['US'],en,The Lost Room,17.5789,2006-12-11,7.742,454,False
+1144,19588,¡Vivan los niños!,"['MX', 'US']",es,¡Vivan los niños!,37.7685,2002-07-15,7.741,205,False
+1145,62852,Billions,['US'],en,Billions,62.4888,2016-01-17,7.74,954,False
+1146,14141,V,['US'],en,V,13.3778,1983-05-01,7.7,944,False
+1147,346,American Dragon: Jake Long,['US'],en,American Dragon: Jake Long,25.0116,2005-01-21,7.7,483,False
+1148,102321,Looney Tunes Cartoons,['US'],en,Looney Tunes Cartoons,42.5999,2020-05-27,7.7,267,False
+1149,71886,Siren,['US'],en,Siren,23.3083,2018-03-29,7.737,3374,False
+1150,93292,Duncanville,['US'],en,Duncanville,19.2502,2020-02-16,7.736,271,False
+1151,61662,Schitt's Creek,['CA'],en,Schitt's Creek,42.9083,2015-01-13,7.733,598,False
+1152,60554,Star Wars Rebels,['US'],en,Star Wars Rebels,46.4552,2014-10-13,7.735,919,False
+1153,33852,Lost Girl,['CA'],en,Lost Girl,26.8348,2010-09-12,7.7,421,False
+1154,88061,"Hensuki: Are You Willing to Fall in Love With a Pervert, As Long As She's a Cutie?",['JP'],ja,可愛ければ変態でも好きになってくれますか？,7.7551,2019-07-08,7.7,528,False
+1155,70453,Sharp Objects,['US'],en,Sharp Objects,28.8386,2018-07-08,7.735,937,False
+1156,160,Teenage Mutant Ninja Turtles,['US'],en,Teenage Mutant Ninja Turtles,38.6755,1987-12-14,7.733,780,False
+1157,69295,Masamune-kun's Revenge,['JP'],ja,政宗くんのリベンジ,21.3626,2017-01-05,7.732,340,False
+1158,81322,The Time Traveler's Wife,['US'],en,The Time Traveler's Wife,12.1228,2022-05-15,7.7,227,False
+1159,54728,Beyblade,['JP'],ja,爆転シュートベイブレード,7.8265,2001-01-08,7.731,225,False
+1160,90766,Teenage Bounty Hunters,['US'],en,Teenage Bounty Hunters,13.7972,2020-08-14,7.73,357,False
+1161,24106,Captain Tsubasa: Road to 2002,['JP'],ja,キャプテン翼,27.8192,2001-10-07,7.73,274,False
+1162,43865,Psycho-Pass,['JP'],ja,PSYCHO-PASS サイコパス,30.5668,2012-10-12,7.7,419,False
+1163,33987,Corazon Valiente,['US'],es,Corazon Valiente,16.9992,2012-03-06,7.7,362,False
+1164,96677,Lupin,['FR'],fr,Lupin,35.7314,2021-01-08,7.7,2377,False
+1165,33761,Triumph of Love,['MX'],es,Triunfo del amor,46.9794,2010-10-25,7.725,464,False
+1166,25760,Higurashi: When They Cry,['JP'],ja,ひぐらしのなく頃に,37.1925,2006-04-05,7.725,211,False
+1167,240667,One Day,"['GB', 'US']",en,One Day,22.9459,2024-02-08,7.724,245,False
+1168,63401,We Bare Bears,['US'],en,We Bare Bears,73.7148,2015-08-24,7.7,1809,False
+1169,93166,The Capture,['GB'],en,The Capture,23.1697,2019-09-03,7.723,256,False
+1170,102966,100 días para enamorarnos,['US'],es,100 días para enamorarnos,21.1471,2020-04-28,7.721,1036,False
+1171,62264,Ash vs Evil Dead,['US'],en,Ash vs Evil Dead,27.3516,2015-10-31,7.72,1656,False
+1172,198102,Hijack,['GB'],en,Hijack,24.6827,2023-06-28,7.72,604,False
+1173,119988,The Innocent,['ES'],es,El inocente,16.8547,2021-04-30,7.7,406,False
+1174,69851,FEUD,['US'],en,FEUD,23.4213,2017-03-05,7.7,231,False
+1175,4239,Married... with Children,['US'],en,Married... with Children,73.7144,1987-04-05,7.719,1092,False
+1176,2875,MacGyver,['US'],en,MacGyver,60.4924,1985-09-29,7.7,867,False
+1177,3796,Trailer Park Boys,['CA'],en,Trailer Park Boys,31.139,2001-04-22,7.718,282,False
+1178,1404,Chuck,['US'],en,Chuck,50.9377,2007-09-24,7.718,1098,False
+1179,21561,The Outer Limits,['US'],en,The Outer Limits,17.7205,1995-03-26,7.7,218,False
+1180,80986,DC's Stargirl,['US'],en,DC's Stargirl,29.0055,2020-05-18,7.715,1133,False
+1181,64353,Versailles,['FR'],en,Versailles,22.0918,2015-11-16,7.715,212,False
+1182,27240,Seven Deadly Sins,['US'],en,Seven Deadly Sins,0.7776,2008-12-29,7.7,2284,False
+1183,12786,Murdoch Mysteries,['CA'],en,Murdoch Mysteries,82.6113,2008-01-24,7.7,266,False
+1184,31687,Dragonaut: The Resonance,['JP'],ja,ドラゴノーツ -ザ・レゾナンス-,16.5917,2007-10-04,7.7,258,False
+1185,104711,EDENS ZERO,['JP'],ja,EDENS ZERO,33.6295,2021-04-11,7.7,208,False
+1186,1620,CSI: Miami,['US'],en,CSI: Miami,101.26,2002-09-23,7.712,1638,False
+1187,105177,Unsolved Mysteries,['US'],en,Unsolved Mysteries,16.8872,2020-07-01,7.711,315,False
+1188,34014,An Idiot Abroad,['GB'],en,An Idiot Abroad,10.4756,2010-09-23,7.711,237,False
+1189,114892,Platinum End,['JP'],ja,プラチナエンド,22.0163,2021-10-08,7.708,236,False
+1190,61314,Apocalypse: World War I,['FR'],fr,Apocalypse : La 1ère Guerre mondiale,9.1975,2014-03-18,7.7,280,False
+1191,66025,Animal Kingdom,['US'],en,Animal Kingdom,42.9004,2016-06-14,7.7,464,False
+1192,1546,Recess,['US'],en,Recess,36.9812,1997-09-13,7.706,488,False
+1193,90027,Carnival Row,['US'],en,Carnival Row,36.112,2019-08-29,7.705,1298,False
+1194,75209,Apocalipse,['BR'],pt,Apocalipse,3.934,2017-11-21,7.7,286,False
+1195,44914,The Return,['MX'],es,La Patrona,23.5468,2013-01-08,7.705,305,False
+1196,42410,Durarara!!,['JP'],ja,デュラララ!!,38.5153,2010-01-08,7.7,205,False
+1197,116135,Vikings: Valhalla,['US'],en,Vikings: Valhalla,39.4145,2022-02-25,7.7,962,False
+1198,92396,"Lady, la vendedora de rosas",['CO'],es,"Lady, la vendedora de rosas",9.3414,2015-06-16,7.704,1463,False
+1199,66825,A Terra Prometida,['BR'],pt,A Terra Prometida,6.0531,2016-07-05,7.704,438,False
+1200,58450,What Life Took From Me,['MX'],es,Lo Que La Vida Me Robó,53.7723,2013-10-28,7.704,1325,False
+1201,4624,Roswell,['US'],en,Roswell,8.5578,1999-10-06,7.7,458,False
+1202,135647,2 Good 2 Be True,['PH'],tl,2 Good 2 Be True,18.0424,2022-05-16,7.7,259,False
+1203,158916,The Marked Heart,['CO'],es,Pálpito,10.4907,2022-04-20,7.7,268,False
+1204,87917,For All Mankind,['US'],en,For All Mankind,55.3692,2019-11-01,7.701,807,False
+1205,67230,Silvana Sin Lana,['US'],es,Silvana Sin Lana,30.6037,2016-07-19,7.701,251,False
+1206,94372,FBI: Most Wanted,['US'],en,FBI: Most Wanted,50.6391,2020-01-07,7.7,410,False
+1207,109939,Our Flag Means Death,['US'],en,Our Flag Means Death,23.849,2022-03-03,7.697,294,False
+1208,7842,The Tom and Jerry Show,['US'],en,The Tom and Jerry Show,15.9817,1975-09-06,7.7,1143,False
+1209,1482,Spider-Man,['US'],en,Spider-Man,4.4817,1967-09-09,7.695,203,False
+1210,128113,The Winchesters,['US'],en,The Winchesters,15.406,2022-10-11,7.7,273,False
+1211,2286,The Real Ghostbusters,['US'],en,The Real Ghostbusters,28.2918,1986-09-13,7.7,278,False
+1212,32218,Soy tu dueña,['MX'],es,Soy tu dueña,42.195,2010-06-15,7.691,576,False
+1213,2005,The New Adventures of Winnie the Pooh,['US'],en,The New Adventures of Winnie the Pooh,33.4356,1988-09-10,7.7,251,False
+1214,82328,Bitter Lands,['TR'],tr,Bir Zamanlar Çukurova,21.7895,2018-09-13,7.7,210,False
+1215,33234,The Pillars of the Earth,['US'],en,The Pillars of the Earth,16.8174,2010-07-23,7.689,376,False
+1216,70824,The Girl,['CO'],es,La Niña,10.6912,2016-04-26,7.688,237,False
+1217,10821,Blue's Clues,['US'],en,Blue's Clues,5.4981,1996-09-08,7.7,253,False
+1218,3902,Shaun the Sheep,['GB'],en,Shaun the Sheep,31.5437,2007-03-05,7.7,256,False
+1219,215866,American Primeval,['US'],en,American Primeval,22.5952,2025-01-09,7.687,340,False
+1220,387,SpongeBob SquarePants,['US'],en,SpongeBob SquarePants,15.9647,1999-05-01,7.7,3075,False
+1221,116799,The Lincoln Lawyer,['US'],en,The Lincoln Lawyer,42.727,2022-05-13,7.686,381,False
+1222,62699,The Young Pope,['IT'],it,The Young Pope,16.6029,2016-10-21,7.687,600,False
+1223,1952,Mystery Science Theater 3000,['US'],en,Mystery Science Theater 3000,46.4938,1989-11-25,7.7,214,False
+1224,67773,Dirk Gently's Holistic Detective Agency,['US'],en,Dirk Gently's Holistic Detective Agency,18.7834,2016-10-22,7.685,833,False
+1225,12697,Dragon Ball GT,['JP'],ja,ドラゴンボールGT,4.8994,1996-02-07,7.684,1980,False
+1226,4658,ALF,['US'],en,ALF,45.2733,1986-09-22,7.684,1143,False
+1227,46901,True Love,['MX'],es,Amores verdaderos,3.2079,2012-09-03,7.683,731,False
+1228,15826,1000 Ways to Die,['US'],en,1000 Ways to Die,14.502,2009-02-08,7.683,419,False
+1229,113367,The Wilds,['US'],en,The Wilds,20.4662,2020-12-11,7.682,472,False
+1230,3797,Life,['US'],en,Life,27.6422,2007-09-26,7.7,242,False
+1231,121658,FBI: International,['US'],en,FBI: International,51.9808,2021-09-21,7.7,211,False
+1232,73375,Tom Clancy's Jack Ryan,['US'],en,Tom Clancy's Jack Ryan,38.4707,2018-08-30,7.7,1639,False
+1233,60930,Magnificent Century: Kösem,['TR'],tr,Muhteşem Yüzyıl: Kösem,26.2203,2015-11-12,7.7,382,False
+1234,3452,Frasier,['US'],en,Frasier,79.5677,1993-09-16,7.681,812,False
+1235,92749,Moon Knight,['US'],en,Moon Knight,39.9742,2022-03-30,7.679,3152,False
+1236,89852,Trinkets,['US'],en,Trinkets,13.3242,2019-06-14,7.679,273,False
+1237,86340,Undone,['US'],en,Undone,22.4842,2019-09-12,7.678,331,False
+1238,62320,Grace and Frankie,['US'],en,Grace and Frankie,35.0859,2015-05-08,7.677,339,False
+1239,34391,Marvel's Ultimate Spider-Man,['US'],en,Marvel's Ultimate Spider-Man,32.6744,2012-04-01,7.677,1011,False
+1240,57911,Doraemon,['JP'],ja,ドラえもん,21.5009,1979-04-02,7.676,594,False
+1241,7072,Las Tontas No Van al Cielo,['MX'],es,Las Tontas No Van al Cielo,27.3984,2008-02-11,7.676,338,False
+1242,12926,Teresa,['MX'],es,Teresa,13.4914,2010-08-02,7.675,1779,False
+1243,61864,Good Witch,['US'],en,Good Witch,24.6277,2015-02-28,7.7,264,False
+1244,43901,Longmire,['US'],en,Longmire,33.6216,2012-06-03,7.673,307,False
+1245,96777,The Silent Sea,['KR'],ko,고요의 바다,22.9411,2021-12-24,7.672,640,False
+1246,15489,Down with the Beautiful,['MX'],es,Al diablo con los guapos,44.9815,2007-10-08,7.671,217,False
+1247,49010,The Fall,['IE'],en,The Fall,24.8959,2013-05-12,7.669,892,False
+1248,15114,John Adams,['US'],en,John Adams,17.4746,2008-03-16,7.67,312,False
+1249,2009,Rocket Power,['US'],en,Rocket Power,4.9995,1999-08-16,7.669,299,False
+1250,119243,iCarly,['US'],en,iCarly,21.4521,2021-06-17,7.668,792,False
+1251,54650,Power,['US'],en,Power,37.6685,2014-06-07,7.665,1231,False
+1252,15819,Warehouse 13,['US'],en,Warehouse 13,40.5184,2009-07-07,7.665,704,False
+1253,87017,P-Valley,['US'],en,P-Valley,26.7263,2020-07-12,7.664,232,False
+1254,12961,Rubí,['MX'],es,Rubí,23.5353,2004-05-17,7.662,396,False
+1255,82104,The Order,['US'],en,The Order,19.0877,2019-03-07,7.661,871,False
+1256,68734,El Chema,['US'],es,El Chema,28.8633,2016-12-06,7.661,731,False
+1257,31268,El Capo,['CO'],es,El Capo,21.2949,2009-08-24,7.661,1208,False
+1258,2317,My Name Is Earl,['US'],en,My Name Is Earl,46.7663,2005-09-20,7.661,1030,False
+1259,81354,Ratched,['US'],en,Ratched,21.5858,2020-09-18,7.66,1180,False
+1260,70128,Genius,['US'],en,Genius,29.5673,2017-04-25,7.66,268,False
+1261,13862,Shōgun,['US'],en,Shōgun,16.2183,1980-09-15,7.7,210,False
+1262,11245,Angels in America,['US'],en,Angels in America,15.2064,2003-12-07,7.66,228,False
+1263,74204,Big Mouth,['US'],en,Big Mouth,37.2009,2017-09-29,7.659,1140,False
+1264,12577,Devil May Cry,['JP'],ja,デビル メイ クライ,16.8687,2007-06-14,7.7,231,False
+1265,4229,Dexter's Laboratory,['US'],en,Dexter's Laboratory,67.2762,1996-04-28,7.7,832,False
+1266,1068,The New Scooby-Doo Movies,['US'],en,The New Scooby-Doo Movies,10.0456,1972-09-09,7.7,253,False
+1267,105288,Down to Earth with Zac Efron,['US'],en,Down to Earth with Zac Efron,7.5705,2020-07-10,7.7,303,False
+1268,79788,Watchmen,['US'],en,Watchmen,23.6725,2019-10-20,7.657,1476,False
+1269,2228,Pinky and the Brain,['US'],en,Pinky and the Brain,15.1547,1995-09-09,7.657,708,False
+1270,99310,Operación Pacífico,['US'],es,Operación Pacífico,10.1477,2020-02-10,7.656,422,False
+1271,1424,Orange Is the New Black,['US'],en,Orange Is the New Black,57.7622,2013-07-11,7.656,2640,False
+1272,79696,Manifest,['US'],en,Manifest,48.756,2018-09-24,7.654,1663,False
+1273,68421,Altered Carbon,['US'],en,Altered Carbon,31.6257,2018-02-02,7.654,2074,False
+1274,4330,Millennium,"['CA', 'US']",en,Millennium,28.3583,1996-10-25,7.654,256,False
+1275,213241,Lockwood & Co.,['GB'],en,Lockwood & Co.,16.9539,2023-01-27,7.7,273,False
+1276,1472,Kung Fu,['US'],en,Kung Fu,1.5557,1972-10-14,7.7,221,False
+1277,2566,Dead Like Me,['US'],en,Dead Like Me,25.576,2003-06-27,7.651,455,False
+1278,122623,Enfermeras,['CO'],es,Enfermeras,4.086,2019-10-23,7.65,237,False
+1279,7317,The Inbetweeners,['GB'],en,The Inbetweeners,20.7895,2008-05-01,7.7,459,False
+1280,1215,Californication,['US'],en,Californication,52.0615,2007-08-13,7.649,1181,False
+1281,720,DuckTales,['US'],en,DuckTales,44.1708,1987-09-18,7.6,680,False
+1282,81723,The Gilded Age,['US'],en,The Gilded Age,46.9306,2022-01-24,7.6,213,False
+1283,71914,The Wheel of Time,['US'],en,The Wheel of Time,64.6674,2021-11-18,7.648,2271,False
+1284,62286,Fear the Walking Dead,['US'],en,Fear the Walking Dead,58.7762,2015-08-23,7.647,5034,False
+1285,3475,The L Word,['US'],en,The L Word,10.8865,2004-01-18,7.645,830,False
+1286,7777,Better Off Ted,['US'],en,Better Off Ted,18.3152,2009-03-18,7.644,208,False
+1287,18341,Sortilegio,['MX'],es,Sortilegio,27.2724,2009-06-01,7.643,378,False
+1288,64752,The Lion Guard,['US'],en,The Lion Guard,31.0925,2016-01-15,7.6,250,False
+1289,31585,Rookie Blue,['CA'],en,Rookie Blue,8.8514,2010-06-24,7.6,207,False
+1290,8803,Sky of Love: Someone I love is there,['JP'],ja,恋空,9.0585,2008-08-02,7.6,260,False
+1291,46952,The Blacklist,['US'],en,The Blacklist,178.2503,2013-09-23,7.6,3323,False
+1292,11250,Pasión de Gavilanes,['US'],es,Pasión de gavilanes,26.8198,2003-10-21,7.638,2053,False
+1293,1431,CSI: Crime Scene Investigation,['US'],en,CSI: Crime Scene Investigation,137.2485,2000-10-06,7.636,1303,False
+1294,709,Robot Chicken,['US'],en,Robot Chicken,81.4351,2005-02-20,7.636,517,False
+1295,54344,The Leftovers,['US'],en,The Leftovers,31.8801,2014-06-29,7.6,1083,False
+1296,653,Metalocalypse,['US'],en,Metalocalypse,16.4198,2006-08-06,7.634,201,False
+1297,7821,El Chavo: The Animated Series,['MX'],es,El Chavo Animado,16.694,2006-10-21,7.633,515,False
+1298,4605,The Suite Life of Zack & Cody,['US'],en,The Suite Life of Zack & Cody,21.8984,2005-03-18,7.633,663,False
+1299,127700,Welcome to Earth,['US'],en,Welcome to Earth,7.418,2021-12-08,7.6,421,False
+1300,110637,Overcoming heartbreak,['MX'],es,Vencer el Desamor,13.5631,2020-10-12,7.632,239,False
+1301,96734,High Fidelity,['US'],en,High Fidelity,14.9885,2020-02-14,7.632,223,False
+1302,82596,Emily in Paris,['US'],en,Emily in Paris,35.3305,2020-10-02,7.6,1436,False
+1303,43082,Key & Peele,['US'],en,Key & Peele,27.7562,2012-01-31,7.6,208,False
+1304,1097,Ergo Proxy,['JP'],ja,Ergo Proxy,9.0822,2006-02-25,7.632,360,False
+1305,245927,Paradise,['US'],en,Paradise,33.1251,2025-01-26,7.631,240,False
+1306,78122,Saint Seiya: Saintia Sho,['JP'],ja,聖闘士星矢 セインティア翔,3.8928,2018-12-10,7.6,274,False
+1307,73321,The King of Fighters: Destiny,['CN'],zh,拳皇命运,15.7534,2017-08-03,7.631,620,False
+1308,115857,Daughter from Another Mother,['MX'],es,Madre solo hay dos,13.9804,2021-01-20,7.6,1246,False
+1309,504,The Ren & Stimpy Show,"['CA', 'US']",en,The Ren & Stimpy Show,41.5916,1991-08-11,7.6,483,False
+1310,87763,Toy Boy,['ES'],es,Toy Boy,4.7411,2019-09-08,7.629,550,False
+1311,3845,Happy Days,['US'],en,Happy Days,42.8639,1974-01-15,7.629,282,False
+1312,123192,The Crowded Room,['US'],en,The Crowded Room,25.5421,2023-06-08,7.628,296,False
+1313,71738,The Orville,['US'],en,The Orville,43.5614,2017-09-10,7.626,1271,False
+1314,78670,Impulse,['US'],en,Impulse,17.2754,2018-06-06,7.626,282,False
+1315,43348,Pablo Escobar: The Drug Lord,['CO'],es,Pablo Escobar: El Patrón del Mal,53.9448,2012-05-28,7.626,3632,False
+1316,4614,NCIS,['US'],en,NCIS,239.9179,2003-09-23,7.6,2380,False
+1317,88396,The Falcon and the Winter Soldier,['US'],en,The Falcon and the Winter Soldier,35.8527,2021-03-19,7.624,8662,False
+1318,57577,Blood Lad,['JP'],ja,ブラッドラッド,16.4948,2013-07-08,7.6,201,False
+1319,241259,Baby Reindeer,['GB'],en,Baby Reindeer,22.8906,2024-04-11,7.623,949,False
+1320,241259,Baby Reindeer,['GB'],en,Baby Reindeer,22.8906,2024-04-11,7.622,948,False
+1321,245927,Paradise,['US'],en,Paradise,33.1251,2025-01-26,7.631,240,False
+1322,92916,Marianne,['FR'],fr,Marianne,13.7678,2019-09-13,7.621,534,False
+1323,90602,Bolívar,['CO'],es,Bolívar,6.1904,2019-06-24,7.6,278,False
+1324,10545,True Blood,['US'],en,True Blood,45.9585,2008-09-07,7.617,1933,False
+1325,31295,Misfits,['GB'],en,Misfits,28.7646,2009-11-12,7.616,932,False
+1326,111803,The White Lotus,['US'],en,The White Lotus,67.6642,2021-07-11,7.616,1140,False
+1327,5739,Dr. Horrible's Sing-Along Blog,['US'],en,Dr. Horrible's Sing-Along Blog,11.6768,2008-07-15,7.613,533,False
+1328,225634,Monsters,['US'],en,Monsters,36.9577,2024-09-19,7.612,379,False
+1329,120168,Who Killed Sara?,['MX'],es,¿Quién mató a Sara?,12.607,2021-03-24,7.612,1187,False
+1330,110642,RESIDENT EVIL: Infinite Darkness,['JP'],ja,バイオハザード: インフィニット ダークネス,19.2804,2021-07-08,7.611,849,False
+1331,4324,"Dr. Quinn, Medicine Woman",['US'],en,"Dr. Quinn, Medicine Woman",30.5093,1993-01-01,7.611,449,False
+1332,226362,The Eternaut,['AR'],es,El Eternauta,28.3159,2025-04-30,7.61,360,False
+1333,47450,Into the Badlands,['US'],en,Into the Badlands,26.4043,2015-11-15,7.61,770,False
+1334,1649,Sliders,['US'],en,Sliders,50.4365,1995-03-22,7.61,449,False
+1335,93392,Raising Dion,['US'],en,Raising Dion,15.5341,2019-10-04,7.609,453,False
+1336,85948,Star Trek: Lower Decks,['US'],en,Star Trek: Lower Decks,44.1403,2020-08-06,7.608,385,False
+1337,73925,Kidding,['US'],en,Kidding,17.6307,2018-09-09,7.606,317,False
+1338,31072,La familia P. Luche,['MX'],es,La familia P. Luche,15.2201,2002-08-07,7.604,1057,False
+1339,4303,Superman: The Animated Series,['US'],en,Superman: The Animated Series,33.8347,1996-09-06,7.6,342,False
+1340,4303,Superman: The Animated Series,['US'],en,Superman: The Animated Series,33.8347,1996-09-06,7.6,342,False
+1341,31718,Darker than Black,['JP'],ja,-黒の契約者-,20.258,2007-04-06,7.603,234,False
+1342,10926,Sonic X,['JP'],ja,ソニックX,33.0789,2003-04-06,7.6,291,False
+1343,3022,Rugrats,['US'],en,Rugrats,32.3666,1991-08-11,7.6,717,False
+1344,207717,From Scratch,['US'],en,From Scratch,11.7775,2022-10-21,7.601,208,False
+1345,120462,Them,['US'],en,Them,22.766,2021-04-09,7.6,425,False
+1346,47665,Black Sails,['US'],en,Black Sails,30.8882,2014-01-25,7.6,1359,False
+1347,109958,The Haunting of Bly Manor,['US'],en,The Haunting of Bly Manor,21.1005,2020-10-09,7.6,1262,False
+1348,46671,The Future Diary,['JP'],ja,未来日記,28.6861,2011-10-09,7.6,428,False
+1349,40546,The 10th Kingdom,['US'],en,The 10th Kingdom,14.6225,2000-02-27,7.6,250,False
+1350,146176,Berlin,['ES'],es,Berlín,26.3029,2023-12-29,7.599,558,False
+1351,42025,Mako: Island of Secrets,['AU'],en,Mako: Island of Secrets,25.3048,2013-07-26,7.599,613,False
+1352,1415,Elementary,['US'],en,Elementary,62.8164,2012-09-27,7.6,1704,False
+1353,96129,Don't F**k with Cats: Hunting an Internet Killer,['GB'],en,Don't F**k with Cats: Hunting an Internet Killer,9.9436,2019-12-18,7.597,573,False
+1354,4357,Mission: Impossible,['US'],en,Mission: Impossible,14.1183,1966-09-17,7.6,285,False
+1355,114466,Baymax!,['US'],en,Baymax!,16.0803,2022-06-29,7.597,258,False
+1356,63210,Shadowhunters,['US'],en,Shadowhunters,38.5914,2016-01-12,7.597,1132,False
+1357,64432,The Magicians,['US'],en,The Magicians,41.6078,2015-12-16,7.594,1636,False
+1358,42154,World War II in Colour,['GB'],en,World War II in Colour,16.8629,2009-09-04,7.593,268,False
+1359,61838,Barbie: Life in the Dreamhouse,['US'],en,Barbie: Life in the Dreamhouse,21.2156,2012-05-11,7.592,417,False
+1360,60708,Gotham,['US'],en,Gotham,65.4248,2014-09-22,7.6,3524,False
+1361,46879,Mickey Mouse,['US'],en,Mickey Mouse,15.2712,2013-06-28,7.6,227,False
+1362,12568,Distilling Love,['MX'],es,Destilando amor,56.5113,2007-01-22,7.59,311,False
+1363,1435,The Good Wife,['US'],en,The Good Wife,71.8334,2009-09-22,7.59,620,False
+1364,66676,Queen of the South,['US'],en,Queen of the South,35.0333,2016-06-23,7.6,442,False
+1365,4879,Second chance,"['CO', 'US']",es,El Cuerpo del Deseo,55.7133,2005-06-07,7.589,492,False
+1366,90257,Little Fires Everywhere,['US'],en,Little Fires Everywhere,17.8794,2020-03-18,7.588,362,False
+1367,69158,The Good Fight,['US'],en,The Good Fight,47.7743,2017-02-19,7.6,308,False
+1368,87104,Years and Years,['GB'],en,Years and Years,18.4414,2019-05-14,7.587,311,False
+1369,72597,Manhunt,['US'],en,Manhunt,24.2229,2017-08-01,7.586,472,False
+1370,64099,War and Peace,['GB'],en,War and Peace,18.9132,2016-01-03,7.586,222,False
+1371,31941,Blue Mountain State,['US'],en,Blue Mountain State,20.7032,2010-01-11,7.586,425,False
+1372,93693,Are You Afraid of the Dark?,['US'],en,Are You Afraid of the Dark?,13.5541,2019-10-11,7.585,242,False
+1373,4630,The Fairly OddParents,"['CA', 'US']",en,The Fairly OddParents,23.1432,2001-03-30,7.585,1040,False
+1374,126116,Time,['GB'],en,Time,16.3938,2021-06-06,7.582,220,False
+1375,39525,Wilfred,['US'],en,Wilfred,16.5786,2011-06-23,7.582,421,False
+1376,63441,I Dare You to Leave,['MX'],es,A que no me dejas,14.309,2015-07-27,7.6,217,False
+1377,15804,Batman: The Brave and the Bold,['US'],en,Batman: The Brave and the Bold,35.8776,2008-11-14,7.581,265,False
+1378,157065,The Fall of the House of Usher,['US'],en,The Fall of the House of Usher,19.887,2023-10-12,7.6,661,False
+1379,65817,The Deuce,['US'],en,The Deuce,29.0213,2017-09-10,7.6,371,False
+1380,7695,En nombre del amor,['MX'],es,En nombre del amor,2.8862,2008-10-13,7.58,412,False
+1381,7482,Leverage,['US'],en,Leverage,37.4533,2008-12-07,7.6,394,False
+1382,79593,Magnum P.I.,['US'],en,Magnum P.I.,57.053,2018-09-24,7.6,304,False
+1383,120998,Poker Face,['US'],en,Poker Face,38.8558,2023-01-26,7.6,403,False
+1384,73777,María de Todos los Ángeles,['MX'],es,María de Todos los Ángeles,4.8977,2009-08-02,7.577,623,False
+1385,67384,Goliath,['US'],en,Goliath,52.9857,2016-10-13,7.576,433,False
+1386,33213,Shake It Up,['US'],en,Shake It Up,31.551,2010-11-07,7.576,290,False
+1387,1401,Hell on Wheels,['US'],en,Hell on Wheels,30.5032,2011-11-06,7.6,435,False
+1388,43062,King David,['BR'],pt,Rei Davi,7.6805,2012-01-24,7.575,333,False
+1389,14396,The Adventures of Super Mario Bros. 3,['US'],en,The Adventures of Super Mario Bros. 3,18.0565,1990-09-08,7.6,455,False
+1390,59427,Marvel's Avengers,['US'],en,Marvel's Avengers,35.6971,2013-05-26,7.6,658,False
+1391,66788,13 Reasons Why,['US'],en,13 Reasons Why,46.7932,2017-03-31,7.573,4339,False
+1392,251,Aqua Teen Hunger Force,['US'],en,Aqua Teen Hunger Force,36.4532,2000-12-30,7.6,219,False
+1393,77532,Woman,['TR'],tr,Kadın,19.5083,2017-10-24,7.572,439,False
+1394,77341,Enemigo íntimo,['MX'],es,Enemigo íntimo,28.2665,2018-02-21,7.572,428,False
+1395,95941,Zoey's Extraordinary Playlist,['US'],en,Zoey's Extraordinary Playlist,15.0683,2020-01-07,7.571,211,False
+1396,87944,Rafael Orozco - El Idolo,['CO'],es,Rafael Orozco - El Idolo,3.3308,2012-11-20,7.571,231,False
+1397,74428,Rosario Tijeras (Mexico),['MX'],es,Rosario Tijeras,31.5101,2016-10-30,7.571,1687,False
+1398,1407,Homeland,['US'],en,Homeland,61.7205,2011-10-02,7.571,2357,False
+1399,86428,The Spanish Princess,['US'],en,The Spanish Princess,21.101,2019-05-05,7.6,447,False
+1400,3016,Without Breast There Is No Paradise,['CO'],es,Sin tetas no hay paraíso,4.307,2006-08-16,7.57,256,False
+1401,1422,The Middle,['US'],en,The Middle,30.6936,2009-09-30,7.57,682,False
+1402,91520,Beforeigners,['NO'],no,Beforeigners,22.3113,2019-08-21,7.6,252,False
+1403,80020,Super Dragon Ball Heroes,['JP'],ja,スーパードラゴンボールヒーローズ,13.4156,2018-07-01,7.6,3083,False
+1404,19125,Killer Women,['MX'],es,Mujeres asesinas,14.9024,2008-06-17,7.6,303,False
+1405,138501,Agatha All Along,['US'],en,Agatha All Along,14.6121,2024-09-18,7.567,801,False
+1406,103086,All For Love,['CO'],es,Amar y Vivir,12.692,2020-01-07,7.567,413,False
+1407,98161,Home Before Dark,['US'],en,Home Before Dark,16.4357,2020-04-03,7.566,452,False
+1408,61585,Olive Kitteridge,['US'],en,Olive Kitteridge,17.5013,2014-11-02,7.565,279,False
+1409,141,Cheers,['US'],en,Cheers,69.4169,1982-09-30,7.6,612,False
+1410,88166,I Know This Much Is True,['US'],en,I Know This Much Is True,12.2979,2020-05-09,7.564,243,False
+1411,67683,Travelers,['CA'],en,Travelers,32.3615,2016-10-17,7.563,784,False
+1412,2119,Airwolf,['US'],en,Airwolf,13.9718,1984-01-22,7.563,458,False
+1413,4601,Law & Order: Criminal Intent,['US'],en,Law & Order: Criminal Intent,38.8875,2001-09-30,7.6,356,False
+1414,418,A Pup Named Scooby-Doo,['US'],en,A Pup Named Scooby-Doo,17.3901,1988-09-10,7.6,276,False
+1415,82883,The Act,['US'],en,The Act,18.6002,2019-03-20,7.561,5128,False
+1416,64513,American Crime Story,['US'],en,American Crime Story,33.1328,2016-02-02,7.6,988,False
+1417,64684,And Then There Were None,['GB'],en,And Then There Were None,13.9824,2015-12-26,7.56,629,False
+1418,60834,Black Bullet,['JP'],ja,ブラック・ブレット,17.4826,2014-04-08,7.6,204,False
+1419,4184,Deceptions,['MX'],es,La usurpadora,25.4547,1998-02-09,7.559,430,False
+1420,88055,Servant,['US'],en,Servant,43.5806,2019-11-28,7.558,819,False
+1421,314,Star Trek: Enterprise,['US'],en,Star Trek: Enterprise,60.0712,2001-09-26,7.558,862,False
+1422,128095,Under the Banner of Heaven,['US'],en,Under the Banner of Heaven,21.1952,2022-04-28,7.6,333,False
+1423,96346,Luna Nera,['IT'],it,Luna Nera,6.6756,2020-01-31,7.556,232,False
+1424,33025,The Borgias,['US'],en,The Borgias,20.021,2011-04-03,7.6,486,False
+1425,97400,Midnight Mass,['US'],en,Midnight Mass,17.3938,2021-09-24,7.555,1042,False
+1426,57243,Doctor Who,['GB'],en,Doctor Who,70.3907,2005-03-26,7.555,3170,False
+1427,129959,Kung Fu Panda: The Dragon Knight,['US'],en,Kung Fu Panda: The Dragon Knight,47.9491,2022-07-14,7.6,238,False
+1428,39358,Revenge,['US'],en,Revenge,45.9119,2011-09-21,7.551,784,False
+1429,67335,Sin senos sí hay paraíso,"['CO', 'US']",es,Sin senos sí hay paraíso,53.1223,2016-07-19,7.55,2868,False
+1430,111119,Súbete a mi moto,['PR'],es,Súbete a mi moto,2.8546,2020-10-09,7.5,368,False
+1431,103409,World's End Harem,['JP'],ja,終末のハーレム,26.9625,2022-01-07,7.5,243,False
+1432,33001,Haven,"['CA', 'US']",en,Haven,35.893,2010-07-09,7.549,472,False
+1433,2384,Knight Rider,['US'],en,Knight Rider,49.6938,1982-09-26,7.5,1339,False
+1434,79501,Doom Patrol,['US'],en,Doom Patrol,38.5553,2019-02-15,7.5,1387,False
+1435,16961,Café con Aroma de Mujer,['CO'],es,Café con Aroma de Mujer,18.6472,1994-12-30,7.547,385,False
+1436,7458,The Cartel,['CO'],es,El Cartel de los Sapos,16.007,2008-06-04,7.547,588,False
+1437,117023,Sky Rojo,['ES'],es,Sky Rojo,12.7649,2021-03-19,7.546,528,False
+1438,42503,Deadman Wonderland,['JP'],ja,デッドマン・ワンダーランド,17.729,2011-04-17,7.546,450,False
+1439,1615,Chip 'n' Dale Rescue Rangers,['US'],en,Chip 'n' Dale Rescue Rangers,29.0371,1989-03-04,7.5,514,False
+1440,115036,The Book of Boba Fett,['US'],en,The Book of Boba Fett,29.8956,2021-12-29,7.543,2766,False
+1441,607,The Powerpuff Girls,['US'],en,The Powerpuff Girls,55.1047,1998-11-18,7.5,941,False
+1442,484,"Murder, She Wrote",['US'],en,"Murder, She Wrote",56.1313,1984-09-30,7.5,403,False
+1443,46619,Rectify,['US'],en,Rectify,13.1841,2013-04-22,7.541,271,False
+1444,40293,Da Vinci's Demons,['US'],en,Da Vinci's Demons,23.3437,2013-04-12,7.541,659,False
+1445,4313,Full House,['US'],en,Full House,46.05,1987-09-22,7.54,1058,False
+1446,211288,Tracker,['US'],en,Tracker,46.5432,2024-02-11,7.539,205,False
+1447,82809,False Identity,"['MX', 'US']",es,Falsa identidad,35.2725,2018-10-03,7.539,517,False
+1448,46880,The Fosters,['US'],en,The Fosters,41.7175,2013-06-03,7.538,316,False
+1449,14755,She-Ra: Princess of Power,['US'],en,She-Ra: Princess of Power,20.0136,1985-09-09,7.5,208,False
+1450,1678,The Golden Girls,['US'],en,The Golden Girls,43.7721,1985-09-14,7.538,356,False
+1451,62649,Superstore,['US'],en,Superstore,42.6702,2015-11-30,7.536,721,False
+1452,61550,Marvel's Agent Carter,['US'],en,Marvel's Agent Carter,30.5606,2015-01-06,7.537,1881,False
+1453,2345,Kim Possible,['US'],en,Kim Possible,42.7715,2002-06-07,7.5,521,False
+1454,1950,Everwood,['US'],en,Everwood,24.6789,2002-09-16,7.5,201,False
+1455,98034,Digimon Adventure:,['JP'],ja,デジモンアドベンチャー：,43.232,2020-04-05,7.534,614,False
+1456,71769,The Alienist,['US'],en,The Alienist,25.7163,2018-01-22,7.534,639,False
+1457,199318,Bad Sisters,['GB'],en,Bad Sisters,26.0132,2022-08-19,7.533,228,False
+1458,17610,NCIS: Los Angeles,['US'],en,NCIS: Los Angeles,99.1443,2009-09-22,7.532,1195,False
+1459,103913,Tehran,['IL'],he,טהרן,33.1856,2020-06-22,7.5,279,False
+1460,85723,Raised by Wolves,['US'],en,Raised by Wolves,25.2153,2020-09-03,7.53,1610,False
+1461,3172,Private Practice,['US'],en,Private Practice,16.8366,2007-09-26,7.53,336,False
+1462,203857,The Diplomat,['US'],en,The Diplomat,24.1796,2023-04-20,7.5,315,False
+1463,84647,The Society,['US'],en,The Society,13.4008,2019-05-10,7.528,568,False
+1464,75758,Lost in Space,['US'],en,Lost in Space,31.8335,2018-04-13,7.528,1729,False
+1465,4616,Xena: Warrior Princess,['US'],en,Xena: Warrior Princess,56.1471,1995-09-04,7.525,1320,False
+1466,90669,1899,['DE'],de,1899,23.1885,2022-11-17,7.527,1368,False
+1467,9894,Mission: Impossible,['US'],en,Mission: Impossible,15.4057,1991-08-06,7.527,204,False
+1468,8514,RuPaul's Drag Race,['US'],en,RuPaul's Drag Race,66.5377,2009-02-02,7.527,256,False
+1469,2407,Dark Angel,['US'],en,Dark Angel,31.772,2000-10-03,7.527,463,False
+1470,208825,Parasyte: The Grey,['KR'],ko,기생수: 더 그레이,19.0676,2024-04-05,7.526,252,False
+1471,72787,Patrick Melrose,['US'],en,Patrick Melrose,19.2702,2018-05-12,7.524,292,False
+1472,69061,The OA,['US'],en,The OA,26.9494,2016-12-16,7.522,1244,False
+1473,155421,All the Light We Cannot See,['US'],en,All the Light We Cannot See,23.331,2023-11-02,7.521,257,False
+1474,60655,Derek,['GB'],en,Derek,8.586,2013-01-30,7.521,213,False
+1475,205442,La mujer del diablo,['MX'],es,La mujer del diablo,9.6825,2022-07-21,7.52,252,False
+1476,102918,Bloque de búsqueda,['CO'],es,Bloque de búsqueda,3.6839,2016-04-26,7.52,201,False
+1477,97513,The Boarding School: Las Cumbres,['ES'],es,El internado: Las Cumbres,14.4383,2021-02-19,7.5,881,False
+1478,71411,El Chapo,['US'],es,El Chapo,19.5035,2017-04-23,7.519,1614,False
+1479,67195,Legion,['US'],en,Legion,39.8312,2017-02-08,7.5,1452,False
+1480,62017,The Man in the High Castle,['US'],en,The Man in the High Castle,48.318,2015-01-15,7.516,1354,False
+1481,764,Midsomer Murders,['GB'],en,Midsomer Murders,130.3309,1997-03-23,7.515,327,False
+1482,88516,AlRawabi School for Girls,['JO'],ar,مدرسة الروابي للبنات,7.5021,2021-08-12,7.5,546,False
+1483,83659,Guillermo del Toro's Cabinet of Curiosities,['US'],en,Guillermo del Toro's Cabinet of Curiosities,27.5707,2022-10-25,7.514,887,False
+1484,6618,Total Drama Island,['CA'],en,Total Drama Island,17.9195,2007-07-08,7.514,253,False
+1485,114461,Ahsoka,['US'],en,Ahsoka,26.7771,2023-08-22,7.513,1041,False
+1486,1018,Bonanza,['US'],en,Bonanza,68.6745,1959-09-12,7.512,448,False
+1487,60804,The Night Shift,['US'],en,The Night Shift,13.5015,2014-05-27,7.5,237,False
+1488,32778,Timeless Love,['MX'],es,Cuando me enamoro... se detiene el tiempo,32.0283,2010-07-05,7.51,297,False
+1489,45,Top Gear,['GB'],en,Top Gear,34.8655,2002-10-20,7.508,800,False
+1490,77568,La doble vida de Estela Carrillo,['MX'],es,La doble vida de Estela Carrillo,7.9206,2017-02-13,7.5,274,False
+1491,1998,Moonlighting,['US'],en,Moonlighting,33.2674,1985-03-03,7.5,363,False
+1492,10079,Spider-Man Unlimited,['US'],en,Spider-Man Unlimited,7.5804,1999-10-02,7.504,235,False
+1493,64199,Sneaky Pete,['US'],en,Sneaky Pete,61.3885,2015-08-07,7.503,362,False
+1494,4232,Top Cat,['US'],en,Top Cat,23.7505,1961-09-27,7.503,354,False
+1495,2423,Celebrity Deathmatch,['US'],en,Celebrity Deathmatch,13.0299,1998-05-14,7.503,381,False
+1496,433,Terminator: The Sarah Connor Chronicles,['US'],en,Terminator: The Sarah Connor Chronicles,44.0693,2008-01-13,7.503,926,False
+1497,100617,Transformers: War for Cybertron: Siege,['US'],en,Transformers: War for Cybertron: Siege,9.0859,2020-07-30,7.502,290,False
+1498,5451,Without Breasts There Is No Paradise,['CO'],es,Sin Senos no hay Paraíso,4.3798,2008-06-16,7.502,1263,False
+1499,5459,Don't Mess with the Angel,['MX'],es,Cuidado con el Ángel,9.2972,2008-06-09,7.5,480,False
+1500,1423,Ray Donovan,['US'],en,Ray Donovan,20.1409,2013-06-30,7.5,784,False
+1501,102712,Her Mother's Killer,['CO'],es,La venganza de Analía,14.297,2020-04-13,7.5,207,False
+1502,39793,Call the Midwife,['GB'],en,Call the Midwife,49.0246,2012-01-15,7.5,235,False
+1503,97180,Selena: The Series,['US'],en,Selena: The Series,7.4662,2020-12-04,7.5,1578,False
+1504,79340,The Outpost,['US'],en,The Outpost,22.9614,2018-07-10,7.496,254,False
+1505,72039,Escape at Dannemora,['US'],en,Escape at Dannemora,15.1492,2018-11-18,7.496,241,False
+1506,158141,Supacell,['GB'],en,Supacell,12.9673,2024-06-27,7.495,212,False
+1507,6549,Wolverine and the X-Men,['US'],en,Wolverine and the X-Men,1.3772,2009-01-23,7.5,280,False
+1508,81290,The Kominsky Method,['US'],en,The Kominsky Method,18.2935,2018-11-16,7.495,315,False
+1509,61744,Mozart in the Jungle,['US'],en,Mozart in the Jungle,26.0337,2014-02-06,7.494,233,False
+1510,71673,Princess Agents,['CN'],zh,特工皇妃楚乔传,6.7604,2017-06-05,7.493,219,False
+1511,117488,Yellowjackets,['US'],en,Yellowjackets,39.1919,2021-11-14,7.5,846,False
+1512,127865,The Chestnut Man,['DK'],da,Kastanjemanden,16.9672,2021-09-29,7.491,599,False
+1513,49009,The Goldbergs,['US'],en,The Goldbergs,71.123,2013-09-24,7.5,348,False
+1514,15655,Knight Rider,['US'],en,Knight Rider,18.5725,2008-09-24,7.5,642,False
+1515,1026,Amazing Stories,['US'],en,Amazing Stories,34.3294,1985-09-29,7.49,208,False
+1516,101512,Felix the Cat,['US'],en,Felix the Cat,19.7633,1958-10-02,7.489,264,False
+1517,186,Weeds,['US'],en,Weeds,45.9405,2005-08-07,7.489,916,False
+1518,38472,Marvel's Jessica Jones,['US'],en,Marvel's Jessica Jones,37.7068,2015-11-20,7.5,2435,False
+1519,39852,The Sinner,['US'],en,The Sinner,41.9973,2017-08-02,7.486,1135,False
+1520,45125,Btooom!,['JP'],ja,BTOOOM!,16.0365,2012-10-04,7.5,216,False
+1521,93454,The Serpent,['GB'],en,The Serpent,17.1282,2021-01-01,7.5,329,False
+1522,73671,Suburra: Blood on Rome,['IT'],it,Suburra: La serie,5.8009,2017-10-06,7.5,218,False
+1523,94667,Traveling with the Derbez,['MX'],es,De viaje con los Derbez,8.5277,2019-10-18,7.482,1332,False
+1524,47640,The Strain,['US'],en,The Strain,49.5975,2014-07-13,7.5,1890,False
+1525,124101,Hacks,['US'],en,Hacks,37.3007,2021-05-13,7.5,272,False
+1526,1403,Marvel's Agents of S.H.I.E.L.D.,['US'],en,Marvel's Agents of S.H.I.E.L.D.,78.4114,2013-09-24,7.478,3625,False
+1527,210916,The Recruit,['US'],en,The Recruit,25.524,2022-12-16,7.475,394,False
+1528,125935,Abbott Elementary,['US'],en,Abbott Elementary,41.97,2021-12-07,7.475,218,False
+1529,96481,Rise of Empires: Ottoman,['US'],en,Rise of Empires: Ottoman,16.8367,2020-01-24,7.471,325,False
+1530,90239,The Game of Keys,['MX'],es,El juego de las llaves,10.6471,2019-08-16,7.5,2007,False
+1531,62822,Humans,['GB'],en,Humans,26.9986,2015-06-14,7.5,642,False
+1532,45997,The Devil Is a Part-Timer!,['JP'],ja,はたらく魔王さま！,27.6781,2013-04-04,7.5,265,False
+1533,134949,Rebelde,['MX'],es,Rebelde,9.9324,2022-01-05,7.474,446,False
+1534,155,3rd Rock from the Sun,['US'],en,3rd Rock from the Sun,13.6625,1996-01-09,7.478,519,False
+1535,108545,3 Body Problem,['US'],en,3 Body Problem,35.1146,2024-03-21,7.5,1201,False
+1536,69557,Fauda,['IL'],he,פאודה,23.2458,2015-02-15,7.47,219,False
+1537,61709,Dragon Ball Z Kai,['JP'],ja,ドラゴンボール改「カイ」,28.4481,2009-04-05,7.47,780,False
+1538,67861,"Midnight, Texas",['US'],en,"Midnight, Texas",15.7246,2017-07-24,7.5,278,False
+1539,4920,Damages,['US'],en,Damages,35.698,2007-07-24,7.468,221,False
+1540,43020,Continuum,['CA'],en,Continuum,24.5195,2012-05-27,7.467,874,False
+1541,2919,Burn Notice,['US'],en,Burn Notice,38.0305,2007-06-28,7.467,534,False
+1542,37632,Switched at Birth,['US'],en,Switched at Birth,39.5648,2011-06-06,7.466,208,False
+1543,114165,Kung Fu,['US'],en,Kung Fu,3.9611,2021-04-07,7.5,301,False
+1544,218589,Those About to Die,['US'],en,Those About to Die,23.371,2024-07-18,7.5,276,False
+1545,36994,Workaholics,['US'],en,Workaholics,25.5878,2011-04-06,7.462,273,False
+1546,31387,The Mafia Dolls,['CO'],es,Las muñecas de la mafia,6.9619,2009-09-28,7.461,397,False
+1547,2777,Oggy and the Cockroaches,['FR'],fr,Oggy et les Cafards,137.3503,1999-09-06,7.5,350,False
+1548,17287,Party Down,['US'],en,Party Down,19.4703,2009-03-20,7.5,213,False
+1549,6005,Scooby-Doo and Scrappy-Doo,['US'],en,Scooby-Doo and Scrappy-Doo,27.7201,1979-09-22,7.458,319,False
+1550,4608,30 Rock,['US'],en,30 Rock,61.9136,2006-10-11,7.457,727,False
+1551,2432,Taken,['US'],en,Taken,19.7348,2002-12-02,7.457,385,False
+1552,36,Medium,['US'],en,Medium,57.325,2005-01-03,7.5,543,False
+1553,100963,The Big Show Show,['US'],en,The Big Show Show,11.6953,2020-04-06,7.455,313,False
+1554,66185,The Story of God with Morgan Freeman,['US'],en,The Story of God with Morgan Freeman,12.3472,2016-04-03,7.455,379,False
+1555,64230,Preacher,['US'],en,Preacher,30.1898,2016-05-22,7.5,1210,False
+1556,113901,"Maradona, Blessed Dream",['AR'],es,Maradona: Sueño bendito,10.1291,2021-10-29,7.454,646,False
+1557,86686,Creepshow,['US'],en,Creepshow,16.5033,2019-09-26,7.5,304,False
+1558,72705,Marvel's Spider-Man,['US'],en,Marvel's Spider-Man,29.0074,2017-08-19,7.454,372,False
+1559,66053,Berserk,['JP'],ja,ベルセルク,21.2657,2016-07-01,7.5,260,False
+1560,66053,Berserk,['JP'],ja,ベルセルク,21.2657,2016-07-01,7.5,260,False
+1561,1639,Heroes,['US'],en,Heroes,62.1583,2006-09-25,7.454,2372,False
+1562,69470,Santa Clarita Diet,['US'],en,Santa Clarita Diet,20.3569,2017-02-03,7.453,750,False
+1563,43016,Hatfields & McCoys,['US'],en,Hatfields & McCoys,12.6441,2012-05-28,7.5,337,False
+1564,85833,Conversations with a Killer: The Ted Bundy Tapes,['US'],en,Conversations with a Killer: The Ted Bundy Tapes,11.1663,2019-01-24,7.452,352,False
+1565,54155,Hanna,['US'],en,Hanna,25.1166,2019-03-28,7.451,841,False
+1566,32573,Strike Back,['GB'],en,Strike Back,57.3195,2010-05-05,7.451,368,False
+1567,73021,Disenchantment,['US'],en,Disenchantment,32.6147,2018-08-17,7.449,1192,False
+1568,41956,Death in Paradise,['GB'],en,Death in Paradise,84.0552,2011-10-25,7.449,285,False
+1569,2691,Two and a Half Men,['US'],en,Two and a Half Men,128.323,2003-09-22,7.449,3437,False
+1570,128098,Interview with the Vampire,['US'],en,Interview with the Vampire,27.7419,2022-10-02,7.4,279,False
+1571,109470,Imperio De Mentiras,['MX'],es,Imperio De Mentiras,25.3943,2020-09-14,7.4,348,False
+1572,98201,Cruel Summer,['US'],en,Cruel Summer,15.0739,2021-04-20,7.4,346,False
+1573,82782,The Righteous Gemstones,['US'],en,The Righteous Gemstones,60.5187,2019-08-18,7.447,235,False
+1574,1908,Miami Vice,['US'],en,Miami Vice,59.114,1984-09-16,7.447,461,False
+1575,128839,La Brea,['US'],en,La Brea,43.4265,2021-09-28,7.4,1529,False
+1576,167,La Femme Nikita,"['US', 'CA']",en,La Femme Nikita,8.11,1997-01-13,7.443,254,False
+1577,63646,Counterpart,['US'],en,Counterpart,18.2212,2017-12-10,7.442,379,False
+1578,62211,Sonic Boom,"['FR', 'US']",en,Sonic Boom,31.1251,2014-11-08,7.442,355,False
+1579,7869,The Penguins of Madagascar,['US'],en,The Penguins of Madagascar,52.226,2008-11-28,7.4,396,False
+1580,2397,Beauty and the Beast,"['US', 'FR']",en,Beauty and the Beast,0.4177,1987-09-25,7.442,269,False
+1581,1269,Spider-Man and His Amazing Friends,['US'],en,Spider-Man and His Amazing Friends,14.3324,1981-09-12,7.439,244,False
+1582,98387,Rubi,['US'],es,Rubí,7.1066,2020-01-21,7.4,851,False
+1583,10268,Primeval,['GB'],en,Primeval,6.6192,2007-02-10,7.4,314,False
+1584,74140,Waco,['US'],en,Waco,13.9911,2018-01-24,7.433,218,False
+1585,101918,Valeria,['ES'],es,Valeria,13.377,2020-05-08,7.4,239,False
+1586,241554,Murderbot,['US'],en,Murderbot,56.1057,2025-05-15,7.43,250,False
+1587,114705,Night Stalker: The Hunt for a Serial Killer,['US'],en,Night Stalker: The Hunt for a Serial Killer,7.885,2021-01-13,7.43,330,False
+1588,72306,La piloto,['MX'],es,La piloto,9.4872,2017-03-07,7.429,351,False
+1589,39859,Awkward.,['US'],en,Awkward.,30.2545,2011-07-19,7.4,400,False
+1590,2947,Veep,['US'],en,Veep,44.7454,2012-04-22,7.428,472,False
+1591,97539,Self Made: Inspired by the Life of Madam C.J. Walker,['US'],en,Self Made: Inspired by the Life of Madam C.J. Walker,14.0101,2020-03-20,7.427,314,False
+1592,42280,Abyss of Passion,['MX'],es,Abismo de pasión,37.7805,2012-01-23,7.427,253,False
+1593,79240,Swamp Thing,['US'],en,Swamp Thing,17.8187,2019-05-31,7.4,1022,False
+1594,1996,The Flintstones,['US'],en,The Flintstones,15.9619,1960-09-30,7.424,932,False
+1595,73126,American Vandal,['US'],en,American Vandal,14.9829,2017-09-15,7.423,311,False
+1596,72339,HAPPY!,['US'],en,HAPPY!,15.9788,2017-12-06,7.423,448,False
+1597,114501,Dug Days,['US'],en,Dug Days,16.4588,2021-09-01,7.4,533,False
+1598,75663,Deadly Class,['US'],en,Deadly Class,19.0694,2019-01-16,7.42,308,False
+1599,99935,Vampires,['FR'],fr,Vampires,4.3137,2020-03-20,7.419,344,False
+1600,7704,Legend of the Seeker,['US'],en,Legend of the Seeker,26.0648,2008-11-01,7.4,310,False
+1601,126525,Elite Short Stories: Carla Samuel,['ES'],es,Elite Histórias Breves: Carla Samuel,3.3818,2021-06-17,7.418,323,False
+1602,114502,Cars on the Road,['US'],en,Cars on the Road,18.9247,2022-09-08,7.4,284,False
+1603,2692,My Wife and Kids,['US'],en,My Wife and Kids,28.1166,2001-03-28,7.417,495,False
+1604,99626,The Trials of Gabriel Fernandez,['US'],en,The Trials of Gabriel Fernandez,6.203,2020-02-26,7.4,417,False
+1605,137040,Black Knight,['KR'],ko,택배기사,16.6379,2023-05-12,7.415,265,False
+1606,1921,Gilligan's Island,['US'],en,Gilligan's Island,28.4593,1964-09-26,7.415,240,False
+1607,91725,The Spy,"['US', 'BE', 'GB']",en,The Spy,17.206,2019-09-06,7.411,281,False
+1608,32815,Raising Hope,['US'],en,Raising Hope,34.9479,2010-09-21,7.413,304,False
+1609,2129,The Adventures of Jimmy Neutron: Boy Genius,['US'],en,The Adventures of Jimmy Neutron: Boy Genius,40.432,2002-07-20,7.4,823,False
+1610,90855,SAINT SEIYA: Knights of the Zodiac,['US'],en,SAINT SEIYA: Knights of the Zodiac,24.3044,2019-07-19,7.4,653,False
+1611,72710,The Continental: From the World of John Wick,['US'],en,The Continental: From the World of John Wick,24.9267,2023-09-22,7.41,581,False
+1612,50825,Sleepy Hollow,['US'],en,Sleepy Hollow,41.9361,2013-09-16,7.409,1070,False
+1613,8624,Eastbound & Down,['US'],en,Eastbound & Down,24.7705,2009-02-15,7.411,320,False
+1614,1931,Disney's Adventures of the Gummi Bears,['US'],en,Disney's Adventures of the Gummi Bears,18.3181,1985-09-14,7.4,241,False
+1615,63623,Fuller House,['US'],en,Fuller House,32.1834,2016-02-26,7.407,555,False
+1616,63522,F is for Family,['US'],en,F is for Family,17.905,2015-12-18,7.408,396,False
+1617,634,Who's the Boss?,['US'],en,Who's the Boss?,11.2684,1984-09-20,7.406,281,False
+1618,261579,Secret Level,['US'],en,Secret Level,36.8999,2024-12-10,7.404,380,False
+1619,112166,Yasuke,['JP'],ja,YASUKE －ヤスケ－,18.5534,2021-04-29,7.404,239,False
+1620,94305,The Walking Dead: World Beyond,['US'],en,The Walking Dead: World Beyond,23.7636,2020-10-04,7.404,1170,False
+1621,46616,The Returned,['FR'],fr,Les Revenants,9.1534,2012-11-26,7.403,269,False
+1622,236,The Flash,['US'],en,The Flash,26.0871,1990-09-20,7.4,508,False
+1623,64254,Master of None,['US'],en,Master of None,20.1342,2015-11-06,7.402,531,False
+1624,147050,Disclaimer,['GB'],en,Disclaimer,29.0759,2024-10-11,7.401,217,False
+1625,549,Law & Order,['US'],en,Law & Order,199.9207,1990-09-13,7.4,625,False
+1626,13555,Roots,['US'],en,Roots,19.0856,1977-01-23,7.4,234,False
+1627,84969,LOL: Last One Laughing,['MX'],es,LOL: Last One Laughing,8.9385,2018-12-13,7.4,316,False
+1628,5148,Stargate Universe,['US'],en,Stargate Universe,30.778,2009-10-02,7.4,731,False
+1629,65294,A Series of Unfortunate Events,['US'],en,A Series of Unfortunate Events,34.3648,2017-01-13,7.397,943,False
+1630,82791,The Bureau of Magical Things,['AU'],en,The Bureau of Magical Things,19.9583,2018-07-08,7.396,268,False
+1631,2355,Lilo & Stitch: The Series,['US'],en,Lilo & Stitch: The Series,22.2477,2003-09-20,7.4,628,False
+1632,60948,12 Monkeys,['US'],en,12 Monkeys,42.7979,2015-01-16,7.395,1108,False
+1633,106754,High Score,['US'],en,High Score,8.6115,2020-08-19,7.392,240,False
+1634,365,Jericho,['US'],en,Jericho,19.0267,2006-09-20,7.4,496,False
+1635,70798,Istanbullu Gelin,['TR'],tr,İstanbullu Gelin,19.5848,2017-03-03,7.4,209,False
+1636,1434,Family Guy,['US'],en,Family Guy,201.4024,1999-01-31,7.39,4616,False
+1637,63648,Death Note,['JP'],ja,デスノート,4.0401,2015-07-05,7.4,220,False
+1638,4414,Highlander: The Series,['US'],en,Highlander: The Series,11.9625,1992-10-03,7.389,401,False
+1639,51019,Almost Human,['US'],en,Almost Human,17.0389,2013-11-17,7.388,526,False
+1640,105,Sex and the City,['US'],en,Sex and the City,72.5838,1998-06-06,7.4,2068,False
+1641,84380,Better Than Us,['RU'],ru,"Лучше, чем люди",11.2894,2018-11-23,7.387,408,False
+1642,44606,Beauty and the Beast,['US'],en,Beauty and the Beast,29.2047,2012-10-11,7.386,448,False
+1643,84977,Russian Doll,['US'],en,Russian Doll,18.7087,2019-02-01,7.385,900,False
+1644,114695,Marvel Studios Legends,['US'],en,Marvel Studios Legends,39.3696,2021-01-08,7.4,673,False
+1645,62710,Blindspot,['US'],en,Blindspot,101.5186,2015-09-21,7.4,2481,False
+1646,61118,You're the Worst,['US'],en,You're the Worst,18.4078,2014-07-17,7.382,228,False
+1647,127626,How to Become a Tyrant,['US'],en,How to Become a Tyrant,11.9446,2021-07-09,7.38,221,False
+1648,79680,Snowpiercer,['US'],en,Snowpiercer,44.5185,2020-05-17,7.38,1318,False
+1649,65493,The Ranch,['US'],en,The Ranch,26.7006,2016-04-01,7.38,258,False
+1650,39272,Once Upon a Time,['US'],en,Once Upon a Time,50.873,2011-10-23,7.379,2356,False
+1651,94154,El Dragón: Return of a Warrior,['US'],es,El Dragón: El regreso de un guerrero,5.3378,2019-10-04,7.377,451,False
+1652,14814,Keeping Up with the Kardashians,['US'],en,Keeping Up with the Kardashians,59.0091,2007-10-14,7.377,908,False
+1653,1558,Home Improvement,['US'],en,Home Improvement,43.4118,1991-09-17,7.375,655,False
+1654,90228,Dune: Prophecy,['US'],en,Dune: Prophecy,29.4076,2024-11-17,7.374,437,False
+1655,98178,Amazing Stories,['US'],en,Amazing Stories,18.8934,2020-03-06,7.373,433,False
+1656,60637,Griselda Blanco: The Black Widow,['CO'],es,Griselda Blanco: La viuda negra,5.4441,2014-02-23,7.372,335,False
+1657,103026,Undertaker: The Last Ride,['US'],en,Undertaker: The Last Ride,1.729,2020-05-10,7.4,316,False
+1658,84661,The Outsider,['US'],en,The Outsider,19.9024,2020-01-12,7.37,1556,False
+1659,83851,The Undoing,['US'],en,The Undoing,18.2862,2020-10-25,7.369,778,False
+1660,157061,The Devil's Hour,['GB'],en,The Devil's Hour,18.5653,2022-10-28,7.368,247,False
+1661,82744,Catch-22,['US'],en,Catch-22,17.7827,2019-05-17,7.368,246,False
+1662,657,Rocko's Modern Life,['US'],en,Rocko's Modern Life,27.7667,1993-09-18,7.4,291,False
+1663,95202,To the Lake,['RU'],ru,Эпидемия,8.435,2019-11-14,7.367,259,False
+1664,62745,Is It Wrong to Try to Pick Up Girls in a Dungeon?,['JP'],ja,ダンジョンに出会いを求めるのは間違っているだろうか,5.0258,2015-04-04,7.365,260,False
+1665,95612,Home for Christmas,['NO'],no,Hjem til jul,7.6143,2019-12-05,7.364,232,False
+1666,68878,La Doña,"['US', 'MX']",es,La Doña,7.2815,2016-11-29,7.364,627,False
+1667,218342,A Good Girl's Guide to Murder,['GB'],en,A Good Girl's Guide to Murder,19.5695,2024-07-10,7.363,230,False
+1668,133086,The Five Juanas,['MX'],es,La venganza de las Juanas,9.4701,2021-10-06,7.362,268,False
+1669,113246,Tiny Pretty Things,['US'],en,Tiny Pretty Things,9.1552,2020-12-14,7.361,241,False
+1670,95205,The Equalizer,['US'],en,The Equalizer,47.1804,2021-02-07,7.4,296,False
+1671,43899,The Bible,['US'],en,The Bible,18.0053,2013-03-03,7.4,931,False
+1672,125909,Batman: Caped Crusader,['US'],en,Batman: Caped Crusader,23.7352,2024-08-01,7.358,201,False
+1673,2025,"Beverly Hills, 90210",['US'],en,"Beverly Hills, 90210",36.9145,1990-10-04,7.357,767,False
+1674,81879,Mrs. Fletcher,['US'],en,Mrs. Fletcher,14.9409,2019-10-27,7.355,304,False
+1675,73411,Maniac,['US'],en,Maniac,23.7546,2018-09-21,7.355,904,False
+1676,1420,New Girl,['US'],en,New Girl,20.6894,2011-09-20,7.355,1517,False
+1677,2122,King of the Hill,['US'],en,King of the Hill,96.3455,1997-01-12,7.354,610,False
+1678,153519,Neymar: The Perfect Chaos,"['BR', 'US']",pt,Neymar: O Caos Perfeito,4.1327,2022-01-25,7.353,278,False
+1679,2458,CSI: NY,['US'],en,CSI: NY,74.8227,2004-09-22,7.4,709,False
+1680,106651,Hellbound,['KR'],ko,지옥,24.8283,2021-11-19,7.4,941,False
+1681,1940,Entourage,['US'],en,Entourage,45.6459,2004-07-18,7.4,580,False
+1682,100052,The English Game,['GB'],en,The English Game,12.9018,2020-03-20,7.35,203,False
+1683,103540,Percy Jackson and the Olympians,['US'],en,Percy Jackson and the Olympians,32.015,2023-12-19,7.3,568,False
+1684,60699,Marco Polo,['US'],en,Marco Polo,28.2615,2014-12-12,7.349,544,False
+1685,31497,The League,['US'],en,The League,33.2572,2009-10-29,7.349,205,False
+1686,95249,Gossip Girl,['US'],en,Gossip Girl,16.0107,2021-07-08,7.347,303,False
+1687,158300,Knuckles,['US'],en,Knuckles,20.3368,2024-04-26,7.3,426,False
+1688,67466,Marvel's Runaways,['US'],en,Marvel's Runaways,27.6285,2017-11-21,7.346,929,False
+1689,75191,The Terror,['US'],en,The Terror,23.0886,2018-03-26,7.344,894,False
+1690,14658,Survivor,['US'],en,Survivor,130.8337,2000-05-31,7.3,405,False
+1691,2327,Dawson's Creek,['US'],en,Dawson's Creek,17.707,1998-01-20,7.341,563,False
+1692,229221,Dear Child,['DE'],de,Liebes Kind,9.1565,2023-09-07,7.34,307,False
+1693,75666,McMafia,['GB'],en,McMafia,14.4278,2018-01-01,7.34,215,False
+1694,397,The Dukes of Hazzard,['US'],en,The Dukes of Hazzard,34.3532,1979-01-26,7.34,324,False
+1695,97861,Night on Earth,['GB'],en,Night on Earth,7.767,2020-01-29,7.339,214,False
+1696,60557,Witches of East End,['US'],en,Witches of East End,19.3474,2013-10-06,7.3,241,False
+1697,37858,Fate/stay night,['JP'],ja,Fate/stay night,21.0332,2006-01-07,7.3,216,False
+1698,133727,Acapulco,['US'],en,Acapulco,40.0726,2021-10-08,7.3,351,False
+1699,35527,La tormenta,['CO'],es,La tormenta,43.0317,2005-09-19,7.335,330,False
+1700,133723,Harry Potter: Hogwarts Tournament of Houses,['US'],en,Harry Potter: Hogwarts Tournament of Houses,7.7091,2021-11-28,7.3,292,False
+1701,116450,And Just Like That…,['US'],en,And Just Like That…,41.1411,2021-12-09,7.3,506,False
+1702,58457,Tres Caínes,['CO'],es,Tres Caínes,23.0847,2013-03-04,7.331,257,False
+1703,3319,Darkwing Duck,['US'],en,Darkwing Duck,33.8483,1991-09-06,7.331,310,False
+1704,81349,Devs,['US'],en,Devs,22.107,2020-03-05,7.329,696,False
+1705,12965,María la del Barrio,['MX'],es,María la del Barrio,6.5857,1995-08-14,7.3,565,False
+1706,67419,Victoria,['GB'],en,Victoria,26.9636,2016-08-28,7.328,274,False
+1707,120587,Haunted: Latin America,['MX'],es,Haunted: Latinoamérica,2.1472,2021-03-31,7.327,283,False
+1708,43125,Guilty Crown,['JP'],ja,ギルティクラウン,28.6275,2011-10-13,7.3,212,False
+1709,4376,JAG,['US'],en,JAG,41.0724,1995-09-23,7.325,366,False
+1710,931,He-Man and the Masters of the Universe,['US'],en,He-Man and the Masters of the Universe,44.5323,1983-09-05,7.3,381,False
+1711,57092,The White Queen,['GB'],en,The White Queen,19.8458,2013-06-16,7.3,341,False
+1712,42368,Lilyhammer,['NO'],en,Lilyhammer,15.512,2012-01-25,7.324,261,False
+1713,19544,Afro Samurai,['US'],en,Afro Samurai,12.9391,2007-01-04,7.3,289,False
+1714,424,Torchwood,['GB'],en,Torchwood,30.5446,2006-10-22,7.322,523,False
+1715,122530,Panic,['US'],en,Panic,11.8063,2021-05-27,7.32,278,False
+1716,122066,The Dropout,['US'],en,The Dropout,18.5182,2022-03-03,7.318,289,False
+1717,91602,Modern Love,['US'],en,Modern Love,8.5068,2019-10-18,7.318,351,False
+1718,81146,Rosario Tijeras,['CO'],es,Rosario Tijeras,12.5883,2010-07-23,7.317,1093,False
+1719,60905,Salem,['US'],en,Salem,22.2958,2014-04-20,7.3,350,False
+1720,97173,Behind Her Eyes,['GB'],en,Behind Her Eyes,19.7262,2021-02-17,7.316,602,False
+1721,207863,Mayfair Witches,['US'],en,Mayfair Witches,9.9826,2023-01-08,7.315,289,False
+1722,126118,Chapelwaite,['US'],en,Chapelwaite,14.1052,2021-08-22,7.3,240,False
+1723,985,Wacky Races,"['US', 'GB']",en,Wacky Races,20.8665,1968-09-14,7.3,221,False
+1724,105214,Dark Desire,['MX'],es,Oscuro deseo,20.153,2020-07-15,7.31,4245,False
+1725,62687,Limitless,['US'],en,Limitless,21.5574,2015-09-22,7.309,885,False
+1726,137893,Griselda,['US'],en,Griselda,12.8038,2024-01-25,7.3,342,False
+1727,28379,The Diary of Anne Frank,['GB'],en,The Diary of Anne Frank,10.8314,2009-01-05,7.3,366,False
+1728,49011,Mom,['US'],en,Mom,67.0467,2013-09-23,7.305,602,False
+1729,114503,Turner & Hooch,['US'],en,Turner & Hooch,16.87,2021-07-21,7.3,242,False
+1730,61387,NCIS: New Orleans,['US'],en,NCIS: New Orleans,68.2697,2014-09-23,7.3,445,False
+1731,2405,Johnny Bravo,['US'],en,Johnny Bravo,49.5018,1997-07-07,7.303,596,False
+1732,93785,Barbarians,['DE'],de,Barbaren,13.9566,2020-10-23,7.3,622,False
+1733,67133,MacGyver,['US'],en,MacGyver,54.0069,2016-09-23,7.3,943,False
+1734,99610,Feel Good,['GB'],en,Feel Good,14.8893,2020-03-18,7.3,229,False
+1735,60556,Bitten,['CA'],en,Bitten,17.9354,2014-01-11,7.298,258,False
+1736,85949,Star Trek: Picard,['US'],en,Star Trek: Picard,43.8789,2020-01-23,7.297,1785,False
+1737,62688,Supergirl,['US'],en,Supergirl,48.4206,2015-10-26,7.296,4265,False
+1738,2188,Tru Calling,['US'],en,Tru Calling,17.9389,2003-10-30,7.297,249,False
+1739,91445,Two Weeks to Live,['GB'],en,Two Weeks to Live,12.9347,2020-09-02,7.293,213,False
+1740,104819,La Jauría,['CL'],es,La Jauría,9.3082,2020-07-10,7.3,599,False
+1741,66871,SIX,['US'],en,SIX,20.2341,2017-01-18,7.3,498,False
+1742,2362,The Jetsons,['US'],en,The Jetsons,29.2109,1962-09-23,7.291,471,False
+1743,734,"Magnum, P.I.",['US'],en,"Magnum, P.I.",48.1722,1980-12-11,7.3,410,False
+1744,67116,Lethal Weapon,['US'],en,Lethal Weapon,45.1997,2016-09-21,7.3,765,False
+1745,124124,The Scent of Passion,['US'],es,Café con aroma de mujer,11.3391,2021-05-25,7.288,384,False
+1746,67135,The Exorcist,['US'],en,The Exorcist,22.9854,2016-09-23,7.288,709,False
+1747,37664,The Secret Circle,['US'],en,The Secret Circle,20.1368,2011-09-15,7.3,347,False
+1748,84773,The Lord of the Rings: The Rings of Power,['US'],en,The Lord of the Rings: The Rings of Power,74.8442,2022-09-01,7.286,3371,False
+1749,84452,Nicky Jam: El Ganador,['CO'],es,Nicky Jam: El Ganador,10.4847,2018-11-30,7.286,538,False
+1750,72755,Absentia,['US'],en,Absentia,21.5153,2017-09-25,7.3,329,False
+1751,229711,The Bondsman,['US'],en,The Bondsman,30.7401,2025-04-03,7.3,208,False
+1752,68799,Gilmore Girls: A Year in the Life,['US'],en,Gilmore Girls: A Year in the Life,12.5042,2016-11-25,7.3,389,False
+1753,85853,Perry Mason,['US'],en,Perry Mason,22.7542,2020-06-21,7.282,341,False
+1754,81559,V Wars,"['CA', 'US']",en,V Wars,13.1081,2019-12-05,7.282,324,False
+1755,70573,GLOW,['US'],en,GLOW,25.9156,2017-06-23,7.281,400,False
+1756,64852,Trapped,['IS'],is,Ófærð,16.8768,2015-12-27,7.281,253,False
+1757,39297,Last Man Standing,['US'],en,Last Man Standing,45.7703,2011-10-11,7.28,328,False
+1758,79126,Evil Genius,['US'],en,Evil Genius,9.9882,2018-05-11,7.28,234,False
+1759,114925,Pam & Tommy,['US'],en,Pam & Tommy,17.287,2022-02-02,7.279,269,False
+1760,67883,Insecure,['US'],en,Insecure,29.8708,2016-10-09,7.3,206,False
+1761,61295,Pokémon Origins,['JP'],ja,ポケットモンスター THE ORIGIN,10.5495,2013-10-02,7.3,333,False
+1762,81357,Dead to Me,['US'],en,Dead to Me,23.3047,2019-05-03,7.281,556,False
+1763,61398,Terra Formars,['JP'],ja,テラフォーマーズ,27.3536,2014-09-26,7.276,203,False
+1764,94951,Mythic Quest,['US'],en,Mythic Quest,39.6399,2020-02-07,7.3,400,False
+1765,100074,Biohackers,['DE'],de,Biohackers,7.909,2020-08-20,7.273,364,False
+1766,62643,DC's Legends of Tomorrow,['US'],en,DC's Legends of Tomorrow,40.3745,2016-01-21,7.273,2363,False
+1767,76719,The Rain,['DK'],da,The Rain,16.9712,2018-05-04,7.272,1265,False
+1768,69998,"Hugo Chávez, El Comandante","['CO', 'US', 'VE']",es,"Hugo Chávez, El Comandante",3.1388,2017-01-31,7.271,554,False
+1769,43284,María Isabel,['MX'],es,María Isabel,34.566,1997-08-04,7.271,280,False
+1770,11279,GANTZ,['JP'],ja,ガンツ,30.301,2004-04-13,7.271,284,False
+1771,87050,Hollywood,['US'],en,Hollywood,16.8031,2020-05-01,7.268,319,False
+1772,51370,Resurrection,['US'],en,Resurrection,19.6503,2014-05-15,7.268,299,False
+1773,39279,Hart of Dixie,['US'],en,Hart of Dixie,37.4834,2011-09-26,7.267,298,False
+1774,12970,"Two Women, One Road",['MX'],es,"Dos mujeres, un camino",47.1872,1993-08-16,7.267,296,False
+1775,2808,Totally Spies!,['FR'],fr,Totally Spies !,48.6755,2002-04-03,7.3,244,False
+1776,104555,The Great Heist,['CO'],es,El robo del siglo,4.367,2020-08-14,7.265,601,False
+1777,247518,Grotesquerie,['US'],en,Grotesquerie,22.8256,2024-09-25,7.276,219,False
+1778,31078,Bored to Death,['US'],en,Bored to Death,15.5206,2009-09-20,7.3,258,False
+1779,4606,Garfield and Friends,['US'],en,Garfield and Friends,53.0882,1988-09-17,7.264,370,False
+1780,4606,Garfield and Friends,['US'],en,Garfield and Friends,53.0882,1988-09-17,7.264,370,False
+1781,89844,30 Coins,['ES'],es,30 monedas,19.0165,2020-11-29,7.263,620,False
+1782,156484,The 8 Show,['KR'],ko,The 8 Show,20.5474,2024-05-17,7.262,261,False
+1783,61345,Z Nation,['US'],en,Z Nation,41.4823,2014-09-12,7.3,902,False
+1784,99346,The English,['GB'],en,The English,15.8035,2022-11-10,7.3,204,False
+1785,86374,War of the Worlds,['FR'],en,War of the Worlds,24.2176,2019-10-28,7.258,881,False
+1786,1663,The Six Million Dollar Man,['US'],en,The Six Million Dollar Man,52.5744,1974-01-18,7.257,408,False
+1787,85273,NOS4A2,['US'],en,NOS4A2,21.1357,2019-06-02,7.256,399,False
+1788,117030,We Baby Bears,['US'],en,We Baby Bears,37.4813,2022-01-01,7.255,271,False
+1789,79048,La Prepago,['CO'],es,La Prepago,5.3034,2013-06-19,7.254,224,False
+1790,496,Family Ties,['US'],en,Family Ties,49.2145,1982-09-22,7.254,242,False
+1791,129677,Top Secret UFO Projects Declassified,['GB'],en,Top Secret UFO Projects Declassified,4.6836,2021-01-19,7.253,237,False
+1792,70865,Broken Promises,['CO'],es,La Promesa,3.8207,2013-03-04,7.253,328,False
+1793,2263,Friday the 13th: The Series,"['CA', 'US']",en,Friday the 13th: The Series,6.0133,1987-10-03,7.3,223,False
+1794,120452,Dan Brown's The Lost Symbol,['US'],en,Dan Brown's The Lost Symbol,12.8648,2021-09-16,7.2,390,False
+1795,66786,Timeless,['US'],en,Timeless,34.269,2016-10-03,7.249,742,False
+1796,46157,The Carrie Diaries,['US'],en,The Carrie Diaries,2.2172,2013-01-14,7.2,225,False
+1797,2593,Without a Trace,['US'],en,Without a Trace,29.8029,2002-09-26,7.2,263,False
+1798,127635,Spidey and His Amazing Friends,['US'],en,Spidey and His Amazing Friends,20.6335,2021-08-06,7.2,240,False
+1799,648,The Incredible Hulk,['US'],en,The Incredible Hulk,33.6223,1977-11-04,7.246,469,False
+1800,76438,Everything Sucks!,['US'],en,Everything Sucks!,12.9638,2018-02-16,7.245,257,False
+1801,127571,The War Next-door,['MX'],es,Guerra de vecinos,6.3006,2021-07-07,7.244,268,False
+1802,100010,Big Sky,['US'],en,Big Sky,29.8994,2020-11-17,7.2,276,False
+1803,44169,Brickleberry,['US'],en,Brickleberry,13.7549,2012-09-25,7.242,227,False
+1804,82747,Kung Fu Panda: The Paws of Destiny,['US'],en,Kung Fu Panda: The Paws of Destiny,18.5025,2018-11-15,7.2,875,False
+1805,79611,Charmed,['US'],en,Charmed,33.3311,2018-10-14,7.2,467,False
+1806,132559,The Croods: Family Tree,['US'],en,The Croods: Family Tree,19.132,2021-09-23,7.24,747,False
+1807,203744,Sugar,['US'],en,Sugar,22.7603,2024-04-04,7.2,230,False
+1808,100226,Sexify,['PL'],pl,Sexify,12.0469,2021-04-28,7.2,213,False
+1809,79026,The Protector,['TR'],tr,Hakan: Muhafız,13.2598,2018-12-14,7.234,460,False
+1810,71116,Castle Rock,['US'],en,Castle Rock,21.3128,2018-07-25,7.2,607,False
+1811,113600,Equinox,['DK'],da,Equinox,10.7172,2020-12-30,7.238,263,False
+1812,64433,Shades of Blue,['US'],en,Shades of Blue,16.1058,2016-01-07,7.238,258,False
+1813,32868,Nikita,['US'],en,Nikita,13.3494,2010-09-09,7.238,490,False
+1814,4429,Timon and Pumbaa,['US'],en,Timon and Pumbaa,35.3072,1995-09-08,7.2,638,False
+1815,68202,Call Me Bruna,['BR'],pt,Me Chama de Bruna,6.9289,2016-10-08,7.236,404,False
+1816,36250,xxxHOLiC,['JP'],ja,XXX ホリック,24.1637,2006-04-06,7.2,789,False
+1817,134373,The Sex Lives of College Girls,['US'],en,The Sex Lives of College Girls,22.0538,2021-11-18,7.234,346,False
+1818,112314,Archive 81,['US'],en,Archive 81,13.2093,2022-01-14,7.231,608,False
+1819,384,Doug,['US'],en,Doug,14.153,1991-08-18,7.233,223,False
+1820,6547,Maria Mercedes,['MX'],es,María Mercedes,12.8834,1992-09-14,7.2,224,False
+1821,81292,Messiah,['US'],en,Messiah,20.4064,2020-01-01,7.23,387,False
+1822,61599,The Librarians,['US'],en,The Librarians,30.9209,2014-12-07,7.2,490,False
+1823,14956,Dollhouse,['US'],en,Dollhouse,13.1595,2009-02-13,7.23,461,False
+1824,111800,The Old Man,['US'],en,The Old Man,25.4359,2022-06-16,7.231,391,False
+1825,79622,Hunters,['US'],en,Hunters,27.4561,2020-02-20,7.2,582,False
+1826,120734,Just Beyond,['US'],en,Just Beyond,18.8316,2021-10-13,7.225,227,False
+1827,1310,Sanctuary,['US'],en,Sanctuary,29.4233,2008-10-03,7.2,272,False
+1828,102621,KAOS,['GB'],en,KAOS,23.3311,2024-08-29,7.22,286,False
+1829,94167,The Legend of El Cid,['ES'],es,El Cid,15.0498,2020-12-18,7.218,202,False
+1830,92926,Criminal: UK,['GB'],en,Criminal: UK,12.934,2019-09-20,7.212,219,False
+1831,66551,The Mick,['US'],en,The Mick,32.044,2017-01-01,7.217,251,False
+1832,98187,The Irregulars,['GB'],en,The Irregulars,10.1682,2021-03-26,7.2,337,False
+1833,78903,Utopia,['US'],en,Utopia,16.0402,2020-09-25,7.214,453,False
+1834,18712,The Search,['MX'],es,Historia de un crimen: la búsqueda,5.1792,2020-06-12,7.214,346,False
+1835,126167,Vigil,['GB'],en,Vigil,15.8004,2021-08-29,7.213,232,False
+1836,7831,Dead Set,['GB'],en,Dead Set,10.6429,2008-10-27,7.21,303,False
+1837,114463,Zootopia+,['US'],en,Zootopia+,15.9359,2022-11-09,7.205,224,False
+1838,101881,El Presidente,['CL'],es,El Presidente,12.1146,2020-06-05,7.2,421,False
+1839,4575,Lizzie McGuire,['US'],en,Lizzie McGuire,6.769,2001-01-12,7.2,330,False
+1840,118924,Marvel Studios Assembled,['US'],en,Marvel Studios Assembled,31.1232,2021-03-12,7.196,212,False
+1841,81983,Paradise PD,['US'],en,Paradise PD,15.9599,2018-08-31,7.195,374,False
+1842,72615,Alias Grace,['CA'],en,Alias Grace,19.5055,2017-09-25,7.193,311,False
+1843,46928,Sofia the First,['US'],en,Sofia the First,44.2461,2013-01-11,7.191,533,False
+1844,39340,2 Broke Girls,['US'],en,2 Broke Girls,56.9456,2011-09-19,7.191,1606,False
+1845,39276,Unforgettable,['US'],en,Unforgettable,31.7457,2011-09-20,7.2,321,False
+1846,65150,Vice Principals,['US'],en,Vice Principals,19.9799,2016-07-17,7.188,247,False
+1847,1220,The Graham Norton Show,['GB'],en,The Graham Norton Show,52.9914,2007-02-22,7.185,270,False
+1848,9687,The Odyssey,"['DE', 'IT', 'ZA', 'TR', 'GB', 'US']",es,The Odyssey,18.1088,1997-05-18,7.184,803,False
+1849,1664,Spider-Man: The New Animated Series,"['CA', 'US']",en,Spider-Man: The New Animated Series,15.9151,2003-07-11,7.183,367,False
+1850,1481,The 4400,['US'],en,The 4400,27.5926,2004-07-11,7.183,683,False
+1851,9957,The Mask: Animated Series,['US'],en,The Mask: Animated Series,16.9403,1995-08-12,7.2,487,False
+1852,4346,Freddy's Nightmares,['US'],en,Freddy's Nightmares,3.2686,1988-10-09,7.182,203,False
+1853,3750,Nip/Tuck,['US'],en,Nip/Tuck,47.1898,2003-07-22,7.2,492,False
+1854,94423,Japan Sinks: 2020,['JP'],ja,日本沈没2020,17.4515,2020-07-09,7.2,313,False
+1855,233629,Bodies,['GB'],en,Bodies,22.7859,2023-10-19,7.178,438,False
+1856,134297,Olaf Presents,['US'],en,Olaf Presents,9.9244,2021-11-12,7.178,303,False
+1857,83125,Cursed,['GB'],en,Cursed,16.109,2020-07-16,7.177,942,False
+1858,66857,Shooter,['US'],en,Shooter,32.6484,2016-11-15,7.175,681,False
+1859,152483,The Boys Presents: Diabolical,['US'],en,The Boys Presents: Diabolical,22.3177,2022-03-03,7.2,370,False
+1860,197588,Man Vs Bee,['GB'],en,Man Vs Bee,13.7265,2022-06-24,7.2,600,False
+1861,125949,We Own This City,['US'],en,We Own This City,14.1433,2022-04-25,7.173,222,False
+1862,72748,Strike,['GB'],en,Strike,30.8252,2017-08-27,7.2,219,False
+1863,61381,black-ish,['US'],en,black-ish,20.1151,2014-09-24,7.17,317,False
+1864,93287,The Flight Attendant,['US'],en,The Flight Attendant,24.2822,2020-11-26,7.168,579,False
+1865,90461,Monsters at Work,['US'],en,Monsters at Work,28.0014,2021-07-07,7.2,1387,False
+1866,156819,Rabbit Hole,['US'],en,Rabbit Hole,18.0248,2023-03-26,7.167,206,False
+1867,103992,A Teacher,['US'],en,A Teacher,23.7915,2020-11-10,7.2,362,False
+1868,83949,Treadstone,['US'],en,Treadstone,20.184,2019-10-15,7.164,265,False
+1869,73157,Future Man,['US'],en,Future Man,24.3418,2017-11-14,7.164,528,False
+1870,53606,Love,['US'],en,Love,19.6475,2016-02-19,7.2,300,False
+1871,4602,That's So Raven,['US'],en,That's So Raven,14.2068,2003-01-17,7.163,254,False
+1872,994,Inspector Rex,['AT'],de,Kommissar Rex,37.1638,1994-11-10,7.163,263,False
+1873,110529,Invisible City,['BR'],pt,Cidade Invisível,11.8292,2021-02-05,7.161,376,False
+1874,99588,Kamp Koral: SpongeBob's Under Years,['US'],en,Kamp Koral: SpongeBob's Under Years,22.0838,2021-03-04,7.161,518,False
+1875,93811,Into the Night,['BE'],fr,Into the Night,15.7407,2020-05-01,7.161,544,False
+1876,66398,"Diomedes, el Cacique de La Junta",['CO'],es,"Diomedes, el Cacique de La Junta",16.0409,2015-01-13,7.2,748,False
+1877,46331,Under the Dome,['US'],en,Under the Dome,35.6249,2013-06-24,7.16,3721,False
+1878,3470,Masters of Horror,['US'],en,Masters of Horror,29.2138,2005-10-28,7.138,297,False
+1879,112077,Scenes from a Marriage,['US'],en,Scenes from a Marriage,13.3584,2021-09-12,7.159,315,False
+1880,220801,Fool Me Once,['GB'],en,Fool Me Once,19.9868,2024-01-01,7.157,378,False
+1881,114478,Star Wars: Visions,"['JP', 'US']",en,Star Wars: Visions,34.3363,2021-09-22,7.157,413,False
+1882,66190,Marvel's Cloak & Dagger,['US'],en,Marvel's Cloak & Dagger,17.6147,2018-06-07,7.156,617,False
+1883,81747,Tell Me a Story,['US'],en,Tell Me a Story,22.5189,2018-10-31,7.2,267,False
+1884,380,Little Britain,['GB'],en,Little Britain,18.1758,2003-09-16,7.2,222,False
+1885,95281,S.O.Z: Soldiers or Zombies,['ES'],es,S.O.Z: Soldados o Zombies,9.7896,2021-08-06,7.153,681,False
+1886,39957,Perception,['US'],en,Perception,34.5287,2012-07-09,7.152,250,False
+1887,127235,Invasion,['US'],en,Invasion,39.5912,2021-10-21,7.144,1014,False
+1888,96608,The Stranger,['GB'],en,The Stranger,15.0911,2020-01-30,7.149,496,False
+1889,105849,Caminantes,['ES'],es,Caminantes,2.2235,2020-07-10,7.148,250,False
+1890,39269,Scandal,['US'],en,Scandal,24.5632,2012-04-05,7.148,566,False
+1891,66310,StartUp,['US'],en,StartUp,18.0835,2016-09-06,7.147,225,False
+1892,66894,Frequency,['US'],en,Frequency,14.8012,2016-10-05,7.146,240,False
+1893,61986,Bloodline,['US'],en,Bloodline,19.8468,2015-03-20,7.146,369,False
+1894,61733,Empire,['US'],en,Empire,12.3763,2015-01-07,7.145,737,False
+1895,15822,Zorro,['US'],en,Zorro,22.652,1990-01-05,7.1,257,False
+1896,129495,Clickbait,"['US', 'AU']",en,Clickbait,11.6055,2021-08-25,7.1,388,False
+1897,61671,Unbreakable Kimmy Schmidt,['US'],en,Unbreakable Kimmy Schmidt,31.3458,2015-03-06,7.141,567,False
+1898,61555,The Missing,"['BE', 'GB']",en,The Missing,17.7944,2014-10-28,7.141,274,False
+1899,69088,Marvel's Agents of S.H.I.E.L.D.: Slingshot,['US'],en,Marvel's Agents of S.H.I.E.L.D.: Slingshot,12.4846,2016-12-13,7.14,240,False
+1900,4610,Hannah Montana,['US'],en,Hannah Montana,13.936,2006-03-24,7.14,685,False
+1901,60839,Broad City,['US'],en,Broad City,24.5528,2014-01-22,7.1,222,False
+1902,61692,Fresh Off the Boat,['US'],en,Fresh Off the Boat,21.096,2015-02-04,7.136,269,False
+1903,93736,Age of Samurai: Battle for Japan,['US'],en,Age of Samurai: Battle for Japan,9.8276,2021-02-24,7.133,293,False
+1904,99121,Walker,['US'],en,Walker,35.8843,2021-01-21,7.1,370,False
+1905,9051,La mujer en el espejo,['CO'],es,La mujer en el espejo,21.9534,2004-12-07,7.132,379,False
+1906,248982,Cassandra,['DE'],de,Cassandra,15.0344,2025-02-06,7.126,211,False
+1907,70485,Mr. Mercedes,['US'],en,Mr. Mercedes,16.6097,2017-08-09,7.1,325,False
+1908,82816,Lovecraft Country,['US'],en,Lovecraft Country,22.1679,2020-08-16,7.13,716,False
+1909,65251,Crashing,['GB'],en,Crashing,12.1477,2016-01-11,7.129,214,False
+1910,58928,Dracula,['US'],en,Dracula,15.3392,2013-10-25,7.129,387,False
+1911,92209,Truth Seekers,"['GB', 'US']",en,Truth Seekers,11.5181,2020-10-30,7.128,258,False
+1912,68467,3%,['BR'],pt,3%,12.0963,2016-11-25,7.124,476,False
+1913,99509,Freud,"['AT', 'DE']",de,Freud,12.0976,2020-03-15,7.123,281,False
+1914,18053,Nurse Jackie,['US'],en,Nurse Jackie,27.3839,2009-06-08,7.123,231,False
+1915,8392,Popeye the Sailor,['US'],en,Popeye the Sailor,57.5497,1960-06-10,7.122,382,False
+1916,57276,TURN: Washington's Spies,['US'],en,TURN: Washington's Spies,14.7823,2014-04-06,7.121,227,False
+1917,67026,Designated Survivor,['US'],en,Designated Survivor,45.803,2016-09-21,7.121,1019,False
+1918,13943,Beavis and Butt-Head,['US'],en,Beavis and Butt-Head,37.0771,1993-03-08,7.117,422,False
+1919,210232,The Watcher,['US'],en,The Watcher,21.3406,2022-10-13,7.114,679,False
+1920,2985,Andromeda,"['CA', 'US']",en,Andromeda,37.7921,2000-10-02,7.1,270,False
+1921,97441,The Healing Powers of Dude,['US'],en,The Healing Powers of Dude,5.743,2020-01-13,7.11,344,False
+1922,111743,Love & Anarchy,['SE'],sv,Kärlek & anarki,17.9777,2020-11-04,7.106,208,False
+1923,94515,Prank Encounters,['US'],en,Prank Encounters,7.9599,2019-10-25,7.105,209,False
+1924,87956,"Ringo, la pelea de su vida",['MX'],es,"Ringo, la pelea de su vida",10.0872,2019-01-23,7.105,238,False
+1925,34967,Falling Skies,['US'],en,Falling Skies,29.5449,2011-06-19,7.105,1215,False
+1926,71340,Krypton,['US'],en,Krypton,23.1535,2018-03-21,7.103,475,False
+1927,67752,Channel Zero,['US'],en,Channel Zero,19.5554,2016-10-11,7.101,286,False
+1928,32415,Conan,['US'],en,Conan,153.8155,2010-11-08,7.101,238,False
+1929,46976,Hitler: The Rise of Evil,['CA'],en,Hitler: The Rise of Evil,14.1328,2003-05-18,7.1,339,False
+1930,4238,The King of Queens,['US'],en,The King of Queens,58.0909,1998-09-21,7.098,661,False
+1931,232125,I Am Groot,['US'],en,I Am Groot,25.7431,2022-08-10,7.097,412,False
+1932,21755,Pawn Stars,['US'],en,Pawn Stars,13.5373,2009-07-19,7.097,279,False
+1933,66579,The Three Sides of Ana,['MX'],es,Tres veces Ana,23.129,2016-05-23,7.095,327,False
+1934,42295,Hemlock Grove,['US'],en,Hemlock Grove,25.5199,2013-04-19,7.095,524,False
+1935,84553,Blade Runner: Black Lotus,['US'],en,Blade Runner: Black Lotus,18.0541,2021-11-14,7.091,214,False
+1936,501,Battlestar Galactica,['US'],en,Battlestar Galactica,36.1902,1978-09-17,7.091,253,False
+1937,3611,Cow and Chicken,['US'],en,Cow and Chicken,10.7013,1997-09-16,7.088,476,False
+1938,103787,How to Survive Being Single,['MX'],es,Cómo sobrevivir soltero,5.6337,2020-06-26,7.087,321,False
+1939,85586,Coroner,['CA'],en,Coroner,21.0629,2019-01-07,7.085,229,False
+1940,502,Sesame Street,['US'],en,Sesame Street,197.3031,1969-11-10,7.1,267,False
+1941,80054,Truth Be Told,['US'],en,Truth Be Told,27.1877,2019-12-06,7.078,206,False
+1942,77606,The Boss Baby: Back in Business,['US'],en,The Boss Baby: Back in Business,19.8481,2018-04-06,7.1,1759,False
+1943,2328,Power Rangers,['US'],en,Power Rangers,31.6775,1993-08-28,7.1,794,False
+1944,40290,MasterChef,['US'],en,MasterChef,38.1137,2010-07-27,7.074,277,False
+1945,46639,American Gods,['US'],en,American Gods,29.306,2017-04-30,7.072,1669,False
+1946,2359,Spin City,['US'],en,Spin City,44.016,1996-09-17,7.072,307,False
+1947,156077,I Am Georgina,['ES'],es,Soy Georgina,5.5006,2022-01-27,7.071,317,False
+1948,126280,Sex/Life,['US'],en,Sex/Life,34.6576,2021-06-25,7.1,1344,False
+1949,225385,Black Doves,['GB'],en,Black Doves,21.2481,2024-12-05,7.069,295,False
+1950,58937,Masters of Sex,['US'],en,Masters of Sex,27.6763,2013-09-29,7.067,383,False
+1951,76303,The Plague,['ES'],es,La peste,8.9545,2018-01-12,7.066,226,False
+1952,670,Baby Looney Tunes,"['CA', 'US']",en,Baby Looney Tunes,28.2551,2002-09-07,7.1,296,False
+1953,105904,Someone Has to Die,"['ES', 'MX']",es,Alguien tiene que morir,8.5069,2020-10-16,7.063,224,False
+1954,32729,No Ordinary Family,['US'],en,No Ordinary Family,5.0148,2010-09-28,7.1,351,False
+1955,128010,Welcome to Eden,['ES'],es,Bienvenidos a Edén,14.2781,2022-05-06,7.062,297,False
+1956,62285,Marvel's The Defenders,['US'],en,Marvel's The Defenders,25.4289,2017-08-18,7.059,1535,False
+1957,46638,Top of the Lake,['US'],en,Top of the Lake,11.5945,2013-03-18,7.059,373,False
+1958,82565,El secreto de Selena,"['US', 'MX']",es,El secreto de Selena,7.1652,2018-09-23,7.058,431,False
+1959,7087,Being Human,"['US', 'GB']",en,Being Human,21.5056,2009-01-25,7.057,219,False
+1960,66840,Bull,['US'],en,Bull,22.1855,2016-09-20,7.054,380,False
+1961,64394,Outcast,['US'],en,Outcast,10.225,2016-06-03,7.054,463,False
+1962,92830,Obi-Wan Kenobi,['US'],en,Obi-Wan Kenobi,23.764,2022-05-26,7.048,2001,False
+1963,217667,Eric,['GB'],en,Eric,19.7929,2024-05-30,7.0,244,False
+1964,197125,Constellation,"['DE', 'FR', 'GB']",en,Constellation,22.2866,2024-02-21,7.0,298,False
+1965,103506,Jeffrey Epstein: Filthy Rich,['US'],en,Jeffrey Epstein: Filthy Rich,13.4999,2020-05-27,7.0,385,False
+1966,1567,CatDog,['US'],en,CatDog,33.0793,1998-04-04,7.0,414,False
+1967,65820,Van Helsing,['US'],en,Van Helsing,39.7312,2016-09-23,7.043,891,False
+1968,219,Kyle XY,['US'],en,Kyle XY,21.9454,2006-06-26,7.042,358,False
+1969,126164,The Wonder Years,['US'],en,The Wonder Years,17.0974,2021-09-22,7.039,204,False
+1970,67198,Star Trek: Discovery,['US'],en,Star Trek: Discovery,61.7995,2017-09-24,7.038,1880,False
+1971,2410,Diff'rent Strokes,['US'],en,Diff'rent Strokes,2.4444,1978-11-03,7.037,282,False
+1972,70391,Philip K. Dick's Electric Dreams,['GB'],en,Philip K. Dick's Electric Dreams,21.6425,2017-09-17,7.035,331,False
+1973,4331,Wonder Woman,['US'],en,Wonder Woman,16.8507,1975-11-07,7.034,472,False
+1974,2437,Pocoyo,"['ES', 'GB']",en,Pocoyo,33.7582,2005-05-10,7.031,455,False
+1975,103435,Herederos por accidente,['MX'],es,Herederos por accidente,6.7954,2020-03-26,7.028,281,False
+1976,19092,FlashForward,['US'],en,FlashForward,24.5417,2009-09-24,7.028,490,False
+1977,64387,The Girlfriend Experience,['US'],en,The Girlfriend Experience,22.8803,2016-04-10,7.027,426,False
+1978,83478,Daybreak,['US'],en,Daybreak,11.5864,2019-10-24,7.026,447,False
+1979,578,Numb3rs,['US'],en,Numb3rs,50.014,2005-01-23,7.024,398,False
+1980,71146,Condor,['US'],en,Condor,21.3643,2018-06-06,7.023,237,False
+1981,5028,Storm of the Century,['US'],en,Storm of the Century,16.1941,1999-02-14,7.0,305,False
+1982,63535,Vinyl,['US'],en,Vinyl,14.2941,2016-02-14,7.022,226,False
+1983,113984,Anatomy of a Scandal,['US'],en,Anatomy of a Scandal,15.5082,2022-04-15,7.019,206,False
+1984,2389,Las Vegas,['US'],en,Las Vegas,47.7932,2003-09-22,7.017,234,False
+1985,1759,The Cosby Show,['US'],en,The Cosby Show,50.1286,1984-09-20,7.017,439,False
+1986,30773,The Yogi Bear Show,['US'],en,The Yogi Bear Show,15.9066,1961-01-30,7.015,226,False
+1987,109330,Madagascar: A Little Wild,['US'],en,Madagascar: A Little Wild,43.3437,2020-09-07,7.013,260,False
+1988,90972,Station Eleven,['US'],en,Station Eleven,20.1287,2021-12-16,7.011,358,False
+1989,82585,The Inmate,['MX'],es,El recluso,10.791,2018-09-25,7.01,483,False
+1990,83127,The Politician,['US'],en,The Politician,16.6303,2019-09-27,7.0,212,False
+1991,134095,A Murder at the End of the World,['US'],en,A Murder at the End of the World,18.8105,2023-11-14,7.007,230,False
+1992,85385,L.A.'s Finest,['US'],en,L.A.'s Finest,24.8656,2019-05-13,7.006,238,False
+1993,39468,Mildred Pierce,['US'],en,Mildred Pierce,16.5218,2011-03-27,7.006,241,False
+1994,136308,Stay Close,['GB'],en,Stay Close,11.8709,2021-12-31,7.0,245,False
+1995,67487,The Tick,['US'],en,The Tick,22.8361,2016-08-19,7.002,297,False
+1996,66008,You Me Her,"['CA', 'US']",en,You Me Her,16.3183,2016-03-22,7.0,414,False
+1997,63647,Childhood's End,['US'],en,Childhood's End,14.7871,2015-12-14,7.0,400,False
+1998,57532,PAW Patrol,['US'],en,PAW Patrol,146.3858,2013-08-12,7.0,782,False
+1999,2675,The Little Mermaid,['US'],en,The Little Mermaid,24.1158,1992-09-11,7.0,710,False
+2000,10126,Taz-Mania,['US'],en,Taz-Mania,25.6989,1991-09-07,6.998,241,False
+2001,5107,Reaper,['US'],en,Reaper,18.375,2007-09-25,6.998,203,False
+2002,116989,Crime Scene: The Vanishing at the Cecil Hotel,['US'],en,Crime Scene: The Vanishing at the Cecil Hotel,9.8463,2021-02-10,6.997,355,False
+2003,56295,Halo 4: Forward Unto Dawn,['US'],en,Halo 4: Forward Unto Dawn,14.8742,2012-10-05,7.0,773,False
+2004,12782,Marimar,['MX'],es,Marimar,29.5676,1994-01-31,7.0,759,False
+2005,105213,Kissing Game,"['BR', 'ES']",pt,Boca a Boca,8.1488,2020-07-17,7.0,269,False
+2006,86850,Dracula,['GB'],en,Dracula,18.5531,2020-01-01,7.0,762,False
+2007,68427,Mars,['US'],en,Mars,19.1733,2016-11-14,6.988,341,False
+2008,77459,The Passage,['US'],en,The Passage,10.6283,2019-01-14,6.987,340,False
+2009,73117,Knightfall,['US'],en,Knightfall,16.8241,2017-12-06,6.986,329,False
+2010,9156,Frank Herbert's Children of Dune,['US'],en,Frank Herbert's Children of Dune,14.3273,2003-03-16,7.0,221,False
+2011,93808,Tribes of Europa,['DE'],de,Tribes of Europa,10.4131,2021-02-19,6.984,383,False
+2012,88052,Black Summer,['US'],en,Black Summer,16.1955,2019-04-11,6.984,561,False
+2013,80335,Homecoming,['US'],en,Homecoming,22.0623,2018-11-01,6.984,320,False
+2014,202879,Star Wars: Skeleton Crew,['US'],en,Star Wars: Skeleton Crew,28.7079,2024-12-02,6.98,328,False
+2015,135868,The Patient,['US'],en,The Patient,15.4576,2022-08-30,6.98,275,False
+2016,61378,Madam Secretary,['US'],en,Madam Secretary,33.3252,2014-09-21,6.979,309,False
+2017,95594,Fast & Furious Spy Racers,['US'],en,Fast & Furious Spy Racers,25.9516,2019-12-26,6.977,2190,False
+2018,104157,Katla,['IS'],is,Katla,13.9801,2021-06-17,7.0,364,False
+2019,129418,Brand New Cherry Flavor,['US'],en,Brand New Cherry Flavor,15.8077,2021-08-13,6.973,275,False
+2020,77184,Halo: The Fall of Reach,['US'],en,Halo: The Fall of Reach,12.4955,2015-10-27,6.973,446,False
+2021,1433,American Dad!,['US'],en,American Dad!,166.2578,2005-02-06,7.0,2229,False
+2022,2745,Aladdin,['US'],en,Aladdin,28.4417,1994-02-06,6.969,351,False
+2023,2275,The Bionic Woman,['US'],en,The Bionic Woman,26.78,1976-01-14,6.969,254,False
+2024,66090,Wolf Creek,['AU'],en,Wolf Creek,12.5855,2016-05-12,6.968,202,False
+2025,237,Mortal Kombat: Conquest,['US'],en,Mortal Kombat: Conquest,20.4042,1998-10-03,7.0,328,False
+2026,88989,Nine Perfect Strangers,['US'],en,Nine Perfect Strangers,39.6823,2021-08-18,6.966,524,False
+2027,49157,Houdini,['CA'],en,Houdini,20.2015,2014-09-01,6.965,297,False
+2028,30826,La rosa de Guadalupe,['MX'],es,La rosa de Guadalupe,62.84,2008-02-05,6.965,273,False
+2029,97609,Stolen Away,['ES'],es,Perdida,7.9671,2020-01-14,7.0,262,False
+2030,71663,Black Lightning,['US'],en,Black Lightning,34.2041,2018-01-16,7.0,901,False
+2031,64122,The Shannara Chronicles,['US'],en,The Shannara Chronicles,28.137,2016-01-05,6.962,977,False
+2032,3772,"Walker, Texas Ranger",['US'],en,"Walker, Texas Ranger",39.8463,1993-04-21,6.962,500,False
+2033,94413,The Mess You Leave Behind,['ES'],es,El desorden que dejas,11.5106,2020-12-11,6.96,274,False
+2034,5687,The Smurfs,['US'],en,The Smurfs,58.4574,1981-09-12,7.0,525,False
+2035,66023,Marcella,['GB'],en,Marcella,14.8122,2016-04-04,6.958,250,False
+2036,7354,Harper's Island,['US'],en,Harper's Island,15.5225,2009-04-09,7.0,245,False
+2037,1667,Saturday Night Live,['US'],en,Saturday Night Live,37.064,1975-10-11,7.0,457,False
+2038,4515,Lois & Clark: The New Adventures of Superman,['US'],en,Lois & Clark: The New Adventures of Superman,43.0237,1993-09-12,7.0,461,False
+2039,93784,Tales from the Loop,['US'],en,Tales from the Loop,18.2229,2020-04-03,6.955,432,False
+2040,242977,La Palma,['NO'],no,La Palma,15.9379,2024-12-12,6.953,204,False
+2041,48860,The Tomorrow People,['US'],en,The Tomorrow People,16.987,2013-10-09,6.953,340,False
+2042,4615,Hercules: The Legendary Journeys,['US'],en,Hercules: The Legendary Journeys,24.9463,1995-01-29,6.945,549,False
+2043,103505,The Unremarkable Juanquini,['CO'],es,Chichipatos,3.7874,2020-05-15,7.0,221,False
+2044,93484,Jupiter's Legacy,['US'],en,Jupiter's Legacy,16.0058,2021-05-07,6.949,719,False
+2045,216082,Zero Day,['US'],en,Zero Day,25.268,2025-02-20,6.941,330,False
+2046,88512,Bonding,['US'],en,Bonding,13.9098,2019-04-24,6.9,291,False
+2047,97754,Young Rock,['US'],en,Young Rock,29.5555,2021-02-16,6.937,230,False
+2048,877,Caprica,['US'],en,Caprica,24.2482,2010-01-22,6.934,372,False
+2049,62126,Marvel's Luke Cage,['US'],en,Marvel's Luke Cage,34.1529,2016-09-30,6.924,1879,False
+2050,32608,Ancient Aliens,['US'],en,Ancient Aliens,43.8793,2010-04-20,6.923,279,False
+2051,19614,It,['US'],en,It,28.918,1990-11-18,6.923,3131,False
+2052,12117,Human Trafficking,['CA'],en,Human Trafficking,9.0887,2005-10-24,6.9,209,False
+2053,84052,Perfume,['DE'],de,Parfum,11.8675,2018-11-14,6.922,341,False
+2054,83247,Haunted,['US'],en,Haunted,5.2574,2018-10-19,6.9,304,False
+2055,113985,Outer Range,['US'],en,Outer Range,26.9601,2022-04-14,6.9,344,False
+2056,80213,The Purge,['US'],en,The Purge,21.2687,2018-09-04,6.912,3345,False
+2057,92433,The Usurper,['MX'],es,La Usurpadora,6.4969,2019-09-02,6.903,319,False
+2058,89247,Batwoman,['US'],en,Batwoman,22.858,2019-10-06,6.9,1542,False
+2059,103465,Into the Unknown: Making Frozen II,['US'],en,Into the Unknown: Making Frozen II,7.8518,2020-06-26,6.9,205,False
+2060,61888,The Last Man on Earth,['US'],en,The Last Man on Earth,25.8498,2015-03-01,6.897,904,False
+2061,103302,Clarice,['US'],en,Clarice,12.7141,2021-02-11,6.892,249,False
+2062,73987,Lore,['US'],en,Lore,14.8885,2017-10-13,6.892,403,False
+2063,96557,Pandemic: How to Prevent an Outbreak,['US'],en,Pandemic: How to Prevent an Outbreak,6.6246,2020-01-22,6.9,629,False
+2064,72792,Safe,['GB'],en,Safe,11.1653,2018-05-10,6.887,319,False
+2065,4385,The Colbert Report,['US'],en,The Colbert Report,113.1458,2005-10-17,6.886,280,False
+2066,62413,Killjoys,['CA'],en,Killjoys,24.4071,2015-06-19,6.9,495,False
+2067,106238,Hoops,['US'],en,Hoops,14.9899,2020-08-21,6.881,206,False
+2068,62196,Stitchers,['US'],en,Stitchers,4.2359,2015-06-02,6.881,223,False
+2069,45094,The Following,['US'],en,The Following,36.7889,2013-01-21,6.88,529,False
+2070,2408,The Wild Thornberrys,['US'],en,The Wild Thornberrys,9.021,1998-09-01,6.876,263,False
+2071,86382,The Stand,['US'],en,The Stand,20.8741,2020-12-17,6.875,686,False
+2072,41691,Merlin,['US'],en,Merlin,15.5138,1998-04-26,6.875,284,False
+2073,156902,Kaleidoscope,['US'],en,Kaleidoscope,16.9827,2023-01-01,6.9,425,False
+2074,70484,Britannia,['GB'],en,Britannia,15.5886,2018-01-18,6.871,211,False
+2075,53425,Wayward Pines,['US'],en,Wayward Pines,23.6482,2015-05-14,6.866,826,False
+2076,135864,Elves,['DK'],da,Nisser,7.7617,2021-11-28,6.864,232,False
+2077,61335,Fortitude,['GB'],en,Fortitude,17.2753,2015-01-29,6.864,290,False
+2078,100698,Tiger King,['US'],en,Tiger King,11.4257,2020-03-20,6.863,502,False
+2079,46080,Masha and the Bear,['RU'],ru,Маша и Медведь,16.7987,2009-01-07,6.9,404,False
+2080,46080,Masha and the Bear,['RU'],ru,Маша и Медведь,16.7987,2009-01-07,6.9,404,False
+2081,137437,National Treasure: Edge of History,['US'],en,National Treasure: Edge of History,24.2882,2022-12-14,6.9,222,False
+2082,4035,Inspector Gadget,['US'],en,Inspector Gadget,25.9969,1983-09-05,6.859,403,False
+2083,62823,Scream: The TV Series,['US'],en,Scream: The TV Series,20.1877,2015-06-30,6.857,1117,False
+2084,19566,Frank Herbert's Dune,['US'],en,Frank Herbert's Dune,14.7555,2000-12-03,6.9,340,False
+2085,122196,The Staircase,['US'],en,The Staircase,15.4035,2022-05-05,6.855,210,False
+2086,62858,Colony,['US'],en,Colony,38.2752,2016-01-14,6.855,611,False
+2087,121710,Inside Man,['GB'],en,Inside Man,15.2762,2022-09-26,6.854,323,False
+2088,31631,Covert Affairs,['US'],en,Covert Affairs,30.0427,2010-07-13,6.8,247,False
+2089,2567,Hercules,['US'],en,Hercules,21.661,1998-08-31,6.849,312,False
+2090,113178,Alien Worlds,['GB'],en,Alien Worlds,7.7599,2020-12-02,6.848,247,False
+2091,4454,Will & Grace,['US'],en,Will & Grace,16.8386,1998-09-21,6.8,519,False
+2092,40,Dallas,['US'],en,Dallas,79.431,1978-04-02,6.8,222,False
+2093,2370,Hell's Kitchen,['US'],en,Hell's Kitchen,75.8276,2005-05-30,6.827,300,False
+2094,100333,Summertime,['IT'],it,Summertime,12.1207,2020-04-29,6.843,442,False
+2095,60802,The Last Ship,['US'],en,The Last Ship,41.874,2014-06-22,6.841,975,False
+2096,86550,Y: The Last Man,['US'],en,Y: The Last Man,16.1826,2021-09-13,6.839,277,False
+2097,9045,The Stand,['US'],en,The Stand,25.4744,1994-05-08,6.826,486,False
+2098,80707,GHOUL,['IN'],hi,GHOUL,10.1991,2018-08-24,6.835,209,False
+2099,2530,Mr. Bean: The Animated Series,['GB'],en,Mr. Bean: The Animated Series,20.6151,2002-01-05,6.8,425,False
+2100,114922,Citadel,['US'],en,Citadel,21.6005,2023-04-27,6.8,445,False
+2101,99356,The Letter for the King,['GB'],en,The Letter for the King,8.8859,2020-03-20,6.831,246,False
+2102,95665,Inventing Anna,['US'],en,Inventing Anna,20.1911,2022-02-11,6.827,404,False
+2103,1412,Arrow,['US'],en,Arrow,71.368,2012-10-10,6.826,6103,False
+2104,64555,Frontier,['CA'],en,Frontier,27.0802,2016-11-06,6.8,311,False
+2105,16118,Salem's Lot,['US'],en,Salem's Lot,3.1131,1979-11-17,6.815,496,False
+2106,157080,Treason,['GB'],en,Treason,18.7791,2022-12-26,6.813,217,False
+2107,90812,Industry,['US'],en,Industry,23.7284,2020-11-09,6.8,208,False
+2108,120909,The Tourist,['GB'],en,The Tourist,15.1749,2022-01-01,6.8,203,False
+2109,2140,Everybody Loves Raymond,['US'],en,Everybody Loves Raymond,57.242,1996-09-13,6.795,600,False
+2110,62117,Younger,['US'],en,Younger,38.5201,2015-03-31,6.794,211,False
+2111,2706,Roseanne,['US'],en,Roseanne,8.8741,1988-10-18,6.8,357,False
+2112,4656,Raw,['US'],en,Raw,45.8248,1993-01-11,6.8,335,False
+2113,21494,V,"['CA', 'US']",en,V,7.3315,2009-11-03,6.79,752,False
+2114,78950,Miracle Workers,['US'],en,Miracle Workers,24.9656,2019-02-12,6.789,284,False
+2115,99807,La Révolution,['FR'],fr,La Révolution,8.2224,2020-10-16,6.8,213,False
+2116,126254,The Midnight Club,['US'],en,The Midnight Club,13.5626,2022-10-07,6.784,301,False
+2117,111837,Willow,['US'],en,Willow,19.7174,2022-11-30,6.8,396,False
+2118,139099,The Consultant,['US'],en,The Consultant,16.6224,2023-02-23,6.8,206,False
+2119,39362,Alphas,['US'],en,Alphas,18.272,2011-07-11,6.8,319,False
+2120,83685,Penny Dreadful: City of Angels,['US'],en,Penny Dreadful: City of Angels,16.7104,2020-04-26,6.776,342,False
+2121,62704,Ballers,['US'],en,Ballers,32.492,2015-06-21,6.775,774,False
+2122,3934,Mickey Mouse Clubhouse,['US'],en,Mickey Mouse Clubhouse,51.4858,2006-05-05,6.8,360,False
+2123,94722,Tagesschau,['DE'],de,Tagesschau,23.6896,1952-12-26,6.774,239,False
+2124,32754,Terra Nova,['US'],en,Terra Nova,17.7393,2011-09-26,6.774,813,False
+2125,1417,Glee,['US'],en,Glee,54.3353,2009-05-19,6.773,874,False
+2126,129897,Day of the Dead,"['CA', 'US']",en,Day of the Dead,15.5147,2021-10-15,6.768,200,False
+2127,19654,Rose Red,['US'],en,Rose Red,19.0373,2002-01-27,6.765,408,False
+2128,2046,Alias,['US'],en,Alias,4.3035,2001-09-30,6.764,661,False
+2129,60858,Heroes Reborn,['US'],en,Heroes Reborn,19.5787,2015-09-24,6.761,535,False
+2130,39331,Don't Trust the B---- in Apartment 23,['US'],en,Don't Trust the B---- in Apartment 23,26.0081,2012-04-11,6.757,302,False
+2131,63201,Glitch,['AU'],en,Glitch,17.5034,2015-07-09,6.754,362,False
+2132,51704,Defiance,['US'],en,Defiance,24.2389,2013-04-15,6.8,501,False
+2133,119279,Solos,['US'],en,Solos,15.8951,2021-05-21,6.748,234,False
+2134,478,Captain Planet and the Planeteers,['US'],en,Captain Planet and the Planeteers,11.0632,1990-09-15,6.7,222,False
+2135,2685,Family Matters,['US'],en,Family Matters,45.4357,1989-09-22,6.7,313,False
+2136,86752,Wu Assassins,['US'],en,Wu Assassins,13.3098,2019-08-08,6.733,206,False
+2137,81532,Living with Yourself,['US'],en,Living with Yourself,22.6198,2019-10-18,6.729,319,False
+2138,39357,Suburgatory,['US'],en,Suburgatory,24.6931,2011-09-28,6.729,212,False
+2139,65784,Slasher,['US'],en,Slasher,25.7471,2016-03-04,6.728,322,False
+2140,62425,Dark Matter,['CA'],en,Dark Matter,27.3691,2015-06-12,6.726,804,False
+2141,93716,The Mosquito Coast,['US'],en,The Mosquito Coast,23.392,2021-04-30,6.717,270,False
+2142,93289,Brave New World,['US'],en,Brave New World,15.9922,2020-07-15,6.717,203,False
+2143,83981,The War of the Worlds,['GB'],en,The War of the Worlds,16.6759,2019-11-17,6.7,293,False
+2144,32709,Mike & Molly,['US'],en,Mike & Molly,29.0958,2010-09-20,6.696,250,False
+2145,220564,The Perfect Couple,['US'],en,The Perfect Couple,20.1638,2024-09-05,6.695,259,False
+2146,83135,The Twilight Zone,['US'],en,The Twilight Zone,28.2539,2019-04-01,6.69,395,False
+2147,62517,Zoo,['US'],en,Zoo,27.9369,2015-06-30,6.689,552,False
+2148,3382,Charlie's Angels,['US'],en,Charlie's Angels,47.2742,1976-09-22,6.689,212,False
+2149,104108,Reality Z,['BR'],pt,Reality Z,5.0975,2020-06-10,6.687,267,False
+2150,88987,Helstrom,['US'],en,Helstrom,12.8293,2020-10-16,6.7,225,False
+2151,106541,The Witcher: Blood Origin,['US'],en,The Witcher: Blood Origin,19.665,2022-12-25,6.676,720,False
+2152,60741,Ascension,['US'],en,Ascension,12.5376,2014-12-15,6.675,320,False
+2153,93826,October Faction,['US'],en,October Faction,14.2533,2020-01-23,6.671,275,False
+2154,500,Mad About You,['US'],en,Mad About You,69.1564,1992-09-23,6.67,233,False
+2155,221300,FUBAR,['US'],en,FUBAR,26.3323,2023-05-25,6.7,458,False
+2156,119105,Feria: The Darkest Light,['ES'],es,Feria: La luz más oscura,8.2694,2022-01-28,6.653,226,False
+2157,127581,4400,['US'],en,4400,9.4857,2021-10-25,6.6,232,False
+2158,61463,The Affair,['US'],en,The Affair,26.5859,2014-10-12,6.6,381,False
+2159,63375,Bear Grylls: Escape From Hell,['GB'],en,Bear Grylls: Escape From Hell,5.1262,2013-10-07,6.6,423,False
+2160,58811,Helix,"['CA', 'US']",en,Helix,15.4618,2014-01-10,6.6,445,False
+2161,102085,Too Hot to Handle,['GB'],en,Too Hot to Handle,37.8841,2020-04-17,6.614,430,False
+2162,111838,The Woman in the House Across the Street from the Girl in the Window,['US'],en,The Woman in the House Across the Street from the Girl in the Window,11.6916,2022-01-28,6.613,465,False
+2163,133700,Devil in Ohio,['US'],en,Devil in Ohio,11.5258,2022-09-02,6.6,211,False
+2164,1795,Jackass,['US'],en,Jackass,22.1326,2000-04-12,6.6,267,False
+2165,39510,Touch,['US'],en,Touch,24.585,2012-01-25,6.592,300,False
+2166,3518,Dennis the Menace,"['CA', 'US']",en,Dennis the Menace,8.6258,1985-09-09,6.6,248,False
+2167,60685,Dominion,['US'],en,Dominion,14.2239,2014-06-19,6.6,289,False
+2168,114472,Secret Invasion,['US'],en,Secret Invasion,27.5527,2023-06-21,6.578,1259,False
+2169,70513,Salvation,['US'],en,Salvation,22.0672,2017-07-12,6.575,411,False
+2170,44549,Nashville,['US'],en,Nashville,48.695,2012-10-10,6.6,237,False
+2171,12225,Peppa Pig,['GB'],en,Peppa Pig,115.6668,2004-05-31,6.6,706,False
+2172,84469,Cowboy Bebop,['US'],en,Cowboy Bebop,17.9058,2021-11-19,6.571,431,False
+2173,1480,Ally McBeal,['US'],en,Ally McBeal,10.0277,1997-09-08,6.6,329,False
+2174,89233,Away,['US'],en,Away,15.5181,2020-09-04,6.555,339,False
+2175,124010,How I Met Your Father,['US'],en,How I Met Your Father,24.9258,2022-01-18,6.551,253,False
+2176,96815,"Sex, Explained",['US'],en,"Sex, Explained",9.3488,2020-01-02,6.5,1866,False
+2177,96658,Masters of the Universe: Revelation,['US'],en,Masters of the Universe: Revelation,17.9846,2021-07-23,6.546,367,False
+2178,39336,The River,['US'],en,The River,2.1724,2012-02-07,6.543,270,False
+2179,118642,Mr. & Mrs. Smith,['US'],en,Mr. & Mrs. Smith,33.594,2024-02-01,6.539,322,False
+2180,129680,I Know What You Did Last Summer,['US'],en,I Know What You Did Last Summer,16.8718,2021-10-14,6.53,214,False
+2181,62816,Quantico,['US'],en,Quantico,34.0325,2015-09-27,6.5,686,False
+2182,90259,The Third Day,['US'],en,The Third Day,16.2577,2020-09-14,6.527,207,False
+2183,85922,Space Force,['US'],en,Space Force,25.5312,2020-05-29,6.5,759,False
+2184,1739,According to Jim,['US'],en,According to Jim,54.3986,2001-10-03,6.5,351,False
+2185,62127,Marvel's Iron Fist,['US'],en,Marvel's Iron Fist,10.1951,2017-03-17,6.519,2545,False
+2186,239770,Doctor Who,['GB'],en,Doctor Who,39.1943,2024-05-11,6.515,234,False
+2187,68006,Taken,['US'],en,Taken,29.214,2017-02-27,6.514,252,False
+2188,90811,Avenue 5,['US'],en,Avenue 5,19.6118,2020-01-19,6.5,385,False
+2189,45140,Teen Titans Go!,['US'],en,Teen Titans Go!,110.2106,2013-04-23,6.483,663,False
+2190,100444,Adult Material,['GB'],en,Adult Material,11.6837,2020-10-05,6.463,246,False
+2191,50628,Intelligence,['US'],en,Intelligence,14.9709,2014-01-07,6.46,212,False
+2192,110290,Mums Make Porn,['GB'],en,Mums Make Porn,4.1631,2019-03-20,6.4,854,False
+2193,1410,Revolution,['US'],en,Revolution,16.1235,2012-09-17,6.416,566,False
+2194,18202,Cougar Town,['US'],en,Cougar Town,27.939,2009-09-23,6.407,241,False
+2195,204082,Squid Game: The Challenge,['GB'],en,Squid Game: The Challenge,24.3941,2023-11-22,6.402,568,False
+2196,61967,Wet Hot American Summer: First Day of Camp,['US'],en,Wet Hot American Summer: First Day of Camp,17.3402,2015-07-31,6.398,210,False
+2197,60626,From Dusk Till Dawn: The Series,['US'],en,From Dusk Till Dawn: The Series,25.8131,2014-03-11,6.4,341,False
+2198,2224,The Daily Show,['US'],en,The Daily Show,262.2261,1996-07-22,6.381,590,False
+2199,18197,The Langoliers,['US'],en,The Langoliers,13.0339,1995-05-14,6.377,576,False
+2200,3461,Dharma & Greg,['US'],en,Dharma & Greg,26.0602,1997-09-24,6.375,260,False
+2201,32730,The Event,['US'],en,The Event,16.6075,2010-09-20,6.372,218,False
+2202,42282,Girls,['US'],en,Girls,35.2414,2012-04-15,6.358,400,False
+2203,4550,7th Heaven,['US'],en,7th Heaven,8.5872,1996-08-26,6.357,206,False
+2204,1769,Johnny Test,"['US', 'CA']",en,Johnny Test,35.0162,2005-09-17,6.345,232,False
+2205,35339,Alcatraz,['US'],en,Alcatraz,20.368,2012-01-16,6.343,283,False
+2206,4626,Ugly Betty,['US'],en,Ugly Betty,9.6529,2006-09-28,6.332,250,False
+2207,92782,Ms. Marvel,['US'],en,Ms. Marvel,25.0097,2022-06-08,6.328,1330,False
+2208,58111,Extant,['US'],en,Extant,20.8497,2014-07-09,6.319,326,False
+2209,86951,Leaving Neverland,['US'],en,Leaving Neverland,8.0496,2019-03-03,6.294,216,False
+2210,1867,The Shining,['US'],en,The Shining,17.835,1997-04-27,6.286,332,False
+2211,63770,The Late Show with Stephen Colbert,['US'],en,The Late Show with Stephen Colbert,254.0311,2015-09-08,6.281,319,False
+2212,1466,Joey,['US'],en,Joey,28.1551,2004-09-08,6.272,331,False
+2213,79,Dora the Explorer,['US'],en,Dora the Explorer,39.0888,2000-08-14,6.2,320,False
+2214,42878,Anger Management,['US'],en,Anger Management,48.081,2012-06-28,6.205,242,False
+2215,68315,The Mist,['US'],en,The Mist,22.1166,2017-06-22,6.174,778,False
+2216,92783,She-Hulk: Attorney at Law,['US'],en,She-Hulk: Attorney at Law,29.369,2022-08-18,6.163,2349,False
+2217,19997,The Andromeda Strain,['US'],en,The Andromeda Strain,16.5808,2008-05-26,6.1,224,False
+2218,66789,24: Legacy,['US'],en,24: Legacy,16.5293,2017-02-05,6.1,249,False
+2219,122226,Echo,['US'],en,Echo,7.3368,2024-01-09,6.128,540,False
+2220,43720,Neverland,['US'],en,Neverland,13.9838,2011-12-04,6.109,201,False
+2221,79130,Another Life,['US'],en,Another Life,23.2218,2019-07-25,6.081,413,False
+2222,61811,CSI: Cyber,['US'],en,CSI: Cyber,21.8471,2015-03-04,6.077,228,False
+2223,4419,Real Time with Bill Maher,['US'],en,Real Time with Bill Maher,26.8515,2003-02-21,6.011,224,False
+2224,4386,Baywatch,['US'],en,Baywatch,66.2326,1989-04-23,6.0,504,False
+2225,37678,The Voice,['US'],en,The Voice,48.7963,2011-04-26,5.9,210,False
+2226,15632,The Cleveland Show,['US'],en,The Cleveland Show,30.5127,2009-09-27,5.9,432,False
+2227,68716,Marvel's Inhumans,['US'],en,Marvel's Inhumans,22.9172,2017-09-29,5.89,718,False
+2228,68295,Ben 10,"['US', 'GB']",en,Ben 10,14.198,2016-10-01,5.9,205,False
+2229,59941,The Tonight Show Starring Jimmy Fallon,['US'],en,The Tonight Show Starring Jimmy Fallon,277.4346,2014-02-17,5.834,349,False
+2230,4551,America's Got Talent,['US'],en,America's Got Talent,63.4647,2006-06-21,5.7,261,False
+2231,987,General Hospital,['US'],en,General Hospital,4.9197,1963-04-01,5.715,212,False
+2232,108296,Resident Evil,['US'],en,Resident Evil,18.6745,2022-07-14,5.655,561,False
+2233,114479,The Acolyte,['US'],en,The Acolyte,26.0142,2024-06-04,5.567,701,False
+2234,90755,The I-Land,['US'],en,The I-Land,15.0623,2019-09-12,5.5,280,False
+2235,114471,Ironheart,['US'],en,Ironheart,51.8943,2025-06-24,5.449,295,False
+2236,135251,The Idol,['US'],en,The Idol,17.0917,2023-06-04,5.389,270,False
+2237,10160,Big Brother,['US'],en,Big Brother,51.7472,2000-07-05,5.0,247,False
+2238,130392,The D'Amelio Show,['US'],en,The D'Amelio Show,12.1405,2021-09-03,5.0,681,False
+2239,1871,EastEnders,['GB'],en,EastEnders,110.7226,1985-02-19,4.159,214,False
